@@ -2,12 +2,9 @@ from pathlib import Path
 
 import matplotlib as mpl
 import numpy as np
-import pandas as pd
 from matplotlib import pyplot as plt, font_manager
-from scipy import stats
-from scipy.stats import skew, kurtosis
 
-from descripcio_corpus.utils.style import style_autor as style
+from utils.style import style_autor as style
 
 fpath = Path(mpl.get_data_path(), r"C:\Users\pereg\AppData\Local\Microsoft\Windows\Fonts\cmunrm.ttf")
 font_manager.fontManager.addfont(fpath)

@@ -7,7 +7,7 @@ import pandas as pd
 from matplotlib import font_manager
 from matplotlib.lines import Line2D
 
-from style import style_autor, style_verse
+from utils.style import style_autor, style_verse
 
 fpath = Path(mpl.get_data_path(), r"C:\Users\pereg\AppData\Local\Microsoft\Windows\Fonts\cmunrm.ttf")
 font_manager.fontManager.addfont(fpath)
@@ -221,7 +221,7 @@ def get_timeline(df):
     ax.set_xlim(df_autors['naixement'].min() - 12, 2029)
     ax.grid(axis='y', linestyle='--', color='black')
     plt.tight_layout()
-    plt.savefig('gràfics/línia_temps.svg')
+    plt.savefig('../gràfics/descripcio/línia_temps.svg')
     plt.show()
 
 
@@ -268,5 +268,5 @@ def get_any_publicacio(df):
     ax2.set_xticklabels(autors_any_publicacio.index, rotation=45)
     
     plt.tight_layout()
-    plt.savefig('gràfics/decades_publicacio.svg')
+    plt.savefig('../gràfics/descripcio/decades_publicacio.svg')
     plt.show()

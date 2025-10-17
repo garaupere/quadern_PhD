@@ -32,6 +32,6 @@ def get_autors_distribucio(df):
         ax.text(v + max_v * 0.01, i, f'{percentatge:.2f}%', va='center', ha='left', fontsize=10, color='black')
 
     plt.tight_layout()
-    plt.savefig('gràfics/metriques_autors.svg')
+    plt.savefig('../gràfics/descripcio/metriques_autors.svg')
     plt.show()
     return metriques_autors

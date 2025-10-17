@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 from matplotlib import pyplot as plt
 
-from descripcio_corpus.utils.style import style_autor
+from utils.style import style_autor
 
 
 def normalitza(data, sillabes):
@@ -12,7 +12,6 @@ def normalitza(data, sillabes):
 
 def plot_stress(df):    
     sillabes = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
-    df = normalitza(df, sillabes)
     df_mean = df[sillabes].mean()
     df_std = df[sillabes].std()
     
@@ -54,7 +53,6 @@ def plot_stress(df):
 def plot_stress_prosa():
     df_prosa = pd.read_csv('csv/prosa_mitjanes_controrns.csv', encoding='utf-8', delimiter=';')
     df_prosa.index = [str(i) for i in range(1, 11)]
-
     means = df_prosa['mean'].values
     stds = df_prosa['std'].values
 
