@@ -1,0 +1,3735 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="1800pt" viewBox="0 0 576 1800" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2025-10-17T13:11:33.845005</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1800 
+L 576 1800 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 151.805 1773.515 
+L 565.2 1773.515 
+L 565.2 11.089868 
+L 151.805 11.089868 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 151.805 1770.938355 
+L 155.559595 1770.938355 
+L 155.559595 1765.785065 
+L 151.805 1765.785065 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 151.805 1760.631775 
+L 155.559595 1760.631775 
+L 155.559595 1755.478485 
+L 151.805 1755.478485 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 151.805 1750.325196 
+L 155.633943 1750.325196 
+L 155.633943 1745.171906 
+L 151.805 1745.171906 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 151.805 1740.018616 
+L 155.856988 1740.018616 
+L 155.856988 1734.865326 
+L 151.805 1734.865326 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 151.805 1729.712036 
+L 155.968511 1729.712036 
+L 155.968511 1724.558746 
+L 151.805 1724.558746 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 151.805 1719.405456 
+L 155.968511 1719.405456 
+L 155.968511 1714.252167 
+L 151.805 1714.252167 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 151.805 1709.098877 
+L 156.005685 1709.098877 
+L 156.005685 1703.945587 
+L 151.805 1703.945587 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 151.805 1698.792297 
+L 156.005685 1698.792297 
+L 156.005685 1693.639007 
+L 151.805 1693.639007 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 151.805 1688.485717 
+L 156.265905 1688.485717 
+L 156.265905 1683.332427 
+L 151.805 1683.332427 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 151.805 1678.179138 
+L 156.303079 1678.179138 
+L 156.303079 1673.025848 
+L 151.805 1673.025848 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 151.805 1667.872558 
+L 156.303079 1667.872558 
+L 156.303079 1662.719268 
+L 151.805 1662.719268 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 151.805 1657.565978 
+L 156.340253 1657.565978 
+L 156.340253 1652.412688 
+L 151.805 1652.412688 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 151.805 1647.259398 
+L 156.377427 1647.259398 
+L 156.377427 1642.106109 
+L 151.805 1642.106109 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 151.805 1636.952819 
+L 156.48895 1636.952819 
+L 156.48895 1631.799529 
+L 151.805 1631.799529 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 151.805 1626.646239 
+L 156.637647 1626.646239 
+L 156.637647 1621.492949 
+L 151.805 1621.492949 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 151.805 1616.339659 
+L 156.674821 1616.339659 
+L 156.674821 1611.186369 
+L 151.805 1611.186369 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 151.805 1606.03308 
+L 156.711995 1606.03308 
+L 156.711995 1600.87979 
+L 151.805 1600.87979 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 151.805 1595.7265 
+L 156.711995 1595.7265 
+L 156.711995 1590.57321 
+L 151.805 1590.57321 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 151.805 1585.41992 
+L 156.93504 1585.41992 
+L 156.93504 1580.26663 
+L 151.805 1580.26663 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 151.805 1575.11334 
+L 157.009389 1575.11334 
+L 157.009389 1569.960051 
+L 151.805 1569.960051 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 151.805 1564.806761 
+L 157.046563 1564.806761 
+L 157.046563 1559.653471 
+L 151.805 1559.653471 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 151.805 1554.500181 
+L 157.158085 1554.500181 
+L 157.158085 1549.346891 
+L 151.805 1549.346891 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 151.805 1544.193601 
+L 157.492653 1544.193601 
+L 157.492653 1539.040311 
+L 151.805 1539.040311 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 151.805 1533.887022 
+L 157.64135 1533.887022 
+L 157.64135 1528.733732 
+L 151.805 1528.733732 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 151.805 1523.580442 
+L 157.678524 1523.580442 
+L 157.678524 1518.427152 
+L 151.805 1518.427152 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 151.805 1513.273862 
+L 157.678524 1513.273862 
+L 157.678524 1508.120572 
+L 151.805 1508.120572 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 151.805 1502.967282 
+L 158.087441 1502.967282 
+L 158.087441 1497.813993 
+L 151.805 1497.813993 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 151.805 1492.660703 
+L 158.198963 1492.660703 
+L 158.198963 1487.507413 
+L 151.805 1487.507413 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 151.805 1482.354123 
+L 158.273312 1482.354123 
+L 158.273312 1477.200833 
+L 151.805 1477.200833 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 151.805 1472.047543 
+L 158.570705 1472.047543 
+L 158.570705 1466.894253 
+L 151.805 1466.894253 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 151.805 1461.740964 
+L 158.719402 1461.740964 
+L 158.719402 1456.587674 
+L 151.805 1456.587674 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 151.805 1451.434384 
+L 158.79375 1451.434384 
+L 158.79375 1446.281094 
+L 151.805 1446.281094 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 151.805 1441.127804 
+L 159.128318 1441.127804 
+L 159.128318 1435.974514 
+L 151.805 1435.974514 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 151.805 1430.821224 
+L 159.239841 1430.821224 
+L 159.239841 1425.667935 
+L 151.805 1425.667935 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 151.805 1420.514645 
+L 159.314189 1420.514645 
+L 159.314189 1415.361355 
+L 151.805 1415.361355 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 151.805 1410.208065 
+L 159.314189 1410.208065 
+L 159.314189 1405.054775 
+L 151.805 1405.054775 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 151.805 1399.901485 
+L 159.574409 1399.901485 
+L 159.574409 1394.748195 
+L 151.805 1394.748195 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 151.805 1389.594906 
+L 159.983325 1389.594906 
+L 159.983325 1384.441616 
+L 151.805 1384.441616 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 151.805 1379.288326 
+L 159.983325 1379.288326 
+L 159.983325 1374.135036 
+L 151.805 1374.135036 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 151.805 1368.981746 
+L 160.057673 1368.981746 
+L 160.057673 1363.828456 
+L 151.805 1363.828456 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 151.805 1358.675166 
+L 160.20637 1358.675166 
+L 160.20637 1353.521877 
+L 151.805 1353.521877 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 151.805 1348.368587 
+L 160.280719 1348.368587 
+L 160.280719 1343.215297 
+L 151.805 1343.215297 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 151.805 1338.062007 
+L 160.317893 1338.062007 
+L 160.317893 1332.908717 
+L 151.805 1332.908717 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 151.805 1327.755427 
+L 160.503764 1327.755427 
+L 160.503764 1322.602137 
+L 151.805 1322.602137 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 151.805 1317.448848 
+L 160.503764 1317.448848 
+L 160.503764 1312.295558 
+L 151.805 1312.295558 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 151.805 1307.142268 
+L 160.652461 1307.142268 
+L 160.652461 1301.988978 
+L 151.805 1301.988978 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 151.805 1296.835688 
+L 160.652461 1296.835688 
+L 160.652461 1291.682398 
+L 151.805 1291.682398 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 151.805 1286.529108 
+L 160.949854 1286.529108 
+L 160.949854 1281.375819 
+L 151.805 1281.375819 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 151.805 1276.222529 
+L 161.1729 1276.222529 
+L 161.1729 1271.069239 
+L 151.805 1271.069239 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 151.805 1265.915949 
+L 161.879209 1265.915949 
+L 161.879209 1260.762659 
+L 151.805 1260.762659 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 151.805 1255.609369 
+L 161.916384 1255.609369 
+L 161.916384 1250.456079 
+L 151.805 1250.456079 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 151.805 1245.30279 
+L 161.916384 1245.30279 
+L 161.916384 1240.1495 
+L 151.805 1240.1495 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 151.805 1234.99621 
+L 162.027906 1234.99621 
+L 162.027906 1229.84292 
+L 151.805 1229.84292 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 151.805 1224.68963 
+L 162.102255 1224.68963 
+L 162.102255 1219.53634 
+L 151.805 1219.53634 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 151.805 1214.38305 
+L 162.250952 1214.38305 
+L 162.250952 1209.229761 
+L 151.805 1209.229761 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 151.805 1204.076471 
+L 162.473997 1204.076471 
+L 162.473997 1198.923181 
+L 151.805 1198.923181 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 151.805 1193.769891 
+L 162.511171 1193.769891 
+L 162.511171 1188.616601 
+L 151.805 1188.616601 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 151.805 1183.463311 
+L 162.659868 1183.463311 
+L 162.659868 1178.310021 
+L 151.805 1178.310021 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 151.805 1173.156731 
+L 162.845739 1173.156731 
+L 162.845739 1168.003442 
+L 151.805 1168.003442 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 151.805 1162.850152 
+L 162.994436 1162.850152 
+L 162.994436 1157.696862 
+L 151.805 1157.696862 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 151.805 1152.543572 
+L 162.994436 1152.543572 
+L 162.994436 1147.390282 
+L 151.805 1147.390282 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 151.805 1142.236992 
+L 163.403352 1142.236992 
+L 163.403352 1137.083702 
+L 151.805 1137.083702 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 151.805 1131.930413 
+L 163.514874 1131.930413 
+L 163.514874 1126.777123 
+L 151.805 1126.777123 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 151.805 1121.623833 
+L 163.552049 1121.623833 
+L 163.552049 1116.470543 
+L 151.805 1116.470543 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 151.805 1111.317253 
+L 163.589223 1111.317253 
+L 163.589223 1106.163963 
+L 151.805 1106.163963 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 151.805 1101.010673 
+L 163.700746 1101.010673 
+L 163.700746 1095.857384 
+L 151.805 1095.857384 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 151.805 1090.704094 
+L 164.221184 1090.704094 
+L 164.221184 1085.550804 
+L 151.805 1085.550804 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 151.805 1080.397514 
+L 164.407055 1080.397514 
+L 164.407055 1075.244224 
+L 151.805 1075.244224 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 151.805 1070.090934 
+L 164.89032 1070.090934 
+L 164.89032 1064.937644 
+L 151.805 1064.937644 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 151.805 1059.784355 
+L 164.89032 1059.784355 
+L 164.89032 1054.631065 
+L 151.805 1054.631065 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 151.805 1049.477775 
+L 164.927494 1049.477775 
+L 164.927494 1044.324485 
+L 151.805 1044.324485 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 151.805 1039.171195 
+L 165.113365 1039.171195 
+L 165.113365 1034.017905 
+L 151.805 1034.017905 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 151.805 1028.864615 
+L 165.224888 1028.864615 
+L 165.224888 1023.711326 
+L 151.805 1023.711326 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 151.805 1018.558036 
+L 165.224888 1018.558036 
+L 165.224888 1013.404746 
+L 151.805 1013.404746 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 151.805 1008.251456 
+L 165.819675 1008.251456 
+L 165.819675 1003.098166 
+L 151.805 1003.098166 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_78">
+    <path d="M 151.805 997.944876 
+L 166.079895 997.944876 
+L 166.079895 992.791586 
+L 151.805 992.791586 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_79">
+    <path d="M 151.805 987.638297 
+L 166.637508 987.638297 
+L 166.637508 982.485007 
+L 151.805 982.485007 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_80">
+    <path d="M 151.805 977.331717 
+L 166.674682 977.331717 
+L 166.674682 972.178427 
+L 151.805 972.178427 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_81">
+    <path d="M 151.805 967.025137 
+L 166.786204 967.025137 
+L 166.786204 961.871847 
+L 151.805 961.871847 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_82">
+    <path d="M 151.805 956.718557 
+L 166.786204 956.718557 
+L 166.786204 951.565268 
+L 151.805 951.565268 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_83">
+    <path d="M 151.805 946.411978 
+L 166.823379 946.411978 
+L 166.823379 941.258688 
+L 151.805 941.258688 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_84">
+    <path d="M 151.805 936.105398 
+L 167.269469 936.105398 
+L 167.269469 930.952108 
+L 151.805 930.952108 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_85">
+    <path d="M 151.805 925.798818 
+L 167.306643 925.798818 
+L 167.306643 920.645528 
+L 151.805 920.645528 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_86">
+    <path d="M 151.805 915.492239 
+L 167.492514 915.492239 
+L 167.492514 910.338949 
+L 151.805 910.338949 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_87">
+    <path d="M 151.805 905.185659 
+L 167.678385 905.185659 
+L 167.678385 900.032369 
+L 151.805 900.032369 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_88">
+    <path d="M 151.805 894.879079 
+L 167.975779 894.879079 
+L 167.975779 889.725789 
+L 151.805 889.725789 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_89">
+    <path d="M 151.805 884.572499 
+L 168.087302 884.572499 
+L 168.087302 879.41921 
+L 151.805 879.41921 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_90">
+    <path d="M 151.805 874.26592 
+L 168.198824 874.26592 
+L 168.198824 869.11263 
+L 151.805 869.11263 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_91">
+    <path d="M 151.805 863.95934 
+L 168.644915 863.95934 
+L 168.644915 858.80605 
+L 151.805 858.80605 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_92">
+    <path d="M 151.805 853.65276 
+L 168.756437 853.65276 
+L 168.756437 848.49947 
+L 151.805 848.49947 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_93">
+    <path d="M 151.805 843.346181 
+L 169.016657 843.346181 
+L 169.016657 838.192891 
+L 151.805 838.192891 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_94">
+    <path d="M 151.805 833.039601 
+L 169.239702 833.039601 
+L 169.239702 827.886311 
+L 151.805 827.886311 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_95">
+    <path d="M 151.805 822.733021 
+L 169.351225 822.733021 
+L 169.351225 817.579731 
+L 151.805 817.579731 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_96">
+    <path d="M 151.805 812.426441 
+L 169.648618 812.426441 
+L 169.648618 807.273152 
+L 151.805 807.273152 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_97">
+    <path d="M 151.805 802.119862 
+L 169.908838 802.119862 
+L 169.908838 796.966572 
+L 151.805 796.966572 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_98">
+    <path d="M 151.805 791.813282 
+L 170.057535 791.813282 
+L 170.057535 786.659992 
+L 151.805 786.659992 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_99">
+    <path d="M 151.805 781.506702 
+L 171.061238 781.506702 
+L 171.061238 776.353412 
+L 151.805 776.353412 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_100">
+    <path d="M 151.805 771.200123 
+L 171.395806 771.200123 
+L 171.395806 766.046833 
+L 151.805 766.046833 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_101">
+    <path d="M 151.805 760.893543 
+L 171.43298 760.893543 
+L 171.43298 755.740253 
+L 151.805 755.740253 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_102">
+    <path d="M 151.805 750.586963 
+L 171.767548 750.586963 
+L 171.767548 745.433673 
+L 151.805 745.433673 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_103">
+    <path d="M 151.805 740.280383 
+L 172.882774 740.280383 
+L 172.882774 735.127094 
+L 151.805 735.127094 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_104">
+    <path d="M 151.805 729.973804 
+L 172.957122 729.973804 
+L 172.957122 724.820514 
+L 151.805 724.820514 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_105">
+    <path d="M 151.805 719.667224 
+L 172.994297 719.667224 
+L 172.994297 714.513934 
+L 151.805 714.513934 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_106">
+    <path d="M 151.805 709.360644 
+L 173.068645 709.360644 
+L 173.068645 704.207354 
+L 151.805 704.207354 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_107">
+    <path d="M 151.805 699.054065 
+L 173.663432 699.054065 
+L 173.663432 693.900775 
+L 151.805 693.900775 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_108">
+    <path d="M 151.805 688.747485 
+L 173.849303 688.747485 
+L 173.849303 683.594195 
+L 151.805 683.594195 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_109">
+    <path d="M 151.805 678.440905 
+L 174.221045 678.440905 
+L 174.221045 673.287615 
+L 151.805 673.287615 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_110">
+    <path d="M 151.805 668.134325 
+L 174.592787 668.134325 
+L 174.592787 662.981036 
+L 151.805 662.981036 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_111">
+    <path d="M 151.805 657.827746 
+L 175.076052 657.827746 
+L 175.076052 652.674456 
+L 151.805 652.674456 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_112">
+    <path d="M 151.805 647.521166 
+L 175.224749 647.521166 
+L 175.224749 642.367876 
+L 151.805 642.367876 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_113">
+    <path d="M 151.805 637.214586 
+L 175.373446 637.214586 
+L 175.373446 632.061296 
+L 151.805 632.061296 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_114">
+    <path d="M 151.805 626.908007 
+L 175.41062 626.908007 
+L 175.41062 621.754717 
+L 151.805 621.754717 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_115">
+    <path d="M 151.805 616.601427 
+L 175.559317 616.601427 
+L 175.559317 611.448137 
+L 151.805 611.448137 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_116">
+    <path d="M 151.805 606.294847 
+L 176.82324 606.294847 
+L 176.82324 601.141557 
+L 151.805 601.141557 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_117">
+    <path d="M 151.805 595.988267 
+L 177.492375 595.988267 
+L 177.492375 590.834977 
+L 151.805 590.834977 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_118">
+    <path d="M 151.805 585.681688 
+L 177.715421 585.681688 
+L 177.715421 580.528398 
+L 151.805 580.528398 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_119">
+    <path d="M 151.805 575.375108 
+L 178.310208 575.375108 
+L 178.310208 570.221818 
+L 151.805 570.221818 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_120">
+    <path d="M 151.805 565.068528 
+L 178.533253 565.068528 
+L 178.533253 559.915238 
+L 151.805 559.915238 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_121">
+    <path d="M 151.805 554.761948 
+L 178.68195 554.761948 
+L 178.68195 549.608659 
+L 151.805 549.608659 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_122">
+    <path d="M 151.805 544.455369 
+L 178.867821 544.455369 
+L 178.867821 539.302079 
+L 151.805 539.302079 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_123">
+    <path d="M 151.805 534.148789 
+L 179.090866 534.148789 
+L 179.090866 528.995499 
+L 151.805 528.995499 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_124">
+    <path d="M 151.805 523.842209 
+L 179.871525 523.842209 
+L 179.871525 518.688919 
+L 151.805 518.688919 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_125">
+    <path d="M 151.805 513.53563 
+L 180.317615 513.53563 
+L 180.317615 508.38234 
+L 151.805 508.38234 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_126">
+    <path d="M 151.805 503.22905 
+L 180.838054 503.22905 
+L 180.838054 498.07576 
+L 151.805 498.07576 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_127">
+    <path d="M 151.805 492.92247 
+L 183.588945 492.92247 
+L 183.588945 487.76918 
+L 151.805 487.76918 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_128">
+    <path d="M 151.805 482.61589 
+L 184.629823 482.61589 
+L 184.629823 477.462601 
+L 151.805 477.462601 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_129">
+    <path d="M 151.805 472.309311 
+L 186.228314 472.309311 
+L 186.228314 467.156021 
+L 151.805 467.156021 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_130">
+    <path d="M 151.805 462.002731 
+L 187.640933 462.002731 
+L 187.640933 456.849441 
+L 151.805 456.849441 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_131">
+    <path d="M 151.805 451.696151 
+L 188.04985 451.696151 
+L 188.04985 446.542861 
+L 151.805 446.542861 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_132">
+    <path d="M 151.805 441.389572 
+L 189.127902 441.389572 
+L 189.127902 436.236282 
+L 151.805 436.236282 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_133">
+    <path d="M 151.805 431.082992 
+L 189.982908 431.082992 
+L 189.982908 425.929702 
+L 151.805 425.929702 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_134">
+    <path d="M 151.805 420.776412 
+L 191.284005 420.776412 
+L 191.284005 415.623122 
+L 151.805 415.623122 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_135">
+    <path d="M 151.805 410.469832 
+L 192.882496 410.469832 
+L 192.882496 405.316543 
+L 151.805 405.316543 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_136">
+    <path d="M 151.805 400.163253 
+L 194.480987 400.163253 
+L 194.480987 395.009963 
+L 151.805 395.009963 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_137">
+    <path d="M 151.805 389.856673 
+L 194.927077 389.856673 
+L 194.927077 384.703383 
+L 151.805 384.703383 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_138">
+    <path d="M 151.805 379.550093 
+L 195.633387 379.550093 
+L 195.633387 374.396803 
+L 151.805 374.396803 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_139">
+    <path d="M 151.805 369.243514 
+L 195.967955 369.243514 
+L 195.967955 364.090224 
+L 151.805 364.090224 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_140">
+    <path d="M 151.805 358.936934 
+L 196.376871 358.936934 
+L 196.376871 353.783644 
+L 151.805 353.783644 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_141">
+    <path d="M 151.805 348.630354 
+L 197.008833 348.630354 
+L 197.008833 343.477064 
+L 151.805 343.477064 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_142">
+    <path d="M 151.805 338.323774 
+L 199.239285 338.323774 
+L 199.239285 333.170485 
+L 151.805 333.170485 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_143">
+    <path d="M 151.805 328.017195 
+L 200.057118 328.017195 
+L 200.057118 322.863905 
+L 151.805 322.863905 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_144">
+    <path d="M 151.805 317.710615 
+L 200.763428 317.710615 
+L 200.763428 312.557325 
+L 151.805 312.557325 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_145">
+    <path d="M 151.805 307.404035 
+L 203.402796 307.404035 
+L 203.402796 302.250745 
+L 151.805 302.250745 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_146">
+    <path d="M 151.805 297.097456 
+L 203.477145 297.097456 
+L 203.477145 291.944166 
+L 151.805 291.944166 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_147">
+    <path d="M 151.805 286.790876 
+L 206.897171 286.790876 
+L 206.897171 281.637586 
+L 151.805 281.637586 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_148">
+    <path d="M 151.805 276.484296 
+L 217.305949 276.484296 
+L 217.305949 271.331006 
+L 151.805 271.331006 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_149">
+    <path d="M 151.805 266.177716 
+L 218.049433 266.177716 
+L 218.049433 261.024427 
+L 151.805 261.024427 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_150">
+    <path d="M 151.805 255.871137 
+L 220.131188 255.871137 
+L 220.131188 250.717847 
+L 151.805 250.717847 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_151">
+    <path d="M 151.805 245.564557 
+L 221.395111 245.564557 
+L 221.395111 240.411267 
+L 151.805 240.411267 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_152">
+    <path d="M 151.805 235.257977 
+L 227.937771 235.257977 
+L 227.937771 230.104687 
+L 151.805 230.104687 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_153">
+    <path d="M 151.805 224.951398 
+L 232.919115 224.951398 
+L 232.919115 219.798108 
+L 151.805 219.798108 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_154">
+    <path d="M 151.805 214.644818 
+L 233.439554 214.644818 
+L 233.439554 209.491528 
+L 151.805 209.491528 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_155">
+    <path d="M 151.805 204.338238 
+L 234.703477 204.338238 
+L 234.703477 199.184948 
+L 151.805 199.184948 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_156">
+    <path d="M 151.805 194.031658 
+L 241.80375 194.031658 
+L 241.80375 188.878369 
+L 151.805 188.878369 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_157">
+    <path d="M 151.805 183.725079 
+L 244.071376 183.725079 
+L 244.071376 178.571789 
+L 151.805 178.571789 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_158">
+    <path d="M 151.805 173.418499 
+L 245.223776 173.418499 
+L 245.223776 168.265209 
+L 151.805 168.265209 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_159">
+    <path d="M 151.805 163.111919 
+L 246.450525 163.111919 
+L 246.450525 157.958629 
+L 151.805 157.958629 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_160">
+    <path d="M 151.805 152.80534 
+L 261.914994 152.80534 
+L 261.914994 147.65205 
+L 151.805 147.65205 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_161">
+    <path d="M 151.805 142.49876 
+L 273.253127 142.49876 
+L 273.253127 137.34547 
+L 151.805 137.34547 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_162">
+    <path d="M 151.805 132.19218 
+L 273.624869 132.19218 
+L 273.624869 127.03889 
+L 151.805 127.03889 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_163">
+    <path d="M 151.805 121.8856 
+L 284.628433 121.8856 
+L 284.628433 116.732311 
+L 151.805 116.732311 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_164">
+    <path d="M 151.805 111.579021 
+L 303.95902 111.579021 
+L 303.95902 106.425731 
+L 151.805 106.425731 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_165">
+    <path d="M 151.805 101.272441 
+L 306.672737 101.272441 
+L 306.672737 96.119151 
+L 151.805 96.119151 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_166">
+    <path d="M 151.805 90.965861 
+L 309.163409 90.965861 
+L 309.163409 85.812571 
+L 151.805 85.812571 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_167">
+    <path d="M 151.805 80.659282 
+L 324.442007 80.659282 
+L 324.442007 75.505992 
+L 151.805 75.505992 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_168">
+    <path d="M 151.805 70.352702 
+L 328.902911 70.352702 
+L 328.902911 65.199412 
+L 151.805 65.199412 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_169">
+    <path d="M 151.805 60.046122 
+L 334.627739 60.046122 
+L 334.627739 54.892832 
+L 151.805 54.892832 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_170">
+    <path d="M 151.805 49.739542 
+L 384.775741 49.739542 
+L 384.775741 44.586253 
+L 151.805 44.586253 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_171">
+    <path d="M 151.805 39.432963 
+L 470.016192 39.432963 
+L 470.016192 34.279673 
+L 151.805 34.279673 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_172">
+    <path d="M 151.805 29.126383 
+L 517.004387 29.126383 
+L 517.004387 23.973093 
+L 151.805 23.973093 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_173">
+    <path d="M 151.805 18.819803 
+L 520.907679 18.819803 
+L 520.907679 13.666513 
+L 151.805 13.666513 
+z
+" clip-path="url(#pd857ae2e60)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mb6723c584c" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb6723c584c" x="151.805" y="1773.515" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="151.805" y="1787.454062" transform="rotate(-0 151.805 1787.454062)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mb6723c584c" x="226.153409" y="1773.515" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="226.153409" y="1787.454062" transform="rotate(-0 226.153409 1787.454062)">2000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mb6723c584c" x="300.501819" y="1773.515" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="300.501819" y="1787.454062" transform="rotate(-0 300.501819 1787.454062)">4000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mb6723c584c" x="374.850228" y="1773.515" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="374.850228" y="1787.454062" transform="rotate(-0 374.850228 1787.454062)">6000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mb6723c584c" x="449.198638" y="1773.515" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="449.198638" y="1787.454062" transform="rotate(-0 449.198638 1787.454062)">8000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mb6723c584c" x="523.547047" y="1773.515" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="523.547047" y="1787.454062" transform="rotate(-0 523.547047 1787.454062)">10000</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="m22646700f1" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1768.36171" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1771.831241" transform="rotate(-0 144.805 1771.831241)">Helena Rufat</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1758.05513" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1761.580912" transform="rotate(-0 144.805 1761.580912)">Salvador Sunyer</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1747.748551" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1751.218082" transform="rotate(-0 144.805 1751.218082)">Frederic Clascar</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1737.441971" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1741.751346" transform="rotate(-0 144.805 1741.751346)">Àngel Fabregat</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1727.135391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1730.604923" transform="rotate(-0 144.805 1730.604923)">Carme Guasch</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1716.828812" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1720.298343" transform="rotate(-0 144.805 1720.298343)">Jordi Sarsanedas i Vives</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1706.522232" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1709.991763" transform="rotate(-0 144.805 1709.991763)">Joaquim Folguera</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1696.215652" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1699.685183" transform="rotate(-0 144.805 1699.685183)">Anna Gual</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1685.909072" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1689.378604" transform="rotate(-0 144.805 1689.378604)">Antoni Moll</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1675.602493" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1679.072024" transform="rotate(-0 144.805 1679.072024)">Pere Prat</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1665.295913" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1668.765444" transform="rotate(-0 144.805 1668.765444)">Arnau Pons</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1654.989333" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1658.458865" transform="rotate(-0 144.805 1658.458865)">Jordi Pere Cerdà</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1644.682754" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1648.152285" transform="rotate(-0 144.805 1648.152285)">Carles Duarte</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1634.376174" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1637.845705" transform="rotate(-0 144.805 1637.845705)">Arcadi Gomila</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1624.069594" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1627.539125" transform="rotate(-0 144.805 1627.539125)">Joan-Lluís Lluís</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1613.763014" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1617.232546" transform="rotate(-0 144.805 1617.232546)">Carles Salvador</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1603.456435" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1606.982216" transform="rotate(-0 144.805 1606.982216)">Josep Maria Sala-Valldaura</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1593.149855" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1596.619386" transform="rotate(-0 144.805 1596.619386)">Joan Ferraté</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1582.843275" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1586.422181" transform="rotate(-0 144.805 1586.422181)">Jaume Agelet</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1572.536696" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1576.006227" transform="rotate(-0 144.805 1576.006227)">Salvador Perarnau</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1562.230116" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1565.699647" transform="rotate(-0 144.805 1565.699647)">Maria Josep Escrivà</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1551.923536" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1555.393067" transform="rotate(-0 144.805 1555.393067)">David Vidal</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1541.616956" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1545.142738" transform="rotate(-0 144.805 1545.142738)">Guillem Benejam</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1531.310377" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1534.779908" transform="rotate(-0 144.805 1534.779908)">Frederic Erdozaín</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1521.003797" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1524.473328" transform="rotate(-0 144.805 1524.473328)">Joan-Elies Adell</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1510.697217" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1514.166748" transform="rotate(-0 144.805 1514.166748)">Gustau Juan</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1500.390638" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1503.860169" transform="rotate(-0 144.805 1503.860169)">Marta Pessarrodona</text>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1490.084058" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1493.609839" transform="rotate(-0 144.805 1493.609839)">Olga Xirinacs i Díaz</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1479.777478" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1483.247009" transform="rotate(-0 144.805 1483.247009)">Lluís Calvo</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1469.470898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1473.049805" transform="rotate(-0 144.805 1473.049805)">Lluís Alpera</text>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1459.164319" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1462.63385" transform="rotate(-0 144.805 1462.63385)">Francesc Almela</text>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1448.857739" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1453.167114" transform="rotate(-0 144.805 1453.167114)">Àngel Ruiz i Pablo</text>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1438.551159" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1442.02069" transform="rotate(-0 144.805 1442.02069)">Camil Geis</text>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1428.244579" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1431.714111" transform="rotate(-0 144.805 1431.714111)">Xulio Ricardo Trigo</text>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1417.938" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1421.407531" transform="rotate(-0 144.805 1421.407531)">Àlex Susanna</text>
+     </g>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1407.63142" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1411.157201" transform="rotate(-0 144.805 1411.157201)">Francesc Xavier Casp</text>
+     </g>
+    </g>
+    <g id="ytick_37">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1397.32484" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1400.740465" transform="rotate(-0 144.805 1400.740465)">Ester Xargay</text>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1387.018261" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1390.487792" transform="rotate(-0 144.805 1390.487792)">Lluís Freixas</text>
+     </g>
+    </g>
+    <g id="ytick_39">
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1376.711681" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_45">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1380.181212" transform="rotate(-0 144.805 1380.181212)">Francesc Vallverdú</text>
+     </g>
+    </g>
+    <g id="ytick_40">
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1366.405101" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_46">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1369.874632" transform="rotate(-0 144.805 1369.874632)">Miquel Forteza</text>
+     </g>
+    </g>
+    <g id="ytick_41">
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1356.098521" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_47">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1359.624303" transform="rotate(-0 144.805 1359.624303)">Jordi Gebellí i Puig</text>
+     </g>
+    </g>
+    <g id="ytick_42">
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1345.791942" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_48">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1349.261473" transform="rotate(-0 144.805 1349.261473)">Sebastià Sánchez-Juan</text>
+     </g>
+    </g>
+    <g id="ytick_43">
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1335.485362" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_49">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1338.954893" transform="rotate(-0 144.805 1338.954893)">Joan Amade</text>
+     </g>
+    </g>
+    <g id="ytick_44">
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1325.178782" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_50">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1328.648314" transform="rotate(-0 144.805 1328.648314)">Biel Mercadal</text>
+     </g>
+    </g>
+    <g id="ytick_45">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1314.872203" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_51">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1318.341734" transform="rotate(-0 144.805 1318.341734)">Bartomeu Rosselló-Pòrcel</text>
+     </g>
+    </g>
+    <g id="ytick_46">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1304.565623" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_52">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1308.035154" transform="rotate(-0 144.805 1308.035154)">Susanna Rafart</text>
+     </g>
+    </g>
+    <g id="ytick_47">
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1294.259043" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_53">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1297.728574" transform="rotate(-0 144.805 1297.728574)">Vicenç Llorca</text>
+     </g>
+    </g>
+    <g id="ytick_48">
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1283.952463" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_54">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1287.421995" transform="rotate(-0 144.805 1287.421995)">Miquel Bezares</text>
+     </g>
+    </g>
+    <g id="ytick_49">
+     <g id="line2d_55">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1273.645884" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_55">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1277.115415" transform="rotate(-0 144.805 1277.115415)">Bartomeu Fiol</text>
+     </g>
+    </g>
+    <g id="ytick_50">
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1263.339304" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_56">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1266.808835" transform="rotate(-0 144.805 1266.808835)">Isabel-Clara Simó</text>
+     </g>
+    </g>
+    <g id="ytick_51">
+     <g id="line2d_57">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1253.032724" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_57">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1256.502256" transform="rotate(-0 144.805 1256.502256)">Pere Rovira</text>
+     </g>
+    </g>
+    <g id="ytick_52">
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1242.726145" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_58">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1246.251926" transform="rotate(-0 144.805 1246.251926)">Segimon Serrallonga</text>
+     </g>
+    </g>
+    <g id="ytick_53">
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1232.419565" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_59">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1235.889096" transform="rotate(-0 144.805 1235.889096)">Pere Suau</text>
+     </g>
+    </g>
+    <g id="ytick_54">
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1222.112985" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_60">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1225.582516" transform="rotate(-0 144.805 1225.582516)">Xavier Lloveras</text>
+     </g>
+    </g>
+    <g id="ytick_55">
+     <g id="line2d_61">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1211.806405" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_61">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1215.275937" transform="rotate(-0 144.805 1215.275937)">Mariàngela Vilallonga</text>
+     </g>
+    </g>
+    <g id="ytick_56">
+     <g id="line2d_62">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1201.499826" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_62">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1205.025607" transform="rotate(-0 144.805 1205.025607)">Carles Fages de Climent</text>
+     </g>
+    </g>
+    <g id="ytick_57">
+     <g id="line2d_63">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1191.193246" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_63">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1195.502621" transform="rotate(-0 144.805 1195.502621)">Maria Àngels Anglada</text>
+     </g>
+    </g>
+    <g id="ytick_58">
+     <g id="line2d_64">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1180.886666" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_64">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1184.356198" transform="rotate(-0 144.805 1184.356198)">David Jou</text>
+     </g>
+    </g>
+    <g id="ytick_59">
+     <g id="line2d_65">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1170.580087" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_65">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1174.049618" transform="rotate(-0 144.805 1174.049618)">Andreu Gomila</text>
+     </g>
+    </g>
+    <g id="ytick_60">
+     <g id="line2d_66">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1160.273507" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_66">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1163.743038" transform="rotate(-0 144.805 1163.743038)">Enric Casasses</text>
+     </g>
+    </g>
+    <g id="ytick_61">
+     <g id="line2d_67">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1149.966927" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_67">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1153.436458" transform="rotate(-0 144.805 1153.436458)">Maria Rosa Font i Massot</text>
+     </g>
+    </g>
+    <g id="ytick_62">
+     <g id="line2d_68">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1139.660347" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_68">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1143.186129" transform="rotate(-0 144.805 1143.186129)">Oriol Izquierdo</text>
+     </g>
+    </g>
+    <g id="ytick_63">
+     <g id="line2d_69">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1129.353768" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_69">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1132.823299" transform="rotate(-0 144.805 1132.823299)">Ricard Permanyer</text>
+     </g>
+    </g>
+    <g id="ytick_64">
+     <g id="line2d_70">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1119.047188" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_70">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1122.626094" transform="rotate(-0 144.805 1122.626094)">Agustí Bartra</text>
+     </g>
+    </g>
+    <g id="ytick_65">
+     <g id="line2d_71">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1108.740608" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_71">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1112.21014" transform="rotate(-0 144.805 1112.21014)">Francesc Florit</text>
+     </g>
+    </g>
+    <g id="ytick_66">
+     <g id="line2d_72">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1098.434029" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_72">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1101.90356" transform="rotate(-0 144.805 1101.90356)">Biel Mesquida</text>
+     </g>
+    </g>
+    <g id="ytick_67">
+     <g id="line2d_73">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1088.127449" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_73">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1091.59698" transform="rotate(-0 144.805 1091.59698)">Carles Grandó</text>
+     </g>
+    </g>
+    <g id="ytick_68">
+     <g id="line2d_74">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1077.820869" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_74">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1081.2904" transform="rotate(-0 144.805 1081.2904)">Daniel Martínez</text>
+     </g>
+    </g>
+    <g id="ytick_69">
+     <g id="line2d_75">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1067.514289" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_75">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1070.983821" transform="rotate(-0 144.805 1070.983821)">Enric Sòria</text>
+     </g>
+    </g>
+    <g id="ytick_70">
+     <g id="line2d_76">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1057.20771" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_76">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1060.677241" transform="rotate(-0 144.805 1060.677241)">Jaume C. Pons Alorda</text>
+     </g>
+    </g>
+    <g id="ytick_71">
+     <g id="line2d_77">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1046.90113" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_77">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1050.316755" transform="rotate(-0 144.805 1050.316755)">Josep Romeu i Figueras</text>
+     </g>
+    </g>
+    <g id="ytick_72">
+     <g id="line2d_78">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1036.59455" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_78">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1040.010175" transform="rotate(-0 144.805 1040.010175)">Damià Rotger</text>
+     </g>
+    </g>
+    <g id="ytick_73">
+     <g id="line2d_79">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1026.287971" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_79">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1029.757502" transform="rotate(-0 144.805 1029.757502)">Jordi Cornudella</text>
+     </g>
+    </g>
+    <g id="ytick_74">
+     <g id="line2d_80">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1015.981391" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_80">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1019.507172" transform="rotate(-0 144.805 1019.507172)">Garriga i Barata, Francesc</text>
+     </g>
+    </g>
+    <g id="ytick_75">
+     <g id="line2d_81">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="1005.674811" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_81">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="1009.144342" transform="rotate(-0 144.805 1009.144342)">Alfred Badia</text>
+     </g>
+    </g>
+    <g id="ytick_76">
+     <g id="line2d_82">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="995.368231" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_82">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="998.837763" transform="rotate(-0 144.805 998.837763)">Jaume Coll Mariné</text>
+     </g>
+    </g>
+    <g id="ytick_77">
+     <g id="line2d_83">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="985.061652" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_83">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="988.531183" transform="rotate(-0 144.805 988.531183)">Josep Maria López-Picó</text>
+     </g>
+    </g>
+    <g id="ytick_78">
+     <g id="line2d_84">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="974.755072" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_84">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="978.224603" transform="rotate(-0 144.805 978.224603)">Bernat Cifre</text>
+     </g>
+    </g>
+    <g id="ytick_79">
+     <g id="line2d_85">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="964.448492" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_85">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="967.918023" transform="rotate(-0 144.805 967.918023)">Xavier Bru de Sala</text>
+     </g>
+    </g>
+    <g id="ytick_80">
+     <g id="line2d_86">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="954.141913" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_86">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="957.611444" transform="rotate(-0 144.805 957.611444)">Màrius Torres</text>
+     </g>
+    </g>
+    <g id="ytick_81">
+     <g id="line2d_87">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="943.835333" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_87">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="947.304864" transform="rotate(-0 144.805 947.304864)">Jaume Pérez Montaner</text>
+     </g>
+    </g>
+    <g id="ytick_82">
+     <g id="line2d_88">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="933.528753" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_88">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="936.944378" transform="rotate(-0 144.805 936.944378)">Perejaume</text>
+     </g>
+    </g>
+    <g id="ytick_83">
+     <g id="line2d_89">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="923.222173" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_89">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="926.80108" transform="rotate(-0 144.805 926.80108)">August Bover Font</text>
+     </g>
+    </g>
+    <g id="ytick_84">
+     <g id="line2d_90">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="912.915594" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_90">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="916.385125" transform="rotate(-0 144.805 916.385125)">Joan Prat</text>
+     </g>
+    </g>
+    <g id="ytick_85">
+     <g id="line2d_91">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="902.609014" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_91">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="906.078545" transform="rotate(-0 144.805 906.078545)">Joan Manuel Pérez i Pinya</text>
+     </g>
+    </g>
+    <g id="ytick_86">
+     <g id="line2d_92">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="892.302434" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_92">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="895.771965" transform="rotate(-0 144.805 895.771965)">Nicolau Dols</text>
+     </g>
+    </g>
+    <g id="ytick_87">
+     <g id="line2d_93">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="881.995854" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_93">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="885.465386" transform="rotate(-0 144.805 885.465386)">Joan Francesc López</text>
+     </g>
+    </g>
+    <g id="ytick_88">
+     <g id="line2d_94">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="871.689275" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_94">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="875.158806" transform="rotate(-0 144.805 875.158806)">Miquel de Palol</text>
+     </g>
+    </g>
+    <g id="ytick_89">
+     <g id="line2d_95">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="861.382695" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_95">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="864.852226" transform="rotate(-0 144.805 864.852226)">Carles Miralles</text>
+     </g>
+    </g>
+    <g id="ytick_90">
+     <g id="line2d_96">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="851.076115" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_96">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="854.494865" transform="rotate(-0 144.805 854.494865)">Ponç Pons</text>
+     </g>
+    </g>
+    <g id="ytick_91">
+     <g id="line2d_97">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="840.769536" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_97">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="844.239067" transform="rotate(-0 144.805 844.239067)">Manuel Forcano</text>
+     </g>
+    </g>
+    <g id="ytick_92">
+     <g id="line2d_98">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="830.462956" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_98">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="833.932487" transform="rotate(-0 144.805 833.932487)">Carles Rebassa</text>
+     </g>
+    </g>
+    <g id="ytick_93">
+     <g id="line2d_99">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="820.156376" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_99">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="823.625907" transform="rotate(-0 144.805 823.625907)">Josep Vallverdú</text>
+     </g>
+    </g>
+    <g id="ytick_94">
+     <g id="line2d_100">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="809.849796" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_100">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="813.319328" transform="rotate(-0 144.805 813.319328)">Josep Borrell</text>
+     </g>
+    </g>
+    <g id="ytick_95">
+     <g id="line2d_101">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="799.543217" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_101">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="803.068998" transform="rotate(-0 144.805 803.068998)">Gabriel de la S.T. Sampol</text>
+     </g>
+    </g>
+    <g id="ytick_96">
+     <g id="line2d_102">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="789.236637" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_102">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="792.706168" transform="rotate(-0 144.805 792.706168)">Guillem Cabrer</text>
+     </g>
+    </g>
+    <g id="ytick_97">
+     <g id="line2d_103">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="778.930057" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_103">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="782.399589" transform="rotate(-0 144.805 782.399589)">Josep Lleonart</text>
+     </g>
+    </g>
+    <g id="ytick_98">
+     <g id="line2d_104">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="768.623478" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_104">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="772.093009" transform="rotate(-0 144.805 772.093009)">Josep Maria Llompart</text>
+     </g>
+    </g>
+    <g id="ytick_99">
+     <g id="line2d_105">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="758.316898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_105">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="761.842679" transform="rotate(-0 144.805 761.842679)">Joan Salvat-Papasseit</text>
+     </g>
+    </g>
+    <g id="ytick_100">
+     <g id="line2d_106">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="748.010318" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_106">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="751.536099" transform="rotate(-0 144.805 751.536099)">Miquel dels Sants Oliver</text>
+     </g>
+    </g>
+    <g id="ytick_101">
+     <g id="line2d_107">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="737.703738" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_107">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="741.17327" transform="rotate(-0 144.805 741.17327)">Marià Villangómez</text>
+     </g>
+    </g>
+    <g id="ytick_102">
+     <g id="line2d_108">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="727.397159" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_108">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="731.706534" transform="rotate(-0 144.805 731.706534)">Miquel Àngel Adrover</text>
+     </g>
+    </g>
+    <g id="ytick_103">
+     <g id="line2d_109">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="717.090579" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_109">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="720.56011" transform="rotate(-0 144.805 720.56011)">Albert Balasch</text>
+     </g>
+    </g>
+    <g id="ytick_104">
+     <g id="line2d_110">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="706.783999" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_110">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="710.253531" transform="rotate(-0 144.805 710.253531)">Ramon Solsona i Sancho</text>
+     </g>
+    </g>
+    <g id="ytick_105">
+     <g id="line2d_111">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="696.47742" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_111">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="699.946951" transform="rotate(-0 144.805 699.946951)">Joan Fuster</text>
+     </g>
+    </g>
+    <g id="ytick_106">
+     <g id="line2d_112">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="686.17084" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_112">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="689.640371" transform="rotate(-0 144.805 689.640371)">Carles Riera</text>
+     </g>
+    </g>
+    <g id="ytick_107">
+     <g id="line2d_113">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="675.86426" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_113">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="679.333791" transform="rotate(-0 144.805 679.333791)">Pere Gimferrer</text>
+     </g>
+    </g>
+    <g id="ytick_108">
+     <g id="line2d_114">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="665.55768" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_114">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="669.083462" transform="rotate(-0 144.805 669.083462)">Miquel Creus</text>
+     </g>
+    </g>
+    <g id="ytick_109">
+     <g id="line2d_115">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="655.251101" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_115">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="658.720632" transform="rotate(-0 144.805 658.720632)">Vicent Alonso</text>
+     </g>
+    </g>
+    <g id="ytick_110">
+     <g id="line2d_116">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="644.944521" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_116">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="648.414052" transform="rotate(-0 144.805 648.414052)">Francesc Parcerisas</text>
+     </g>
+    </g>
+    <g id="ytick_111">
+     <g id="line2d_117">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="634.637941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_117">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="638.107473" transform="rotate(-0 144.805 638.107473)">Albert Mestres</text>
+     </g>
+    </g>
+    <g id="ytick_112">
+     <g id="line2d_118">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="624.331362" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_118">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="627.800893" transform="rotate(-0 144.805 627.800893)">Miquel Lladó</text>
+     </g>
+    </g>
+    <g id="ytick_113">
+     <g id="line2d_119">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="614.024782" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_119">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="617.494313" transform="rotate(-0 144.805 617.494313)">Joan Timoner</text>
+     </g>
+    </g>
+    <g id="ytick_114">
+     <g id="line2d_120">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="603.718202" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_120">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="607.187733" transform="rotate(-0 144.805 607.187733)">Clementina Arderiu</text>
+     </g>
+    </g>
+    <g id="ytick_115">
+     <g id="line2d_121">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="593.411622" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_121">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="596.881154" transform="rotate(-0 144.805 596.881154)">Miquel Dolç Dolç</text>
+     </g>
+    </g>
+    <g id="ytick_116">
+     <g id="line2d_122">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="583.105043" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_122">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="586.574574" transform="rotate(-0 144.805 586.574574)">Sebastià Alzamora</text>
+     </g>
+    </g>
+    <g id="ytick_117">
+     <g id="line2d_123">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="572.798463" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_123">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="576.267994" transform="rotate(-0 144.805 576.267994)">Rafael Catardi</text>
+     </g>
+    </g>
+    <g id="ytick_118">
+     <g id="line2d_124">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="562.491883" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_124">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="566.017665" transform="rotate(-0 144.805 566.017665)">Carles Camps</text>
+     </g>
+    </g>
+    <g id="ytick_119">
+     <g id="line2d_125">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="552.185304" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_125">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="555.654835" transform="rotate(-0 144.805 555.654835)">Tomàs Garcés</text>
+     </g>
+    </g>
+    <g id="ytick_120">
+     <g id="line2d_126">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="541.878724" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_126">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="545.294349" transform="rotate(-0 144.805 545.294349)">Magí Morera</text>
+     </g>
+    </g>
+    <g id="ytick_121">
+     <g id="line2d_127">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="531.572144" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_127">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="535.041675" transform="rotate(-0 144.805 535.041675)">Bonaventura Gassol</text>
+     </g>
+    </g>
+    <g id="ytick_122">
+     <g id="line2d_128">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="521.265564" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_128">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="524.735096" transform="rotate(-0 144.805 524.735096)">Ramon Miquel</text>
+     </g>
+    </g>
+    <g id="ytick_123">
+     <g id="line2d_129">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="510.958985" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_129">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="514.428516" transform="rotate(-0 144.805 514.428516)">Bernat Artola</text>
+     </g>
+    </g>
+    <g id="ytick_124">
+     <g id="line2d_130">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="500.652405" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_130">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="504.231311" transform="rotate(-0 144.805 504.231311)">Antoni Puigvert</text>
+     </g>
+    </g>
+    <g id="ytick_125">
+     <g id="line2d_131">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="490.345825" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_131">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="493.871607" transform="rotate(-0 144.805 493.871607)">Salvador Espriu</text>
+     </g>
+    </g>
+    <g id="ytick_126">
+     <g id="line2d_132">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="480.039246" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_132">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="483.508777" transform="rotate(-0 144.805 483.508777)">Joan Maragall</text>
+     </g>
+    </g>
+    <g id="ytick_127">
+     <g id="line2d_133">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="469.732666" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_133">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="474.042041" transform="rotate(-0 144.805 474.042041)">Àngel Terrón</text>
+     </g>
+    </g>
+    <g id="ytick_128">
+     <g id="line2d_134">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="459.426086" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_134">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="462.895617" transform="rotate(-0 144.805 462.895617)">Joan Brossa</text>
+     </g>
+    </g>
+    <g id="ytick_129">
+     <g id="line2d_135">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="449.119506" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_135">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="452.698413" transform="rotate(-0 144.805 452.698413)">Ramir Augé</text>
+     </g>
+    </g>
+    <g id="ytick_130">
+     <g id="line2d_136">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="438.812927" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_136">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="442.282458" transform="rotate(-0 144.805 442.282458)">Feliu Formosa</text>
+     </g>
+    </g>
+    <g id="ytick_131">
+     <g id="line2d_137">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="428.506347" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_137">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="431.975878" transform="rotate(-0 144.805 431.975878)">Joan Pons Marquès</text>
+     </g>
+    </g>
+    <g id="ytick_132">
+     <g id="line2d_138">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="418.199767" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_138">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="421.669298" transform="rotate(-0 144.805 421.669298)">Pere Gomila</text>
+     </g>
+    </g>
+    <g id="ytick_133">
+     <g id="line2d_139">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="407.893188" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_139">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="411.362719" transform="rotate(-0 144.805 411.362719)">Jordi Llavina</text>
+     </g>
+    </g>
+    <g id="ytick_134">
+     <g id="line2d_140">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="397.586608" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_140">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="401.895983" transform="rotate(-0 144.805 401.895983)">Miquel Àngel Llauger</text>
+     </g>
+    </g>
+    <g id="ytick_135">
+     <g id="line2d_141">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="387.280028" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_141">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="390.749559" transform="rotate(-0 144.805 390.749559)">Joan Alcover</text>
+     </g>
+    </g>
+    <g id="ytick_136">
+     <g id="line2d_142">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="376.973448" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_142">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="380.44298" transform="rotate(-0 144.805 380.44298)">Joan Teixidor</text>
+     </g>
+    </g>
+    <g id="ytick_137">
+     <g id="line2d_143">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="366.666869" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_143">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="370.1364" transform="rotate(-0 144.805 370.1364)">Carles Riba</text>
+     </g>
+    </g>
+    <g id="ytick_138">
+     <g id="line2d_144">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="356.360289" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_144">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="359.82982" transform="rotate(-0 144.805 359.82982)">Txema Martínez</text>
+     </g>
+    </g>
+    <g id="ytick_139">
+     <g id="line2d_145">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="346.053709" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_145">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="349.52324" transform="rotate(-0 144.805 349.52324)">Jaume Bofill</text>
+     </g>
+    </g>
+    <g id="ytick_140">
+     <g id="line2d_146">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="335.74713" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_146">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="339.216661" transform="rotate(-0 144.805 339.216661)">Piera i Rubió, Josep</text>
+     </g>
+    </g>
+    <g id="ytick_141">
+     <g id="line2d_147">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="325.44055" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_147">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="328.910081" transform="rotate(-0 144.805 328.910081)">Rosa Leveroni</text>
+     </g>
+    </g>
+    <g id="ytick_142">
+     <g id="line2d_148">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="315.13397" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_148">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="318.659751" transform="rotate(-0 144.805 318.659751)">Josep Sebastià Pons</text>
+     </g>
+    </g>
+    <g id="ytick_143">
+     <g id="line2d_149">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="304.82739" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_149">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="308.296922" transform="rotate(-0 144.805 308.296922)">Josep Iglésies</text>
+     </g>
+    </g>
+    <g id="ytick_144">
+     <g id="line2d_150">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="294.520811" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_150">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="297.990342" transform="rotate(-0 144.805 297.990342)">Maria Antònia Salvà</text>
+     </g>
+    </g>
+    <g id="ytick_145">
+     <g id="line2d_151">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="284.214231" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_151">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="288.523606" transform="rotate(-0 144.805 288.523606)">Àngel Guimerà</text>
+     </g>
+    </g>
+    <g id="ytick_146">
+     <g id="line2d_152">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="273.907651" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_152">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="277.433432" transform="rotate(-0 144.805 277.433432)">Màrius Sampere</text>
+     </g>
+    </g>
+    <g id="ytick_147">
+     <g id="line2d_153">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="263.601071" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_153">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="267.070603" transform="rotate(-0 144.805 267.070603)">Pau Sais</text>
+     </g>
+    </g>
+    <g id="ytick_148">
+     <g id="line2d_154">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="253.294492" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_154">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="256.764023" transform="rotate(-0 144.805 256.764023)">Marià Manent</text>
+     </g>
+    </g>
+    <g id="ytick_149">
+     <g id="line2d_155">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="242.987912" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_155">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="246.513693" transform="rotate(-0 144.805 246.513693)">Gerard Vergés</text>
+     </g>
+    </g>
+    <g id="ytick_150">
+     <g id="line2d_156">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="232.681332" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_156">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="236.150864" transform="rotate(-0 144.805 236.150864)">Bonaventura Ubach</text>
+     </g>
+    </g>
+    <g id="ytick_151">
+     <g id="line2d_157">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="222.374753" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_157">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="225.844284" transform="rotate(-0 144.805 225.844284)">Gabriel Ferrater</text>
+     </g>
+    </g>
+    <g id="ytick_152">
+     <g id="line2d_158">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="212.068173" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_158">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="215.537704" transform="rotate(-0 144.805 215.537704)">J. V. Foix</text>
+     </g>
+    </g>
+    <g id="ytick_153">
+     <g id="line2d_159">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="201.761593" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_159">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="205.231124" transform="rotate(-0 144.805 205.231124)">Maria Mercè Marçal</text>
+     </g>
+    </g>
+    <g id="ytick_154">
+     <g id="line2d_160">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="191.455013" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_160">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="194.924545" transform="rotate(-0 144.805 194.924545)">Joan Valls</text>
+     </g>
+    </g>
+    <g id="ytick_155">
+     <g id="line2d_161">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="181.148434" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_161">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="184.617965" transform="rotate(-0 144.805 184.617965)">Llorenç Moyà</text>
+     </g>
+    </g>
+    <g id="ytick_156">
+     <g id="line2d_162">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="170.841854" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_162">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="174.367635" transform="rotate(-0 144.805 174.367635)">Verdaguer i Santaló, Jacint</text>
+     </g>
+    </g>
+    <g id="ytick_157">
+     <g id="line2d_163">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="160.535274" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_163">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="164.004806" transform="rotate(-0 144.805 164.004806)">Arnau Barios</text>
+     </g>
+    </g>
+    <g id="ytick_158">
+     <g id="line2d_164">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="150.228695" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_164">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="153.698226" transform="rotate(-0 144.805 153.698226)">Salvador Oliva i Llinàs</text>
+     </g>
+    </g>
+    <g id="ytick_159">
+     <g id="line2d_165">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="139.922115" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_165">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="143.391646" transform="rotate(-0 144.805 143.391646)">Joan Vinyoli</text>
+     </g>
+    </g>
+    <g id="ytick_160">
+     <g id="line2d_166">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="129.615535" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_166">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="133.085066" transform="rotate(-0 144.805 133.085066)">Llorenç Riber</text>
+     </g>
+    </g>
+    <g id="ytick_161">
+     <g id="line2d_167">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="119.308955" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_167">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="122.778487" transform="rotate(-0 144.805 122.778487)">Narcís Comadira</text>
+     </g>
+    </g>
+    <g id="ytick_162">
+     <g id="line2d_168">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="109.002376" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_168">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="112.528157" transform="rotate(-0 144.805 112.528157)">Miquel Costa i Llobera</text>
+     </g>
+    </g>
+    <g id="ytick_163">
+     <g id="line2d_169">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="98.695796" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_169">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="102.165327" transform="rotate(-0 144.805 102.165327)">Blai Bonet</text>
+     </g>
+    </g>
+    <g id="ytick_164">
+     <g id="line2d_170">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="88.389216" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_170">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="91.858748" transform="rotate(-0 144.805 91.858748)">Joan Oliver</text>
+     </g>
+    </g>
+    <g id="ytick_165">
+     <g id="line2d_171">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="78.082637" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_171">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="81.552168" transform="rotate(-0 144.805 81.552168)">Joan Francesc Mira</text>
+     </g>
+    </g>
+    <g id="ytick_166">
+     <g id="line2d_172">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="67.776057" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_172">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="71.245588" transform="rotate(-0 144.805 71.245588)">Carles Cardó</text>
+     </g>
+    </g>
+    <g id="ytick_167">
+     <g id="line2d_173">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="57.469477" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_173">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="60.939008" transform="rotate(-0 144.805 60.939008)">Vicent Andrés Estellés</text>
+     </g>
+    </g>
+    <g id="ytick_168">
+     <g id="line2d_174">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="47.162897" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_174">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="50.688679" transform="rotate(-0 144.805 50.688679)">Josep Maria de Sagarra</text>
+     </g>
+    </g>
+    <g id="ytick_169">
+     <g id="line2d_175">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="36.856318" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_175">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="40.271943" transform="rotate(-0 144.805 40.271943)">Joan Margarit</text>
+     </g>
+    </g>
+    <g id="ytick_170">
+     <g id="line2d_176">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="26.549738" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_176">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="30.019269" transform="rotate(-0 144.805 30.019269)">Miquel Martí i Pol</text>
+     </g>
+    </g>
+    <g id="ytick_171">
+     <g id="line2d_177">
+      <g>
+       <use xlink:href="#m22646700f1" x="151.805" y="16.243158" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_177">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="144.805" y="19.76894" transform="rotate(-0 144.805 19.76894)">Josep Carner</text>
+     </g>
+    </g>
+    <g id="text_178">
+     <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="17.659687" y="892.302434" transform="rotate(-90 17.659687 892.302434)">autor</text>
+    </g>
+   </g>
+   <g id="patch_174">
+    <path d="M 151.805 1773.515 
+L 151.805 11.089868 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_175">
+    <path d="M 565.2 1773.515 
+L 565.2 11.089868 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_176">
+    <path d="M 151.805 1773.515 
+L 565.2 1773.515 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_177">
+    <path d="M 151.805 11.089868 
+L 565.2 11.089868 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.250621" y="1770.86171" transform="rotate(-0 159.250621 1770.86171)">0.06%</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.250621" y="1760.55513" transform="rotate(-0 159.250621 1760.55513)">0.06%</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.32497" y="1750.248551" transform="rotate(-0 159.32497 1750.248551)">0.06%</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.548015" y="1739.941971" transform="rotate(-0 159.548015 1739.941971)">0.06%</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.659538" y="1729.635391" transform="rotate(-0 159.659538 1729.635391)">0.07%</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.659538" y="1719.328812" transform="rotate(-0 159.659538 1719.328812)">0.07%</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.696712" y="1709.022232" transform="rotate(-0 159.696712 1709.022232)">0.07%</text>
+   </g>
+   <g id="text_186">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.696712" y="1698.715652" transform="rotate(-0 159.696712 1698.715652)">0.07%</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.956931" y="1688.409072" transform="rotate(-0 159.956931 1688.409072)">0.07%</text>
+   </g>
+   <g id="text_188">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.994106" y="1678.102493" transform="rotate(-0 159.994106 1678.102493)">0.07%</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="159.994106" y="1667.795913" transform="rotate(-0 159.994106 1667.795913)">0.07%</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.03128" y="1657.489333" transform="rotate(-0 160.03128 1657.489333)">0.07%</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.068454" y="1647.182754" transform="rotate(-0 160.068454 1647.182754)">0.07%</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.179977" y="1636.876174" transform="rotate(-0 160.179977 1636.876174)">0.08%</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.328673" y="1626.569594" transform="rotate(-0 160.328673 1626.569594)">0.08%</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.365848" y="1616.263014" transform="rotate(-0 160.365848 1616.263014)">0.08%</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.403022" y="1605.956435" transform="rotate(-0 160.403022 1605.956435)">0.08%</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.403022" y="1595.649855" transform="rotate(-0 160.403022 1595.649855)">0.08%</text>
+   </g>
+   <g id="text_197">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.626067" y="1585.343275" transform="rotate(-0 160.626067 1585.343275)">0.08%</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.700415" y="1575.036696" transform="rotate(-0 160.700415 1575.036696)">0.08%</text>
+   </g>
+   <g id="text_199">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.73759" y="1564.730116" transform="rotate(-0 160.73759 1564.730116)">0.08%</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="160.849112" y="1554.423536" transform="rotate(-0 160.849112 1554.423536)">0.09%</text>
+   </g>
+   <g id="text_201">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="161.18368" y="1544.116956" transform="rotate(-0 161.18368 1544.116956)">0.09%</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="161.332377" y="1533.810377" transform="rotate(-0 161.332377 1533.810377)">0.09%</text>
+   </g>
+   <g id="text_203">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="161.369551" y="1523.503797" transform="rotate(-0 161.369551 1523.503797)">0.09%</text>
+   </g>
+   <g id="text_204">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="161.369551" y="1513.197217" transform="rotate(-0 161.369551 1513.197217)">0.09%</text>
+   </g>
+   <g id="text_205">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="161.778467" y="1502.890638" transform="rotate(-0 161.778467 1502.890638)">0.10%</text>
+   </g>
+   <g id="text_206">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="161.88999" y="1492.584058" transform="rotate(-0 161.88999 1492.584058)">0.10%</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="161.964338" y="1482.277478" transform="rotate(-0 161.964338 1482.277478)">0.10%</text>
+   </g>
+   <g id="text_208">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="162.261732" y="1471.970898" transform="rotate(-0 162.261732 1471.970898)">0.11%</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="162.410429" y="1461.664319" transform="rotate(-0 162.410429 1461.664319)">0.11%</text>
+   </g>
+   <g id="text_210">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="162.484777" y="1451.357739" transform="rotate(-0 162.484777 1451.357739)">0.11%</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="162.819345" y="1441.051159" transform="rotate(-0 162.819345 1441.051159)">0.12%</text>
+   </g>
+   <g id="text_212">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="162.930868" y="1430.744579" transform="rotate(-0 162.930868 1430.744579)">0.12%</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="163.005216" y="1420.438" transform="rotate(-0 163.005216 1420.438)">0.12%</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="163.005216" y="1410.13142" transform="rotate(-0 163.005216 1410.13142)">0.12%</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="163.265436" y="1399.82484" transform="rotate(-0 163.265436 1399.82484)">0.12%</text>
+   </g>
+   <g id="text_216">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="163.674352" y="1389.518261" transform="rotate(-0 163.674352 1389.518261)">0.13%</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="163.674352" y="1379.211681" transform="rotate(-0 163.674352 1379.211681)">0.13%</text>
+   </g>
+   <g id="text_218">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="163.7487" y="1368.905101" transform="rotate(-0 163.7487 1368.905101)">0.13%</text>
+   </g>
+   <g id="text_219">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="163.897397" y="1358.598521" transform="rotate(-0 163.897397 1358.598521)">0.13%</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="163.971745" y="1348.291942" transform="rotate(-0 163.971745 1348.291942)">0.14%</text>
+   </g>
+   <g id="text_221">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="164.00892" y="1337.985362" transform="rotate(-0 164.00892 1337.985362)">0.14%</text>
+   </g>
+   <g id="text_222">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="164.194791" y="1327.678782" transform="rotate(-0 164.194791 1327.678782)">0.14%</text>
+   </g>
+   <g id="text_223">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="164.194791" y="1317.372203" transform="rotate(-0 164.194791 1317.372203)">0.14%</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="164.343488" y="1307.065623" transform="rotate(-0 164.343488 1307.065623)">0.14%</text>
+   </g>
+   <g id="text_225">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="164.343488" y="1296.759043" transform="rotate(-0 164.343488 1296.759043)">0.14%</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="164.640881" y="1286.452463" transform="rotate(-0 164.640881 1286.452463)">0.15%</text>
+   </g>
+   <g id="text_227">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="164.863926" y="1276.145884" transform="rotate(-0 164.863926 1276.145884)">0.15%</text>
+   </g>
+   <g id="text_228">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="165.570236" y="1265.839304" transform="rotate(-0 165.570236 1265.839304)">0.16%</text>
+   </g>
+   <g id="text_229">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="165.60741" y="1255.532724" transform="rotate(-0 165.60741 1255.532724)">0.16%</text>
+   </g>
+   <g id="text_230">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="165.60741" y="1245.226145" transform="rotate(-0 165.60741 1245.226145)">0.16%</text>
+   </g>
+   <g id="text_231">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="165.718933" y="1234.919565" transform="rotate(-0 165.718933 1234.919565)">0.16%</text>
+   </g>
+   <g id="text_232">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="165.793281" y="1224.612985" transform="rotate(-0 165.793281 1224.612985)">0.17%</text>
+   </g>
+   <g id="text_233">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="165.941978" y="1214.306405" transform="rotate(-0 165.941978 1214.306405)">0.17%</text>
+   </g>
+   <g id="text_234">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="166.165024" y="1203.999826" transform="rotate(-0 166.165024 1203.999826)">0.17%</text>
+   </g>
+   <g id="text_235">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="166.202198" y="1193.693246" transform="rotate(-0 166.202198 1193.693246)">0.17%</text>
+   </g>
+   <g id="text_236">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="166.350895" y="1183.386666" transform="rotate(-0 166.350895 1183.386666)">0.17%</text>
+   </g>
+   <g id="text_237">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="166.536766" y="1173.080087" transform="rotate(-0 166.536766 1173.080087)">0.18%</text>
+   </g>
+   <g id="text_238">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="166.685462" y="1162.773507" transform="rotate(-0 166.685462 1162.773507)">0.18%</text>
+   </g>
+   <g id="text_239">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="166.685462" y="1152.466927" transform="rotate(-0 166.685462 1152.466927)">0.18%</text>
+   </g>
+   <g id="text_240">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="167.094379" y="1142.160347" transform="rotate(-0 167.094379 1142.160347)">0.19%</text>
+   </g>
+   <g id="text_241">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="167.205901" y="1131.853768" transform="rotate(-0 167.205901 1131.853768)">0.19%</text>
+   </g>
+   <g id="text_242">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="167.243075" y="1121.547188" transform="rotate(-0 167.243075 1121.547188)">0.19%</text>
+   </g>
+   <g id="text_243">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="167.28025" y="1111.240608" transform="rotate(-0 167.28025 1111.240608)">0.19%</text>
+   </g>
+   <g id="text_244">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="167.391772" y="1100.934029" transform="rotate(-0 167.391772 1100.934029)">0.19%</text>
+   </g>
+   <g id="text_245">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="167.912211" y="1090.627449" transform="rotate(-0 167.912211 1090.627449)">0.20%</text>
+   </g>
+   <g id="text_246">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="168.098082" y="1080.320869" transform="rotate(-0 168.098082 1080.320869)">0.20%</text>
+   </g>
+   <g id="text_247">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="168.581347" y="1070.014289" transform="rotate(-0 168.581347 1070.014289)">0.21%</text>
+   </g>
+   <g id="text_248">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="168.581347" y="1059.70771" transform="rotate(-0 168.581347 1059.70771)">0.21%</text>
+   </g>
+   <g id="text_249">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="168.618521" y="1049.40113" transform="rotate(-0 168.618521 1049.40113)">0.21%</text>
+   </g>
+   <g id="text_250">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="168.804392" y="1039.09455" transform="rotate(-0 168.804392 1039.09455)">0.21%</text>
+   </g>
+   <g id="text_251">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="168.915915" y="1028.787971" transform="rotate(-0 168.915915 1028.787971)">0.22%</text>
+   </g>
+   <g id="text_252">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="168.915915" y="1018.481391" transform="rotate(-0 168.915915 1018.481391)">0.22%</text>
+   </g>
+   <g id="text_253">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="169.510702" y="1008.174811" transform="rotate(-0 169.510702 1008.174811)">0.22%</text>
+   </g>
+   <g id="text_254">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="169.770921" y="997.868231" transform="rotate(-0 169.770921 997.868231)">0.23%</text>
+   </g>
+   <g id="text_255">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="170.328534" y="987.561652" transform="rotate(-0 170.328534 987.561652)">0.24%</text>
+   </g>
+   <g id="text_256">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="170.365709" y="977.255072" transform="rotate(-0 170.365709 977.255072)">0.24%</text>
+   </g>
+   <g id="text_257">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="170.477231" y="966.948492" transform="rotate(-0 170.477231 966.948492)">0.24%</text>
+   </g>
+   <g id="text_258">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="170.477231" y="956.641913" transform="rotate(-0 170.477231 956.641913)">0.24%</text>
+   </g>
+   <g id="text_259">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="170.514405" y="946.335333" transform="rotate(-0 170.514405 946.335333)">0.24%</text>
+   </g>
+   <g id="text_260">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="170.960496" y="936.028753" transform="rotate(-0 170.960496 936.028753)">0.25%</text>
+   </g>
+   <g id="text_261">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="170.99767" y="925.722173" transform="rotate(-0 170.99767 925.722173)">0.25%</text>
+   </g>
+   <g id="text_262">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="171.183541" y="915.415594" transform="rotate(-0 171.183541 915.415594)">0.25%</text>
+   </g>
+   <g id="text_263">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="171.369412" y="905.109014" transform="rotate(-0 171.369412 905.109014)">0.25%</text>
+   </g>
+   <g id="text_264">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="171.666806" y="894.802434" transform="rotate(-0 171.666806 894.802434)">0.26%</text>
+   </g>
+   <g id="text_265">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="171.778328" y="884.495854" transform="rotate(-0 171.778328 884.495854)">0.26%</text>
+   </g>
+   <g id="text_266">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="171.889851" y="874.189275" transform="rotate(-0 171.889851 874.189275)">0.26%</text>
+   </g>
+   <g id="text_267">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="172.335942" y="863.882695" transform="rotate(-0 172.335942 863.882695)">0.27%</text>
+   </g>
+   <g id="text_268">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="172.447464" y="853.576115" transform="rotate(-0 172.447464 853.576115)">0.27%</text>
+   </g>
+   <g id="text_269">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="172.707684" y="843.269536" transform="rotate(-0 172.707684 843.269536)">0.28%</text>
+   </g>
+   <g id="text_270">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="172.930729" y="832.962956" transform="rotate(-0 172.930729 832.962956)">0.28%</text>
+   </g>
+   <g id="text_271">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="173.042251" y="822.656376" transform="rotate(-0 173.042251 822.656376)">0.28%</text>
+   </g>
+   <g id="text_272">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="173.339645" y="812.349796" transform="rotate(-0 173.339645 812.349796)">0.29%</text>
+   </g>
+   <g id="text_273">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="173.599864" y="802.043217" transform="rotate(-0 173.599864 802.043217)">0.29%</text>
+   </g>
+   <g id="text_274">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="173.748561" y="791.736637" transform="rotate(-0 173.748561 791.736637)">0.29%</text>
+   </g>
+   <g id="text_275">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="174.752265" y="781.430057" transform="rotate(-0 174.752265 781.430057)">0.31%</text>
+   </g>
+   <g id="text_276">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="175.086833" y="771.123478" transform="rotate(-0 175.086833 771.123478)">0.31%</text>
+   </g>
+   <g id="text_277">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="175.124007" y="760.816898" transform="rotate(-0 175.124007 760.816898)">0.31%</text>
+   </g>
+   <g id="text_278">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="175.458575" y="750.510318" transform="rotate(-0 175.458575 750.510318)">0.32%</text>
+   </g>
+   <g id="text_279">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="176.573801" y="740.203738" transform="rotate(-0 176.573801 740.203738)">0.34%</text>
+   </g>
+   <g id="text_280">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="176.648149" y="729.897159" transform="rotate(-0 176.648149 729.897159)">0.34%</text>
+   </g>
+   <g id="text_281">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="176.685323" y="719.590579" transform="rotate(-0 176.685323 719.590579)">0.34%</text>
+   </g>
+   <g id="text_282">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="176.759672" y="709.283999" transform="rotate(-0 176.759672 709.283999)">0.34%</text>
+   </g>
+   <g id="text_283">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="177.354459" y="698.97742" transform="rotate(-0 177.354459 698.97742)">0.35%</text>
+   </g>
+   <g id="text_284">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="177.54033" y="688.67084" transform="rotate(-0 177.54033 688.67084)">0.35%</text>
+   </g>
+   <g id="text_285">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="177.912072" y="678.36426" transform="rotate(-0 177.912072 678.36426)">0.36%</text>
+   </g>
+   <g id="text_286">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="178.283814" y="668.05768" transform="rotate(-0 178.283814 668.05768)">0.37%</text>
+   </g>
+   <g id="text_287">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="178.767079" y="657.751101" transform="rotate(-0 178.767079 657.751101)">0.37%</text>
+   </g>
+   <g id="text_288">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="178.915776" y="647.444521" transform="rotate(-0 178.915776 647.444521)">0.38%</text>
+   </g>
+   <g id="text_289">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="179.064473" y="637.137941" transform="rotate(-0 179.064473 637.137941)">0.38%</text>
+   </g>
+   <g id="text_290">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="179.101647" y="626.831362" transform="rotate(-0 179.101647 626.831362)">0.38%</text>
+   </g>
+   <g id="text_291">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="179.250344" y="616.524782" transform="rotate(-0 179.250344 616.524782)">0.38%</text>
+   </g>
+   <g id="text_292">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="180.514267" y="606.218202" transform="rotate(-0 180.514267 606.218202)">0.40%</text>
+   </g>
+   <g id="text_293">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="181.183402" y="595.911622" transform="rotate(-0 181.183402 595.911622)">0.41%</text>
+   </g>
+   <g id="text_294">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="181.406447" y="585.605043" transform="rotate(-0 181.406447 585.605043)">0.42%</text>
+   </g>
+   <g id="text_295">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="182.001235" y="575.298463" transform="rotate(-0 182.001235 575.298463)">0.42%</text>
+   </g>
+   <g id="text_296">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="182.22428" y="564.991883" transform="rotate(-0 182.22428 564.991883)">0.43%</text>
+   </g>
+   <g id="text_297">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="182.372977" y="554.685304" transform="rotate(-0 182.372977 554.685304)">0.43%</text>
+   </g>
+   <g id="text_298">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="182.558848" y="544.378724" transform="rotate(-0 182.558848 544.378724)">0.43%</text>
+   </g>
+   <g id="text_299">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="182.781893" y="534.072144" transform="rotate(-0 182.781893 534.072144)">0.44%</text>
+   </g>
+   <g id="text_300">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="183.562551" y="523.765564" transform="rotate(-0 183.562551 523.765564)">0.45%</text>
+   </g>
+   <g id="text_301">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="184.008642" y="513.458985" transform="rotate(-0 184.008642 513.458985)">0.46%</text>
+   </g>
+   <g id="text_302">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="184.529081" y="503.152405" transform="rotate(-0 184.529081 503.152405)">0.47%</text>
+   </g>
+   <g id="text_303">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="187.279972" y="492.845825" transform="rotate(-0 187.279972 492.845825)">0.51%</text>
+   </g>
+   <g id="text_304">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="188.32085" y="482.539246" transform="rotate(-0 188.32085 482.539246)">0.53%</text>
+   </g>
+   <g id="text_305">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="189.91934" y="472.232666" transform="rotate(-0 189.91934 472.232666)">0.55%</text>
+   </g>
+   <g id="text_306">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="191.33196" y="461.926086" transform="rotate(-0 191.33196 461.926086)">0.57%</text>
+   </g>
+   <g id="text_307">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="191.740876" y="451.619506" transform="rotate(-0 191.740876 451.619506)">0.58%</text>
+   </g>
+   <g id="text_308">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="192.818928" y="441.312927" transform="rotate(-0 192.818928 441.312927)">0.60%</text>
+   </g>
+   <g id="text_309">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="193.673935" y="431.006347" transform="rotate(-0 193.673935 431.006347)">0.61%</text>
+   </g>
+   <g id="text_310">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="194.975032" y="420.699767" transform="rotate(-0 194.975032 420.699767)">0.63%</text>
+   </g>
+   <g id="text_311">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="196.573523" y="410.393188" transform="rotate(-0 196.573523 410.393188)">0.66%</text>
+   </g>
+   <g id="text_312">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="198.172014" y="400.086608" transform="rotate(-0 198.172014 400.086608)">0.68%</text>
+   </g>
+   <g id="text_313">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="198.618104" y="389.780028" transform="rotate(-0 198.618104 389.780028)">0.69%</text>
+   </g>
+   <g id="text_314">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="199.324414" y="379.473448" transform="rotate(-0 199.324414 379.473448)">0.70%</text>
+   </g>
+   <g id="text_315">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="199.658982" y="369.166869" transform="rotate(-0 199.658982 369.166869)">0.71%</text>
+   </g>
+   <g id="text_316">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="200.067898" y="358.860289" transform="rotate(-0 200.067898 358.860289)">0.71%</text>
+   </g>
+   <g id="text_317">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="200.69986" y="348.553709" transform="rotate(-0 200.69986 348.553709)">0.72%</text>
+   </g>
+   <g id="text_318">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="202.930312" y="338.24713" transform="rotate(-0 202.930312 338.24713)">0.76%</text>
+   </g>
+   <g id="text_319">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="203.748145" y="327.94055" transform="rotate(-0 203.748145 327.94055)">0.77%</text>
+   </g>
+   <g id="text_320">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="204.454454" y="317.63397" transform="rotate(-0 204.454454 317.63397)">0.78%</text>
+   </g>
+   <g id="text_321">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="207.093823" y="307.32739" transform="rotate(-0 207.093823 307.32739)">0.83%</text>
+   </g>
+   <g id="text_322">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="207.168171" y="297.020811" transform="rotate(-0 207.168171 297.020811)">0.83%</text>
+   </g>
+   <g id="text_323">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="210.588198" y="286.714231" transform="rotate(-0 210.588198 286.714231)">0.88%</text>
+   </g>
+   <g id="text_324">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="220.996975" y="276.407651" transform="rotate(-0 220.996975 276.407651)">1.05%</text>
+   </g>
+   <g id="text_325">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="221.74046" y="266.101071" transform="rotate(-0 221.74046 266.101071)">1.06%</text>
+   </g>
+   <g id="text_326">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="223.822215" y="255.794492" transform="rotate(-0 223.822215 255.794492)">1.10%</text>
+   </g>
+   <g id="text_327">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="225.086138" y="245.487912" transform="rotate(-0 225.086138 245.487912)">1.12%</text>
+   </g>
+   <g id="text_328">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="231.628798" y="235.181332" transform="rotate(-0 231.628798 235.181332)">1.22%</text>
+   </g>
+   <g id="text_329">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="236.610141" y="224.874753" transform="rotate(-0 236.610141 224.874753)">1.30%</text>
+   </g>
+   <g id="text_330">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="237.13058" y="214.568173" transform="rotate(-0 237.13058 214.568173)">1.31%</text>
+   </g>
+   <g id="text_331">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="238.394503" y="204.261593" transform="rotate(-0 238.394503 204.261593)">1.33%</text>
+   </g>
+   <g id="text_332">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="245.494776" y="193.955013" transform="rotate(-0 245.494776 193.955013)">1.44%</text>
+   </g>
+   <g id="text_333">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="247.762403" y="183.648434" transform="rotate(-0 247.762403 183.648434)">1.48%</text>
+   </g>
+   <g id="text_334">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="248.914803" y="173.341854" transform="rotate(-0 248.914803 173.341854)">1.50%</text>
+   </g>
+   <g id="text_335">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="250.141552" y="163.035274" transform="rotate(-0 250.141552 163.035274)">1.52%</text>
+   </g>
+   <g id="text_336">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="265.606021" y="152.728695" transform="rotate(-0 265.606021 152.728695)">1.76%</text>
+   </g>
+   <g id="text_337">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="276.944154" y="142.422115" transform="rotate(-0 276.944154 142.422115)">1.95%</text>
+   </g>
+   <g id="text_338">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="277.315896" y="132.115535" transform="rotate(-0 277.315896 132.115535)">1.95%</text>
+   </g>
+   <g id="text_339">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="288.31946" y="121.808955" transform="rotate(-0 288.31946 121.808955)">2.13%</text>
+   </g>
+   <g id="text_340">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="307.650047" y="111.502376" transform="rotate(-0 307.650047 111.502376)">2.44%</text>
+   </g>
+   <g id="text_341">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="310.363764" y="101.195796" transform="rotate(-0 310.363764 101.195796)">2.48%</text>
+   </g>
+   <g id="text_342">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="312.854435" y="90.889216" transform="rotate(-0 312.854435 90.889216)">2.52%</text>
+   </g>
+   <g id="text_343">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="328.133033" y="80.582637" transform="rotate(-0 328.133033 80.582637)">2.77%</text>
+   </g>
+   <g id="text_344">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="332.593938" y="70.276057" transform="rotate(-0 332.593938 70.276057)">2.84%</text>
+   </g>
+   <g id="text_345">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="338.318766" y="59.969477" transform="rotate(-0 338.318766 59.969477)">2.93%</text>
+   </g>
+   <g id="text_346">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="388.466768" y="49.662897" transform="rotate(-0 388.466768 49.662897)">3.73%</text>
+   </g>
+   <g id="text_347">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="473.707219" y="39.356318" transform="rotate(-0 473.707219 39.356318)">5.10%</text>
+   </g>
+   <g id="text_348">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="520.695414" y="29.049738" transform="rotate(-0 520.695414 29.049738)">5.85%</text>
+   </g>
+   <g id="text_349">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="524.598705" y="18.743158" transform="rotate(-0 524.598705 18.743158)">5.92%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd857ae2e60">
+   <rect x="151.805" y="11.089868" width="413.395" height="1762.425132"/>
+  </clipPath>
+ </defs>
+</svg>

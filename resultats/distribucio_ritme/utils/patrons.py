@@ -1,0 +1,101 @@
+from pathlib import Path
+
+import matplotlib as mpl
+import pandas as pd
+from matplotlib import pyplot as plt, font_manager
+from scipy import stats
+from scipy.stats import skew, kurtosis
+
+from descripcio_corpus.utils.style import style_autor as style
+
+fpath = Path(mpl.get_data_path(), r"C:\Users\pereg\AppData\Local\Microsoft\Windows\Fonts\cmunrm.ttf")
+font_manager.fontManager.addfont(fpath)
+prop = font_manager.FontProperties(fname=fpath)
+plt.rcParams['font.family'] = 'sans-serif'
+plt.rcParams['font.sans-serif'] = prop.get_name()
+plt.rcParams.update({'font.size': 10})
+plt.rcParams["svg.fonttype"] = "none"
+
+
+def get_estadistics(df):
+    global freq
+    patrons = df['patró'].nunique()
+    freq = df['patró'].value_counts().reset_index()
+    freq.columns = ['index', 'quantitat']
+
+    # Crear DataFrame amb les estadístiques
+    estadistiques = pd.DataFrame({
+        'Estadística': [
+            'Patrons únics',
+            'Versos',
+            'Autors',
+            'Mitjana',
+            'Mediana',
+            'Moda',
+            'Desviació estàndard',
+            'Valor mínim',
+            'Valor màxim',
+            'Rang',
+            'Asimetria',
+            'Curtosi',
+            'Q1',
+            'Q3',
+            'IQ',
+            'Curt',
+            'Llarg'
+        ],
+        'Valor': [
+            patrons,
+            len(df),
+            len(df["autor"].unique()),
+            freq["quantitat"].mean(),
+            freq["quantitat"].median(),
+            stats.mode(freq["quantitat"]).mode,
+            freq["quantitat"].std(),
+            freq["quantitat"].min(),
+            freq["quantitat"].max(),
+            freq["quantitat"].max() - freq["quantitat"].min(),
+            skew(freq["quantitat"]),
+            kurtosis(freq["quantitat"]),
+            freq["quantitat"].quantile(0.25),
+            freq["quantitat"].quantile(0.75),
+            freq["quantitat"].quantile(0.75) - freq["quantitat"].quantile(0.25),
+            freq["quantitat"].quantile(0.25) - 1.5 * (
+                    freq["quantitat"].quantile(0.75) - freq["quantitat"].quantile(0.25)),
+            freq["quantitat"].quantile(0.75) + 1.5 * (
+                    freq["quantitat"].quantile(0.75) - freq["quantitat"].quantile(0.25))
+        ]
+    })
+    return estadistiques
+
+def patrons_fq(df):
+    patrons = len(df['patró'].str.replace('|', '').unique())
+    print(f'Hi ha {patrons} patrons únics al corpus sense considerar les subdivisions.')
+    df['patró'] = df['patró'].str.replace('|', '')
+    # Calcula la quantitat de cada patró comparatiu
+    freq = df['patró'].value_counts().reset_index()
+    freq.columns = ['patró', 'quantitat']
+
+    # Mostra la quantitat dels patrons comparatius
+    freq = freq.sort_values(by='quantitat', ascending=False)
+    freq.plot.bar(x='patró', y='quantitat', **style, figsize=(20, 3), legend=False,
+                  xticks=[], xlabel='patrons', ylabel='quantitat (log)')
+    plt.yscale('log')
+    plt.tight_layout()
+    plt.grid(False)
+    plt.savefig('gràfics/patrons_fq.svg')
+    plt.show()
+    plt.close()
+
+    plt.figure(figsize=(6, 3))
+
+    plt.hist(freq['quantitat'], bins=30, **style)
+    plt.yscale('log')
+    plt.xlabel('quantitat')
+    plt.ylabel('freqüència (log)')
+    # plt.title('Distribució de la freqüència dels patrons')
+    plt.tight_layout()
+    plt.grid(False)
+    plt.savefig('gràfics/hist_patrons.svg')
+    plt.show()
+    plt.close()

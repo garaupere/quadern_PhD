@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="360pt" height="108pt" viewBox="0 0 360 108" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2025-10-17T13:11:59.448145</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 108 
+L 360 108 
+L 360 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43 68.83 
+L 188.446669 68.83 
+L 188.446669 25.62 
+L 43 25.62 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 43 63.42875 
+L 146.890478 63.42875 
+L 146.890478 52.62625 
+L 43 52.62625 
+z
+" clip-path="url(#p655aece9a0)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 43 41.82375 
+L 47.801889 41.82375 
+L 47.801889 31.02125 
+L 43 31.02125 
+z
+" clip-path="url(#p655aece9a0)" style="fill: #f08080; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m87430eafa8" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m87430eafa8" x="43" y="68.83" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="43" y="82.769062" transform="rotate(-0 43 82.769062)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m87430eafa8" x="107.759127" y="68.83" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="107.759127" y="82.769062" transform="rotate(-0 107.759127 82.769062)">100000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m87430eafa8" x="172.518255" y="68.83" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="172.518255" y="82.769062" transform="rotate(-0 172.518255 82.769062)">200000</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="115.723335" y="95.647187" transform="rotate(-0 115.723335 95.647187)">versos</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="meec5e3fa65" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#meec5e3fa65" x="43" y="58.0275" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="36" y="61.497031" transform="rotate(-0 36 61.497031)">Home</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#meec5e3fa65" x="43" y="36.4225" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: end" x="36" y="39.892031" transform="rotate(-0 36 39.892031)">Dona</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 43 68.83 
+L 43 25.62 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 188.446669 68.83 
+L 188.446669 25.62 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 43 68.83 
+L 188.446669 68.83 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 43 25.62 
+L 188.446669 25.62 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="148.968287" y="60.5275" transform="rotate(-0 148.968287 60.5275)">95.58%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="49.879699" y="38.9225" transform="rotate(-0 49.879699 38.9225)">4.42%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="115.723335" y="19.62" transform="rotate(-0 115.723335 19.62)">A</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_9">
+    <path d="M 203.753331 68.83 
+L 349.2 68.83 
+L 349.2 25.62 
+L 203.753331 25.62 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 203.753331 63.42875 
+L 307.643809 63.42875 
+L 307.643809 52.62625 
+L 203.753331 52.62625 
+z
+" clip-path="url(#pa78f182524)" style="fill: #87ceeb; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 203.753331 41.82375 
+L 213.01745 41.82375 
+L 213.01745 31.02125 
+L 203.753331 31.02125 
+z
+" clip-path="url(#pa78f182524)" style="fill: #87ceeb; stroke: #000000; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m87430eafa8" x="203.753331" y="68.83" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="203.753331" y="82.769062" transform="rotate(-0 203.753331 82.769062)">0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m87430eafa8" x="269.92561" y="68.83" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="269.92561" y="82.769062" transform="rotate(-0 269.92561 82.769062)">100</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m87430eafa8" x="336.097889" y="68.83" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="336.097889" y="82.769062" transform="rotate(-0 336.097889 82.769062)">200</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="276.476665" y="95.647187" transform="rotate(-0 276.476665 95.647187)">autors</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#meec5e3fa65" x="203.753331" y="58.0275" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#meec5e3fa65" x="203.753331" y="36.4225" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_12">
+    <path d="M 203.753331 68.83 
+L 203.753331 25.62 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 349.2 68.83 
+L 349.2 25.62 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 203.753331 68.83 
+L 349.2 68.83 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 203.753331 25.62 
+L 349.2 25.62 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="309.721618" y="60.5275" transform="rotate(-0 309.721618 60.5275)">91.81%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'CMU Serif', sans-serif; text-anchor: start" x="215.09526" y="38.9225" transform="rotate(-0 215.09526 38.9225)">8.19%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'CMU Serif', sans-serif; text-anchor: middle" x="276.476665" y="19.62" transform="rotate(-0 276.476665 19.62)">B</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p655aece9a0">
+   <rect x="43" y="25.62" width="145.446669" height="43.21"/>
+  </clipPath>
+  <clipPath id="pa78f182524">
+   <rect x="203.753331" y="25.62" width="145.446669" height="43.21"/>
+  </clipPath>
+ </defs>
+</svg>
