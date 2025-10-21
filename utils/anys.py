@@ -221,7 +221,7 @@ def get_timeline(df):
     ax.set_xlim(df_autors['naixement'].min() - 12, 2029)
     ax.grid(axis='y', linestyle='--', color='black')
     plt.tight_layout()
-    plt.savefig('../gràfics/descripcio/línia_temps.svg')
+    plt.savefig('gràfics/línia_temps.png', dpi=600)
     plt.show()
 
 
@@ -268,5 +268,5 @@ def get_any_publicacio(df):
     ax2.set_xticklabels(autors_any_publicacio.index, rotation=45)
     
     plt.tight_layout()
-    plt.savefig('../gràfics/descripcio/decades_publicacio.svg')
+    plt.savefig('gràfics/decades_publicacio.png', dpi=600)
     plt.show()

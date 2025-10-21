@@ -160,7 +160,7 @@ def mapa(geojson, mode='dynamic'):
 
     plt.subplots_adjust(hspace=0.05)  # Prova 0.01, 0.02... segons el que vulguis
     plt.tight_layout()
-    plt.savefig('../gràfics/descripcio/mapa.svg')
+    plt.savefig('gràfics/mapa.png', dpi=600)
     plt.show()
     plt.close()
 

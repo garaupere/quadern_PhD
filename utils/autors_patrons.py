@@ -29,7 +29,7 @@ def autors_patrons(df):
     plt.ylabel('freqüència')
     plt.grid(False)
     plt.tight_layout()
-    plt.savefig('gràfics/autors_per_patro.svg')
+    plt.savefig('gràfics/autors_per_patro.png', dpi=600)
     plt.show()
     print("Histograma de la distribució del nombre d’autors per patró. L’eix X representa el nombre d’autors diferents que han produït un mateix patró, mentre que l’eix Y indica la freqüència (nombre de patrons) per a cada interval de nombre d’autors. Aquest gràfic permet visualitzar que la majoria de patrons són produïts per un nombre reduït d’autors, mentre que només uns pocs patrons compten amb una participació elevada d’autors. ")
     return autors
@@ -58,7 +58,7 @@ def corel_autors_patrons(autors_df):
     plt.tight_layout()
     plt.grid(False)
     plt.tight_layout()
-    plt.savefig('gràfics/corel_autors_per_patro.svg')
+    plt.savefig('gràfics/corel_autors_per_patro.png', dpi=600)
     plt.show()
 
     import scipy.stats
@@ -106,7 +106,7 @@ def rel_autors_patrons(autors_df, df):
 
     fig.legend(loc='upper right', bbox_to_anchor=(0.9, 0.9))
     plt.grid(False)
-    plt.savefig('gràfics/rel_patrons_autors.svg', bbox_inches='tight')
+    plt.savefig('gràfics/rel_patrons_autors.png', dpi=600, bbox_inches='tight')
 
 
     print(

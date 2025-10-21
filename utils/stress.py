@@ -44,7 +44,7 @@ def plot_stress(df):
     #plt.ylim(0, 1)
     plt.grid(False)
     plt.tight_layout()
-    plt.savefig('gràfics/stress.svg', bbox_inches='tight')
+    plt.savefig('gràfics/stress.png', dpi=600, bbox_inches='tight')
     plt.show()
     print(f'Distribució de la tonicitat per síl·laba. El gràfic mostra la distribució de la tonicitat per síl·laba en el corpus analitzat. Cada barra representa la mitjana de tonicitat per a cada síl·laba, on un valor de 1 indica que la síl·laba és tònica i un valor de 0 indica que és àtona. La línia discontínua vermella representa el valor de la mitjana de tonicitat ({round(df_mean.mean(), 2)}) Aquesta visualització permet observar com es distribueixen les síl·labes tòniques i àtones en el corpus.')
 
@@ -86,7 +86,7 @@ def plot_stress_prosa():
     plt.ylim(0, 1)
     plt.grid(False)
     plt.tight_layout()
-    plt.savefig('gràfics/stress_prosa.svg')
+    plt.savefig('gràfics/stress_prosa.png', dpi=600)
     plt.show()
     print(
         f'Distribució de la tonicitat per síl·laba. El gràfic mostra la distribució de la tonicitat per síl·laba en el corpus auxliar de prosa. Cada barra representa la mitjana de tonicitat per a cada síl·laba, on un valor de 1 indica que la síl·laba és tònica i un valor de 0 indica que és àtona. La línia discontínua vermella representa el valor de la mitjana de tonicitat ({round(means.mean(), 2)}) Aquesta visualització permet observar com es distribueixen les síl·labes tòniques i àtones en el corpus.')

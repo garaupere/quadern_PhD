@@ -118,7 +118,7 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     plt.tight_layout()
     plt.grid(False)
 
-    fig_dend.savefig(f'gràfics/dendrograma_{titol}_{llindar}.svg')
+    fig_dend.savefig(f'gràfics/dendrograma_{titol}_{llindar}.png', dpi=600)
     plt.show()
     plt.close(fig_dend)
 
@@ -206,7 +206,7 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
 
     # 9) Desa i mostra la figura dels clusters
 
-    fig.savefig(f'gràfics/clústers_{titol}_{llindar}.svg', bbox_inches='tight')
+    fig.savefig(f'gràfics/clústers_{titol}_{llindar}.png', dpi=600, bbox_inches='tight')
     plt.show()
 
     # 10) Peu de figura (exactament com a l'original)

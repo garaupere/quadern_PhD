@@ -50,5 +50,5 @@ def get_genere(df):
     ax2.set_yticklabels(autors_genere.index, rotation=0)
 
     plt.tight_layout()
-    plt.savefig('../gràfics/descripcio/gènere.svg')
+    plt.savefig('gràfics/gènere.png', dpi=600)
     plt.show()

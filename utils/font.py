@@ -52,7 +52,7 @@ def get_font(df):
     ax2.set_title("B", fontweight='bold')
     ax2.set_ylabel('')
     plt.tight_layout()
-    plt.savefig('../gràfics/descripcio/fonts.svg')
+    plt.savefig('gràfics/fonts.png', dpi=600)
     plt.show()
 
     # Generar llegenda des del diccionari

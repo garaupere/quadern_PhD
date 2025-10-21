@@ -83,7 +83,7 @@ def patrons_fq(df):
     plt.yscale('log')
     plt.tight_layout()
     plt.grid(False)
-    plt.savefig('gràfics/patrons_fq.svg')
+    plt.savefig('gràfics/patrons_fq.png', dpi=600)
     plt.show()
     plt.close()
 
@@ -96,6 +96,6 @@ def patrons_fq(df):
     # plt.title('Distribució de la freqüència dels patrons')
     plt.tight_layout()
     plt.grid(False)
-    plt.savefig('gràfics/hist_patrons.svg')
+    plt.savefig('gràfics/hist_patrons.png', dpi=600)
     plt.show()
     plt.close()

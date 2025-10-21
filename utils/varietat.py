@@ -50,5 +50,5 @@ def get_varietat(df):
     ax2.set_ylabel('')  # Evita duplicar y-label
 
     plt.tight_layout()
-    plt.savefig(f'../gràfics/descripcio/varietat.svg')
+    plt.savefig(f'gràfics/varietat.png', dpi=600)
     plt.show()
