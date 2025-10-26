@@ -242,7 +242,12 @@ def get_any_publicacio(df):
     # Reordena segons l'ordre del primer gràfic
     autors_any_publicacio = autors_any_publicacio.reindex(any_publicacio.index)
     total_autors = autors_any_publicacio.sum()
-    
+
+    decades_df = pd.DataFrame({
+        'versos': any_publicacio,
+        'autors': autors_any_publicacio
+    })
+
     # Subplots un davall l'altre
     fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(7, 6), sharex=True)
     
@@ -270,3 +275,7 @@ def get_any_publicacio(df):
     plt.tight_layout()
     plt.savefig('gràfics/decades_publicacio.png', dpi=600)
     plt.show()
+
+    return decades_df
+    
+    

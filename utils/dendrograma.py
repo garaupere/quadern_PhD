@@ -210,7 +210,7 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     plt.show()
 
     # 10) Peu de figura (exactament com a l'original)
-    peu_figura = "Figura X. Mitjana de la tonicitat sil·làbica per clúster d'autors.\n"
+    peu_figura = f"Figura X. Mitjana de la tonicitat sil·làbica per clúster de {titol}.\n"
     # Ordenem els clústers que apareixen en df_stress (ignorant NaN)
     present_clusters = sorted(df_stress['cluster'].dropna().unique())
     for idx, cluster in enumerate(present_clusters):

@@ -16,7 +16,6 @@ plt.rcParams["svg.fonttype"] = "none"
 
 
 def get_genere(df):
-    df['gènere'] = df['gènere'].map({0.0: 'Home', 1.0: 'Dona'})
     genere = df.groupby('gènere')['autor'].count().sort_values(ascending=False)
     total_versos = genere.sum()
     autors_genere = df.groupby('gènere')['autor'].nunique()

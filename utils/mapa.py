@@ -60,7 +60,7 @@ def get_city(ciutat):
         return dades['latitud'][0], dades['longitud'][0], dades['província'][0], dades['país'][0]
 
 
-def genera_geodades(data_set, path):
+def genera_geodades(data_set, path='mapa.json'):
     # Agrupa per ciutat i compta el nombre de poetes per ciutat
     cities_df = data_set.groupby('ciutat').size().reset_index(name='count')
 
@@ -122,7 +122,7 @@ def genera_geodades(data_set, path):
     gdf = geopandas.GeoDataFrame(cities_df, geometry=geopandas.points_from_xy(cities_df.longitud, cities_df.latitud))
     gdf.crs = "EPSG:4326"  # Defineix el sistema de coordenades
     # Desam el geodataframe com a geojson
-    gdf.to_file(path, driver='GeoJSON')
+    gdf.to_file(Path(path), driver='GeoJSON')
 
     return cities_df, gdf
 
@@ -164,6 +164,11 @@ def mapa(geojson, mode='dynamic'):
     plt.show()
     plt.close()
 
-def genera_mapa(data_set, path):
-    cities_df, gdf = genera_geodades(data_set, path)
-    mapa(gdf)
+def genera_mapa(data_set):
+    # comprova si el mapa existeix
+    if Path('mapa.json').is_file():
+        mapa(geopandas.read_file('mapa.json'))
+        return
+    else:
+        cities_df, gdf = genera_geodades(data_set, 'mapa.json')
+        mapa(gdf)
