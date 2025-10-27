@@ -55,8 +55,8 @@ def get_estadistics(df):
             freq["quantitat"].min(),
             freq["quantitat"].max(),
             freq["quantitat"].max() - freq["quantitat"].min(),
-            skew(freq["quantitat"]),
-            kurtosis(freq["quantitat"]),
+            float(format(skew(freq["quantitat"]), '.3f')),
+            float(format(kurtosis(freq["quantitat"]), '.3f')),
             freq["quantitat"].quantile(0.25),
             freq["quantitat"].quantile(0.75),
             freq["quantitat"].quantile(0.75) - freq["quantitat"].quantile(0.25),
@@ -93,6 +93,11 @@ def patrons_fq(df):
     plt.yscale('log')
     plt.xlabel('quantitat')
     plt.ylabel('freqüència (log)')
+    mean = freq['quantitat'].mean()
+    median = freq['quantitat'].median()
+    plt.axvline(mean, color='red', linestyle='--', alpha=0.5, label=f'Mitjana: {mean:.1f}')
+    plt.axvline(median, color='green', linestyle='--', alpha=0.5, label=f'Mediana: {median:.1f}')
+    plt.legend()
     # plt.title('Distribució de la freqüència dels patrons')
     plt.tight_layout()
     plt.grid(False)
