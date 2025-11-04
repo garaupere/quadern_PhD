@@ -171,7 +171,8 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
         color = cluster_to_color.get(cluster, "#87CEEB")  # fallback si no hi ha mapping
         bars = ax.bar(sillabes, mean_vals, color=color, edgecolor='black')
 
-        ax.set_title(f"{alphabet[idx]}", fontweight='bold')
+        ax.set_title(f'{alphabet[idx]}', fontsize=12, fontweight='bold')
+
         ax.set_ylim(0, 1.15)
         ax.grid(False)
 
