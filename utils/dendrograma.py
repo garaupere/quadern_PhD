@@ -18,6 +18,7 @@ plt.rcParams['font.sans-serif'] = prop.get_name()
 plt.rcParams.update({'font.size': 10})
 plt.rcParams["svg.fonttype"] = "none"
 
+
 def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     """Fusiona dendrograma_matplotlib i dendrograma_stress en una sola funció optimitzada.
 
@@ -27,7 +28,8 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
       una etiqueta especial en vermell si existeix),
     - desa PNG/SVG del dendrograma i un XLSX amb la matriu Z,
     - etiqueta autors amb clústers (coherent amb fcluster),
-    - dibuixa subgràfics de barres amb la mitjana per clúster,
+    - dibuixa subgràfics de línies (scatterplot+line) on cada línia és un autor del clúster,
+      la mitjana del clúster és una línia vermella discontínua amb punts,
     - desa l'SVG dels clusters i imprimeix el peu de figura tal com estava.
 
     Aquesta versió optimitza:
@@ -44,7 +46,6 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     Per compatibilitat amb el codi anterior, la funció exposa algunes variables com globals:
       dist, Z, df_stress, fig
     """
-
 
     # --- 1) Distància i linkage (ward) ---
     dist = pdist(df.values, metric='euclidean')
@@ -72,7 +73,6 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     leaf_sets = {i: {i} for i in range(n)}
     for i, (l, r, *_rest) in enumerate(Z_int):
         node_id = n + i
-        # Unió de conjunts existents (més ràpid que reconstruir)
         leaf_sets[node_id] = leaf_sets[l] | leaf_sets[r]
 
     mixed_color = "#333333"  # gris fosc per a nodes mixtes
@@ -88,7 +88,6 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
         return mixed_color
 
     # --- 4) Dibuixam el dendrograma (integrat) ---
-
     fig_dend, ax = plt.subplots(figsize=mides)
     ddata = dendrogram(
         Z,
@@ -159,21 +158,56 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     fig.subplots_adjust(hspace=vertical_spacing)
 
     sillabes = [str(x) for x in range(1, 11)]
-    # --- 7) Plot per clúster ---
+    x = np.arange(len(sillabes))  # coordenades x numèriques per a plot
+
+    # Prepara author_means_df (cada autor ja és una fila a df)
+    author_means_df = df.copy()
+
+    # Creem mapping cluster -> autors (a partir de df_stress) per plot ràpid
+    # Ens assegurem d'excloure NaNs
+    authors_by_cluster = {}
+    for cluster in clusters:
+        auts = df_stress.loc[df_stress['cluster'] == cluster, 'autor'].unique()
+        # Convertim a llista i mantenim l'ordre original si fos necessari
+        authors_by_cluster[cluster] = list(auts)
+
+    # --- 7) Plot per clúster: línies+punts per autor + línia vermella per mitjana ---
     for idx, cluster in enumerate(clusters):
         ax = axes[idx]
+
         # Obtenim la mitjana (si no hi és, zeros)
         if cluster in cluster_means_df.index:
             mean_vals = cluster_means_df.loc[cluster].values
         else:
             mean_vals = np.zeros(len(sillabes))
 
-        color = cluster_to_color.get(cluster, "#87CEEB")  # fallback si no hi ha mapping
-        bars = ax.bar(sillabes, mean_vals, color=color, edgecolor='black')
+        # Autors d'aquest clúster
+        authors = authors_by_cluster.get(cluster, [])
+        # Si no hi ha autors, intentem buscar-los al df (fallback)
+        if len(authors) == 0:
+            # si author names coincideixen amb index de df, prenem els que tenen aquest cluster
+            authors = df.index[cluster_series == cluster].tolist()
 
+        # Generem colors únics per autor dins del clúster
+        n_authors = max(1, len(authors))
+        cmap = plt.get_cmap('tab20')  # paleta amb fins a 20 colors
+        author_colors = [cmap(i % cmap.N) for i in range(n_authors)]
+
+        # Plot de cada autor (línea amb punts). Cada línia té etiqueta amb el nom de l'autor
+        for i, author in enumerate(authors):
+            if author not in author_means_df.index:
+                # si no existeix l'autor al df d'autors, saltem-lo
+                continue
+            author_vals = author_means_df.loc[author].values
+            ax.plot(x, author_vals, linestyle='-', marker='None', color=author_colors[i], alpha=0.6,
+                    linewidth=1.5, markersize=4, label=str(author))
+
+        # Plot de la mitjana del clúster: línia vermella discontínua amb punts
+        ax.plot(x, mean_vals, linestyle='None', marker='x', color='red', markersize=6, label='mitjana clúster', zorder=3)
+
+        # Títol i límits
         ax.set_title(f'{alphabet[idx]}', fontsize=12, fontweight='bold')
-
-        ax.set_ylim(0, 1.15)
+        ax.set_ylim(0, 1.05)
         ax.grid(False)
 
         row = idx // n_cols
@@ -189,24 +223,21 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
         else:
             ax.set_xlabel('')
 
-        # Valors a sobre de les barres
-        padding = 0.03
-        for bar, value in zip(bars, mean_vals):
-            ax.text(
-                bar.get_x() + bar.get_width() / 2,
-                bar.get_height() + padding,
-                f"{value:.2f}",
-                ha='center',
-                va='bottom',
-                fontsize=9
-            )
+        # X ticks i etiquetes de síl·labes
+        ax.set_xticks(x)
+        ax.set_xticklabels(sillabes)
+
+        # Llegenda a la dreta (fora del gràfic) amb els autors
+        # Si no hi ha autors (només la mitjana), la llegenda tindrà només la mitjana
+        #ax.legend(loc='center left', bbox_to_anchor=(1.02, 0.5), frameon=False, fontsize='small')
 
     # 8) Elimina eixos sobrants
     for j in range(len(clusters), len(axes)):
         fig.delaxes(axes[j])
 
     # 9) Desa i mostra la figura dels clusters
-
+    # Fem espai a la dreta per a les llegendes
+    fig.tight_layout(rect=(0, 0, 0.86, 1))
     fig.savefig(f'gràfics/clústers_{titol}_{llindar}.png', dpi=600, bbox_inches='tight')
     plt.show()
 

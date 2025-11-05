@@ -1,5 +1,6 @@
 from pathlib import Path
 
+import matplotlib
 import matplotlib as mpl
 import pandas as pd
 from matplotlib import pyplot as plt, font_manager
@@ -15,6 +16,7 @@ plt.rcParams['font.family'] = 'sans-serif'
 plt.rcParams['font.sans-serif'] = prop.get_name()
 plt.rcParams.update({'font.size': 10})
 plt.rcParams["svg.fonttype"] = "none"
+matplotlib.rcParams['axes.unicode_minus'] = False
 
 
 def get_estadistics(df):
