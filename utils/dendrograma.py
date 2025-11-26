@@ -252,4 +252,85 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
             f"Subgràfic {alphabet[idx]}) representa la mitjana dels valors de tonicitat del clúster format pels autors: {autors_str}.\n"
         )
     print(peu_figura)
+
+    cmap = sns.color_palette("viridis", as_cmap=True)
+    vmin, vmax = 0.0, 1.0
+
+    cluster_heatmap_dfs = {}
+
+    width_per_syllable = 0.5
+    min_width = 4.0
+    height_per_author = 0.3
+    min_height = 2.5
+
+    for idx, cluster in enumerate(clusters):
+        authors = authors_by_cluster.get(cluster, [])
+        if len(authors) == 0:
+            authors = df.index[cluster_series == cluster].tolist()
+
+        if len(authors) == 0:
+            fig = plt.figure(figsize=(min_width, min_height))
+            ax = fig.add_subplot(111)
+            ax.axis('off')
+            ax.text(0.5, 0.5, 'No authors', ha='center', va='center', fontsize=10)
+            ax.set_title(f'{alphabet[idx]}')
+            fig.tight_layout()
+            fig.savefig(f'gràfics/heatmap_{titol}_{llindar}_cluster_{cluster}.png', dpi=300, bbox_inches='tight')
+            plt.close(fig)
+            continue
+
+        try:
+            data_matrix = author_means_df.loc[authors, sillabes]
+        except KeyError:
+            data_matrix = author_means_df.loc[authors, author_means_df.columns.intersection(sillabes)]
+            data_matrix = data_matrix.reindex(columns=sillabes, fill_value=np.nan)
+
+        data_matrix = data_matrix.apply(pd.to_numeric, errors='coerce')
+
+        # Compute and append the mean row
+        mean_row = pd.DataFrame([data_matrix.mean(axis=0, skipna=True)], columns=data_matrix.columns, index=["Mitjana"])
+        data_matrix_with_mean = pd.concat([data_matrix, mean_row], axis=0)
+
+        cluster_heatmap_dfs[cluster] = data_matrix_with_mean.copy()
+
+        n_syll = max(1, len(sillabes))
+        n_auth = max(1, data_matrix_with_mean.shape[0])
+        fig_w = max(min_width, width_per_syllable * n_syll)
+        fig_h = max(min_height, height_per_author * n_auth)
+
+        fig = plt.figure(figsize=(fig_w + 1.0, fig_h + 0.5))
+        ax = fig.add_subplot(111)
+        sns.heatmap(
+            data_matrix_with_mean, ax=ax, cmap=cmap, vmin=vmin, vmax=vmax,
+            cbar=True, linewidths=0.3, linecolor='white',
+            xticklabels=True, yticklabels=True,
+            annot=True, fmt=".2f", annot_kws={"fontsize": 6},
+            cbar_kws={"label": "tonicitat", "shrink": 0.6, "aspect": 10}
+        )
+        ax.set_title(f'{alphabet[idx]}', fontsize=10, fontweight='bold')
+        ax.set_xlabel('síl·labes')
+        ax.set_ylabel('autor')
+        fig.tight_layout()
+        fig.savefig(f'gràfics/heatmap_{titol}_{llindar}_cluster_{cluster}.png', dpi=600, bbox_inches='tight')
+        plt.show()
+        plt.close(fig)
+
+
+    """
+    # --- Save the DataFrames ---
+    # save individual CSVs
+    for cluster_id, df_heat in cluster_heatmap_dfs.items():
+        csv_path = f'csv/heatmap_{titol}_{llindar}_cluster_{cluster_id}.xlsx'
+        df_heat.to_excel(csv_path, index=True)
+
+    # save all clusters into a single Excel workbook with one sheet per cluster
+    excel_path = f'csv/heatmaps_{titol}_{llindar}.xlsx'
+    with pd.ExcelWriter(excel_path, engine='openpyxl') as writer:
+        for cluster_id, df_heat in cluster_heatmap_dfs.items():
+            sheet_name = f'cluster_{cluster_id}'
+            # Excel sheet name max length is 31
+            sheet_name = sheet_name[:31]
+            df_heat.to_excel(writer, sheet_name=sheet_name)
+    """
+
     return
