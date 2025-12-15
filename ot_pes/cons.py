@@ -1,44 +1,116 @@
 """Aquest mòdul conté les funcions per a detectar la violació de les restriccions de l'OT."""
 import re
 
-from fontTools.misc.cython import returns
-
-
 def group_feet(s: str) -> list:
     """
-        Separa el string en peus mètrics donant prioritat a:
-          - peus de 2 síl·labes,
-          - després peus de 3 síl·labes,
-          - després peus d'1 síl·laba,
-          - després peus més llargs (>3 síl·labes) *si només contenen un '1'*.
-        Cada peu ha de contenir exactament una '1' (síl·laba forta).
-        """
+    Separa el string en peus mètrics amb preferència: `01` \> `10` \> `001` \> `1`.
+    Cada peu ha de contenir exactament una '1'. Si no es pot formar cap peu
+    vàlid a partir de la posició actual, llença ValueError.
+    """
     out = []
     i = 0
     N = len(s)
-    priorities = [2, 3, 1]
+
     while i < N:
+        # 1) Preferir iambe `01`
+        if i + 2 <= N and s[i:i + 2] == '01':
+            out.append('01')
+            i += 2
+            continue
+
+        # 2) Preferir troqueu `10` (sense dividir-lo en `1`)
+        if i + 2 <= N and s[i:i + 2] == '10':
+            out.append('10')
+            i += 2
+            continue
+
+        # 3) Peu ternari (qualssevol 3 caràcters amb exactament una '1')
+        if i + 3 <= N:
+            piece3 = s[i:i + 3]
+            if piece3.count('1') == 1:
+                out.append(piece3)
+                i += 3
+                continue
+
+        # 4) Peu d'una síl·laba (ha de ser '1')
+        if s[i] == '1':
+            out.append('1')
+            i += 1
+            continue
+
+        # 5) Buscar el peu més llarg possible (mínim 4) amb exactament una '1'
         found = False
-        for l in priorities:
-            if i + l <= N:
-                piece = s[i:i + l]
-                if piece.count('1') == 1:
-                    out.append(piece)
-                    i += l
-                    found = True
-                    break
-        if not found:
-            # Busca el peu més llarg possible (mínim 4) amb exactament un '1'
-            for l in range(4, N - i + 1):
-                piece = s[i:i + l]
-                if piece.count('1') == 1:
-                    out.append(piece)
-                    i += l
-                    found = True
-                    break
-        if not found:
-            raise ValueError(f"Impossible dividir: no es pot crear peu mètric amb '1' únic a partir de la posició {i}")
+        for l in range(4, N - i + 1):
+            piece = s[i:i + l]
+            if piece.count('1') == 1:
+                out.append(piece)
+                i += l
+                found = True
+                break
+        if found:
+            continue
+
+        # Si no s'ha trobat cap peu vàlid
+        raise ValueError(f"Impossible dividir: no es pot crear peu mètric amb '1' únic a partir de la posició {i}")
+
     return out
+
+
+def group_kola(feet: list) -> list:
+    """
+    Agrupa els peus en còlons.
+    Regla:
+      - Un còlon = dos peus mètrics binaris (len == 2)
+      - O un sol peu ternari (len == 3)
+      - O un còlon ternari format per tres peus binaris consecutius (permetre 3 binaris com a còlon)
+    Estratègia per a seqüències de peus binaris: fer parells al davant i, si el nombre és
+    imparell i >= 3, deixar els tres últims com a còlon ternari (asignar el triple al final).
+    """
+    kola = []
+    i = 0
+    N = len(feet)
+    while i < N:
+        f = feet[i]
+        L = len(f)
+
+        # Peu ternari explícit: forma un còlon sol
+        if L == 3:
+            kola.append([f])
+            i += 1
+            continue
+
+        # Seqüència de peus binaris: comptar quants hi ha consecutius
+        if L == 2:
+            # comptar k peus binaris consecutius començant a i
+            k = 0
+            while i + k < N and len(feet[i + k]) == 2:
+                k += 1
+
+            if k == 1:
+                # un binari sol → còlon incomplet
+                kola.append([feet[i]])
+            else:
+                if k % 2 == 0:
+                    # si són parells, agrupar tots en parelles
+                    for j in range(0, k, 2):
+                        kola.append([feet[i + j], feet[i + j + 1]])
+                else:
+                    # imparell i >= 3: fer parells per davant i deixar els 3 últims com a còlon ternari
+                    # nombres de parelles abans del triple
+                    pairs_before_triple = (k - 3) // 2
+                    for j in range(0, pairs_before_triple * 2, 2):
+                        kola.append([feet[i + j], feet[i + j + 1]])
+                    # afegir el triple amb els 3 últims del bloc
+                    start_triple = i + pairs_before_triple * 2
+                    kola.append([feet[start_triple], feet[start_triple + 1], feet[start_triple + 2]])
+            i += k
+            continue
+
+        # Peus més llargs o inesperats: formar còlon amb el peu sol
+        kola.append([f])
+        i += 1
+
+    return kola
 
 
 def enjambment(encavalcament):
@@ -58,13 +130,14 @@ class OT_constraints:
     def __init__(self, pattern):
         self.pattern = pattern
         self.feet = group_feet(self.pattern)
+        self.cola = group_kola(self.feet)
         self.clash = self.clash()
         #self.extra_clash = self.extra_clash()
         self.lapse = self.lapse()
         #self.extra_lapse = self.extra_lapse()
         #self.global_ws_hl = self.global_ws_hl()
-        self.strict_ws_hl = self.strict_ws_hl()
-        self.non_initial = self.non_initial()
+        #self.strict_ws_hl = self.strict_ws_hl()
+        #self.non_initial = self.non_initial()
         #self.symetry = self.symetry()
         #self.foot_bin_min = self.foot_bin_min()
         #self.foot_bin_max = self.foot_bin_max()
@@ -72,14 +145,19 @@ class OT_constraints:
         #self.verse_bin = self.verse_bin()
         #self.fit = self.fit()
         #self.interest = self.interest()
-        self.long_last = self.long_last()
-        self.strict_end = self.strict_end()
+        #self.long_last = self.long_last()
+        #self.strict_end = self.strict_end()
         #self.align_foot_rightStress = self.align_foot_rightStress()
         #self.M_colon_division_4_6 = self.M_colon_division_4_6()
         #self.M_colon_division_6_4 = self.M_colon_division_6_4()
         #self.M_colon_division_5_5 = self.M_colon_division_5_5()
-        self.M_even_strong = self.M_even_strong()
-        self.M_odd_weak = self.M_odd_weak()
+        #self.M_even_strong = self.M_even_strong()
+        #self.M_odd_weak = self.M_odd_weak()
+        self.iamb = self.iamb()
+        self.parse_syl = self.parse_syl()
+        self.long_last_cola = self.long_last_cola()
+        self.ft_bin = self.ft_bin()
+        #self.kola_bin = self.kola_bin()
         self.list_constraints = self.list_constraints()
 
     def eval(self):
@@ -272,11 +350,64 @@ class OT_constraints:
                 cons += 1
         return cons
 
+    def iamb(self):
+        cons = 0
+        for foot in self.feet:
+            if not '01' in foot:
+                cons += 1
+        return cons
+
+    def parse_syl(self):
+        cons = 0
+        for foot in self.feet:
+            if len(foot) > 2:
+                cons += len(foot) - 2
+        return cons
+
+    def long_last_cola(self):
+        """
+        Penalitza 1 punt per cada còlon llarg (aquell amb més peus que la resta)
+        que NO estigui al final del vers. Retorna el nombre de penalitzacions (int).
+        """
+        if self.pattern is None:
+            return 0
+        cola = getattr(self, "cola", []) or []
+        if not cola:
+            return 0
+
+        lengths = [len(col) for col in cola]
+        # Si totes les longituts són iguals, no hi ha còlon "més llarg que la resta"
+        if len(set(lengths)) == 1:
+            return 0
+
+        max_len = max(lengths)
+        last_index = len(cola) - 1
+        cons = 0
+        for i, l in enumerate(lengths):
+            if l == max_len and i != last_index:
+                cons += 1
+        return cons
+    def ft_bin(self):
+        cons = 0
+        for foot in self.feet:
+            if len(foot) < 2:
+                cons += 1
+        return cons
+
+    def kola_bin(self):
+        cons = 0
+        for col in self.cola:
+            if len(col) < 2 or len(col) > 2:
+                cons += 1
+        return cons
+
+
+
     def list_constraints(self) -> list:
         """Retorna una llista amb les restriccions de l'OT segons apareixen a la __init__"""
         cons = []
         for key in self.__dict__.items():
-            if key[0] not in ['__module__', '__firstlineno__', '__init__', 'eval', 'weigth', 'pattern', 'feet',
+            if key[0] not in ['__module__', '__firstlineno__', '__init__', 'eval', 'weigth', 'pattern', 'feet', 'cola',
                               '__static_attributes__', '__dict__', '__weakref__', '__doc__', 'list_constraints']:
                 cons.append(key[0])
         return cons
@@ -285,5 +416,6 @@ class OT_constraints:
 if __name__ == "__main__":
     pattern = '1001010101'
     print(group_feet(pattern))
+    print(group_kola(group_feet(pattern)))
     ot = OT_constraints(pattern)
     print(ot.frequency(1))
