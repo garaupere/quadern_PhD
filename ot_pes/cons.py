@@ -145,19 +145,21 @@ class OT_constraints:
         #self.verse_bin = self.verse_bin()
         #self.fit = self.fit()
         #self.interest = self.interest()
-        #self.long_last = self.long_last()
+        self.long_last = self.long_last()
         #self.strict_end = self.strict_end()
         #self.align_foot_rightStress = self.align_foot_rightStress()
+
         #self.M_colon_division_4_6 = self.M_colon_division_4_6()
         #self.M_colon_division_6_4 = self.M_colon_division_6_4()
         #self.M_colon_division_5_5 = self.M_colon_division_5_5()
         #self.M_even_strong = self.M_even_strong()
         #self.M_odd_weak = self.M_odd_weak()
+
         self.iamb = self.iamb()
         self.parse_syl = self.parse_syl()
         self.long_last_cola = self.long_last_cola()
         self.ft_bin = self.ft_bin()
-        #self.kola_bin = self.kola_bin()
+        self.kola_bin = self.kola_bin()
         self.list_constraints = self.list_constraints()
 
     def eval(self):
@@ -276,12 +278,11 @@ class OT_constraints:
 
     def long_last(self):
         """"En una seqüència de grups de llargària desigual, els membres més llargs han d’anar els últims."""
-        long_index = [i for i, x in enumerate(self.feet) if '001' in x]
-        last_feet = len(self.feet) / 2
+        lengths = [len(foot) for foot in self.feet]
         cons = 0
-        for index in long_index:
-            if index < last_feet:
-                cons = 1
+        for i in range(len(lengths) - 1):
+            if lengths[i] > lengths[i + 1]:
+                cons += 1
         return cons
 
     def strict_end(self):
@@ -304,7 +305,7 @@ class OT_constraints:
         cons = 0
         for foot in self.feet:
             if len(foot) > 2:
-                cons += 1
+                cons += len(foot) - 2
         return cons
 
     def align_foot_rightStress(self):
@@ -414,8 +415,8 @@ class OT_constraints:
 
 
 if __name__ == "__main__":
-    pattern = '1001010101'
+    pattern = '0101001001'
     print(group_feet(pattern))
-    print(group_kola(group_feet(pattern)))
+    #print(group_kola(group_feet(pattern)))
     ot = OT_constraints(pattern)
     print(ot.frequency(1))

@@ -19,10 +19,10 @@ plt.rcParams["svg.fonttype"] = "none"
 matplotlib.rcParams['axes.unicode_minus'] = False
 
 
-def get_estadistics(df):
+def get_estadistics(df, patro='patró'):
     global freq
-    patrons = df['patró'].nunique()
-    freq = df['patró'].value_counts().reset_index()
+    patrons = df[patro].nunique()
+    freq = df[patro].value_counts().reset_index()
     freq.columns = ['index', 'quantitat']
 
     # Crear DataFrame amb les estadístiques
@@ -70,17 +70,17 @@ def get_estadistics(df):
     })
     return estadistiques
 
-def patrons_fq(df):
-    patrons = len(df['patró'].str.replace('|', '').unique())
+def patrons_fq(df, patro='patró'):
+    patrons = len(df[patro].str.replace('|', '').unique())
     print(f'Hi ha {patrons} patrons únics al corpus sense considerar les subdivisions.')
-    df['patró'] = df['patró'].str.replace('|', '')
+    df[patro] = df[patro].str.replace('|', '')
     # Calcula la quantitat de cada patró comparatiu
-    freq = df['patró'].value_counts().reset_index()
-    freq.columns = ['patró', 'quantitat']
+    freq = df[patro].value_counts().reset_index()
+    freq.columns = [patro, 'quantitat']
 
     # Mostra la quantitat dels patrons comparatius
     freq = freq.sort_values(by='quantitat', ascending=False)
-    freq.plot.bar(x='patró', y='quantitat', **style, figsize=(20, 3), legend=False,
+    freq.plot.bar(x=patro, y='quantitat', **style, figsize=(20, 3), legend=False,
                   xticks=[], xlabel='patrons', ylabel='quantitat (log)')
     plt.yscale('log')
     plt.tight_layout()

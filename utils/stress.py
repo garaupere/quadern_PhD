@@ -7,7 +7,7 @@ from utils.style import style_autor
 
 def normalitza(data, sillabes):
     data[sillabes] = data[sillabes].map(
-        lambda x: 1 if int(x) > 1 else 0)  # 1 si és major que 1, 0 si no ho és
+        lambda x: 1 if int(x) > 2 else 0)  # 1 si és major que 2, 0 si no ho és
     return data
 
 
