@@ -3,9 +3,10 @@ import re
 
 def group_feet(s: str) -> list:
     """
-    Separa el string en peus mètrics amb preferència: `01` \> `10` \> `001` \> `1`.
-    Cada peu ha de contenir exactament una '1'. Si no es pot formar cap peu
-    vàlid a partir de la posició actual, llença ValueError.
+    Separa el string en peus mètrics amb preferència: `01` > `10` > `001` > `1`.
+    Cada peu ha de contenir exactament una '1'. Si troba un peu llarg (>=4)
+    amb exactament una '1', el divideix en dos peus: un prefix degenerat (només '0',
+    mínim 2 síl·labes) i un peu final que conté la '1' (tail de 2-3 quan és possible).
     """
     out = []
     i = 0
@@ -43,7 +44,21 @@ def group_feet(s: str) -> list:
         for l in range(4, N - i + 1):
             piece = s[i:i + l]
             if piece.count('1') == 1:
-                out.append(piece)
+                # try to split into a degenerate prefix (zeros-only) and a trailing foot
+                idx = piece.index('1')  # position of the single '1' inside piece
+                # minimal tail length needed so that tail includes the '1'
+                minimal_tail = l - idx
+                # prefer tail lengths 2..3 but ensure it includes the '1'
+                tail_len = min(max(minimal_tail, 2), 3)
+                lead_len = l - tail_len
+
+                if lead_len >= 2 and piece[:lead_len].count('1') == 0:
+                    out.append(piece[:lead_len])    # degenerate zero-only foot
+                    out.append(piece[lead_len:])    # trailing foot containing the '1'
+                else:
+                    # fallback: append whole piece if a safe split isn't possible
+                    out.append(piece)
+
                 i += l
                 found = True
                 break
@@ -54,7 +69,6 @@ def group_feet(s: str) -> list:
         raise ValueError(f"Impossible dividir: no es pot crear peu mètric amb '1' únic a partir de la posició {i}")
 
     return out
-
 
 def group_kola(feet: list) -> list:
     """
@@ -130,17 +144,17 @@ class OT_constraints:
     def __init__(self, pattern):
         self.pattern = pattern
         self.feet = group_feet(self.pattern)
-        self.cola = group_kola(self.feet)
+        #self.cola = group_kola(self.feet)
         self.clash = self.clash()
-        #self.extra_clash = self.extra_clash()
+        self.extra_clash = self.extra_clash()
         self.lapse = self.lapse()
-        #self.extra_lapse = self.extra_lapse()
+        self.extra_lapse = self.extra_lapse()
         #self.global_ws_hl = self.global_ws_hl()
         #self.strict_ws_hl = self.strict_ws_hl()
         #self.non_initial = self.non_initial()
         #self.symetry = self.symetry()
-        #self.foot_bin_min = self.foot_bin_min()
-        #self.foot_bin_max = self.foot_bin_max()
+        self.foot_bin_min = self.foot_bin_min()
+        self.foot_bin_max = self.foot_bin_max()
         #self.colon_bin = self.colon_bin()
         #self.verse_bin = self.verse_bin()
         #self.fit = self.fit()
@@ -155,12 +169,17 @@ class OT_constraints:
         #self.M_even_strong = self.M_even_strong()
         #self.M_odd_weak = self.M_odd_weak()
 
-        self.iamb = self.iamb()
-        self.parse_syl = self.parse_syl()
-        self.long_last_cola = self.long_last_cola()
-        self.ft_bin = self.ft_bin()
-        self.kola_bin = self.kola_bin()
+        #self.iamb = self.iamb()
+        #self.parse_syl = self.parse_syl()
+        #self.long_last_cola = self.long_last_cola()
+        #self.ft_bin = self.ft_bin()
+        #self.foot_bin = self.foot_bin()
+        self.no_trochee = self.no_trochee()
+        #self.evenness = self.evenness()
+        #self.odness = self.oddness()
+        #self.kola_bin = self.kola_bin()
         self.list_constraints = self.list_constraints()
+
 
     def eval(self):
         """Aquesta funció avalua les restriccions OT per a cada patró"""
@@ -338,7 +357,7 @@ class OT_constraints:
         """Les posicions parells han de ser fortes"""
         cons = 0
         for i in range(1, len(self.pattern)):
-            if i % 2 == 0 and self.pattern[i-1] != '1':
+            if i % 2 == 0 and self.pattern[i - 1] != '1':
                 cons += 1
         return cons
 
@@ -346,8 +365,8 @@ class OT_constraints:
         """Les posicions senars han de ser febles"""
         pattern = self.pattern.split()
         cons = 0
-        for i in range(1, len(self.pattern)+1):
-            if i % 2 != 0 and self.pattern[i-1] != '0':
+        for i in range(1, len(self.pattern) + 1):
+            if i % 2 != 0 and self.pattern[i - 1] != '0':
                 cons += 1
         return cons
 
@@ -388,6 +407,7 @@ class OT_constraints:
             if l == max_len and i != last_index:
                 cons += 1
         return cons
+
     def ft_bin(self):
         cons = 0
         for foot in self.feet:
@@ -402,20 +422,55 @@ class OT_constraints:
                 cons += 1
         return cons
 
+    def foot_bin(self):
+        """Compta les violacions de *FT-BIN (peus han de ser binaris)"""
+        cons = 0
+        for foot in self.feet:
+            if len(foot) != 2:
+                cons += 1
+        return cons
 
+    def no_trochee(self):
+        """Compta les violacions de *TROCHEE (no permetis la formació de troqueus)"""
+        for foot in self.feet:
+            if foot == '10' or foot == '1':
+                return 1
+        return 0
 
-    def list_constraints(self) -> list:
-        """Retorna una llista amb les restriccions de l'OT segons apareixen a la __init__"""
-        cons = []
-        for key in self.__dict__.items():
-            if key[0] not in ['__module__', '__firstlineno__', '__init__', 'eval', 'weigth', 'pattern', 'feet', 'cola',
-                              '__static_attributes__', '__dict__', '__weakref__', '__doc__', 'list_constraints']:
-                cons.append(key[0])
+    def evenness(self):
+        """In a prosodic domain, phonological weight should be evenly distributed across the prosodic units therein (Zuo, 2002)."""
+        cons = 0
+        for i in range(1, len(self.pattern)):
+            if i % 2 == 0 and self.pattern[i - 1] != '1':
+                cons += 1
+        return cons
+
+    def oddness(self):
+        """Les posicions senars han de ser febles."""
+        cons = 0
+        for i in range(1, len(self.pattern) + 1):
+            if i % 2 != 0 and self.pattern[i - 1] != '0':
+                cons += 1
         return cons
 
 
+
+
+# python
+    def list_constraints(self) -> list:
+        """Return constraint names in the order they were created in __init__.
+        Only include instance attributes whose values are numeric (int/float/bool),
+        excluding structural attributes.
+        """
+        exclude = {'pattern', 'feet', 'cola', 'list_constraints'}
+        return [name for name, val in self.__dict__.items()
+                if name not in exclude and isinstance(val, (int, float))]
+
+
+
+
 if __name__ == "__main__":
-    pattern = '0101001001'
+    pattern = '1001010001'
     print(group_feet(pattern))
     #print(group_kola(group_feet(pattern)))
     ot = OT_constraints(pattern)
