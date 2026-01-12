@@ -110,7 +110,10 @@ def weighted_generate_tableau(
     # Stars representation
     stars_df = pd.DataFrame(index=df.index)
     for con in constraint_names:
-        stars_df[con] = df[con].map(lambda x: '*' * int(x) if int(x) > 0 else '')
+        #stars_df[con] = df[con].map(lambda x: '*' * int(x) if int(x) > 0 else '')
+        # afegeix entre parèntesis i després de les estrelles el nombre de violacions
+        stars_df[con] = df[con].map(lambda x: '*' * int (x) + (f" ({x})" if x > 0 else ''))
+
 
     # Prepare output plain frame (with formatted percent and C, plus numeric C for sorting)
     out_plain = pd.DataFrame(index=df.index)
@@ -165,7 +168,7 @@ def ranking_from_weights(weights: Dict[str, float]) -> Dict[str, int]:
 def auto_weights(
         eval_df: pd.DataFrame,
         constraints: List[str],
-        method: str = "inverse_mean",
+        method: str = "inverse_frequency",
         eps: float = 1e-6,
         normalize: bool = True
 ) -> Dict[str, float]:

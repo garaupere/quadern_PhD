@@ -169,12 +169,14 @@ class OT_constraints:
         #self.M_even_strong = self.M_even_strong()
         #self.M_odd_weak = self.M_odd_weak()
 
-        #self.iamb = self.iamb()
+        self.iamb = self.iamb()
+        self.trochee = self.trochee()
+        self.anapest = self.anapest()
         #self.parse_syl = self.parse_syl()
         #self.long_last_cola = self.long_last_cola()
         #self.ft_bin = self.ft_bin()
         #self.foot_bin = self.foot_bin()
-        self.no_trochee = self.no_trochee()
+        #self.no_trochee = self.no_trochee()
         #self.evenness = self.evenness()
         #self.odness = self.oddness()
         #self.kola_bin = self.kola_bin()
@@ -374,6 +376,20 @@ class OT_constraints:
         cons = 0
         for foot in self.feet:
             if not '01' in foot:
+                cons += 1
+        return cons
+
+    def trochee(self):
+        cons = 0
+        for foot in self.feet:
+            if not '10' in foot:
+                cons += 1
+        return cons
+
+    def anapest(self):
+        cons = 0
+        for foot in self.feet:
+            if not '001' in foot:
                 cons += 1
         return cons
 
