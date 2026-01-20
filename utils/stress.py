@@ -11,6 +11,15 @@ def normalitza(data, sillabes):
     return data
 
 
+def normalitza_2(data, sillabes):
+    cols = sillabes if isinstance(sillabes, (list, tuple)) else [sillabes]
+
+    data[cols] = data[cols].map(
+        lambda x: 0 if int(x) < 2 else 1)  # 0 si és menor que 2, 1 si és major o igual a 2
+
+    return data
+
+
 def plot_stress(df):
     sillabes = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
     df_mean = df[sillabes].mean()
@@ -45,8 +54,11 @@ def plot_stress(df):
     # Optional: align y-limits for readability (means in [0,1])
     ax1.set_ylim(0, 1.15)
     ax2.set_ylim(0, 1.15)
+    ax1.grid(False)
+    ax2.grid(False)
 
     plt.tight_layout()
+    plt.grid(False)
     plt.savefig('gràfics/stress.png', dpi=600, bbox_inches='tight')
     plt.show()
 
@@ -86,8 +98,11 @@ def plot_stress_prosa():
     for i, v in enumerate(stds):
         ax2.text(i, v + 0.03, f"{v:.2f}", ha='center', fontsize=9)
     ax2.set_ylim(0, 1.15)
+    ax1.grid(False)
+    ax2.grid(False)
 
     plt.tight_layout()
+    plt.grid(False)
     plt.savefig('gràfics/stress_prosa.png', dpi=600, bbox_inches='tight')
     plt.show()
 
