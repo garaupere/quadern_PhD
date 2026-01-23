@@ -24,7 +24,7 @@ def get_estadistics(df, patro='patró'):
     patrons = df[patro].nunique()
     freq = df[patro].value_counts().reset_index()
     freq.columns = ['index', 'quantitat']
-
+    freq = freq[freq['quantitat'] > 100]
     # Crear DataFrame amb les estadístiques
     estadistiques = pd.DataFrame({
         'Estadística': [
@@ -77,6 +77,8 @@ def patrons_fq(df, patro='patró'):
     # Calcula la quantitat de cada patró comparatiu
     freq = df[patro].value_counts().reset_index()
     freq.columns = [patro, 'quantitat']
+    # filtra els patrons amb quantitat > 1
+    freq = freq[freq['quantitat'] > 100]
 
     # Mostra la quantitat dels patrons comparatius
     freq = freq.sort_values(by='quantitat', ascending=False)

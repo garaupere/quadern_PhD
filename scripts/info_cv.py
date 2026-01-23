@@ -9,6 +9,7 @@ import pandas as pd
 
 def sumaritzar_contactes(input_dir, output_csv):
     # stats[autor][(tipus, tonicitat, frontera)][vocals] = comptador
+    global posicio
     stats = defaultdict(lambda: defaultdict(Counter))
 
     for filename in os.listdir(input_dir):
@@ -54,31 +55,33 @@ def sumaritzar_contactes(input_dir, output_csv):
                         tonicitat = contact.get("tonicitat")
                         frontera = contact.get("frontera")
                         vocals = contact.get("vocals")
+                        posicio = contact.get('s_index')
 
                         if tipus is None or vocals is None:
                             continue
 
                         # Clau de nivell 2: (tipus, tonicitat, frontera)
-                        key = (tipus, tonicitat, frontera)
+                        key = (tipus, tonicitat, frontera, posicio)
                         stats[author_name][key][vocals] += 1
 
     # Escriure resultat a CSV
     os.makedirs(os.path.dirname(output_csv), exist_ok=True)
     rows = []
     for author, key_dict in sorted(stats.items()):
-        for (tipus, tonicitat, frontera), counter in sorted(key_dict.items()):
+        for (tipus, tonicitat, frontera, posicio), counter in sorted(key_dict.items()):
             for vocals, count in sorted(counter.items()):
                 rows.append({
                     'autor': author,
                     'tipus de contacte': tipus,
                     'tonicitat': "tònic" if tonicitat is True else "àton" if tonicitat is False else "",
                     'frontera': frontera if frontera is not None else "",
+                    'posicio': posicio,
                     'vocals': vocals,
                     'ocurrències': int(count),
                 })
 
     # Create DataFrame and write CSV
-    df = pd.DataFrame(rows, columns=['autor', 'tipus de contacte', 'tonicitat', 'frontera', 'vocals', 'ocurrències'])
+    df = pd.DataFrame(rows, columns=['autor', 'tipus de contacte', 'tonicitat', 'frontera', 'posicio', 'vocals', 'ocurrències'])
     df.to_csv(output_csv, index=False, encoding='utf-8')
 
     print(f"Sumari creat a: {output_csv}")

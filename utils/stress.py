@@ -5,18 +5,25 @@ from matplotlib import pyplot as plt
 from utils.style import style_autor
 
 
-def normalitza(data, sillabes):
+def normalitza_2(data, sillabes):
     data[sillabes] = data[sillabes].map(
         lambda x: 1 if int(x) > 2 else 0)  # 1 si és major que 2, 0 si no ho és
     return data
 
 
-def normalitza_2(data, sillabes):
+def normalitza(data, sillabes):
     cols = sillabes if isinstance(sillabes, (list, tuple)) else [sillabes]
 
     data[cols] = data[cols].map(
         lambda x: 0 if int(x) < 2 else 1)  # 0 si és menor que 2, 1 si és major o igual a 2
 
+    return data
+
+
+def normalitza_3(data, sillabes):
+    cols = sillabes if isinstance(sillabes, (list, tuple)) else [sillabes]
+
+    data[cols] = data[cols].map(lambda x: 0.0 if int(x) < 2 else 0.5 if x == 2 else 1.0)  # 0 si és menor que 2, 1 si és major o igual a 2
     return data
 
 
