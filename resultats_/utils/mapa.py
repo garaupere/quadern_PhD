@@ -15,8 +15,9 @@ plt.rcParams['font.family'] = 'sans-serif'
 plt.rcParams['font.sans-serif'] = prop.get_name()
 plt.rcParams.update({'font.size': 10})
 plt.rcParams["svg.fonttype"] = "none"
+
 def get_city(ciutat):
-    API_KEY = 'a864cc4922484b98bb08ef61ece7aaea'
+    API_KEY = '01581e003d46405288a924359af3c5a8'
 
     # Inicialitza el geocodificador
     geocoder = OpenCageGeocode(API_KEY)

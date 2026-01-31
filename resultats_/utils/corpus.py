@@ -5,7 +5,7 @@ from collections import Counter
 
 import numpy as np
 import pandas as pd
-from gestor import getUSB
+#from gestor import getUSB
 
 
 def normalitza(data):
@@ -64,9 +64,9 @@ def tipus_ritme(dataset):
     return dataset
 
 
-def clean_import(corpus: str) -> pd.DataFrame:
+def clean_import(corpus: str, ritme:bool = False) -> pd.DataFrame:
     # Definir la carpeta i carregar fitxers de forma eficient
-    csv_folder = fr"{getUSB()}\corpora\{corpus}\etiquetat\csv"
+    csv_folder = fr"E:\corpora\{corpus}\etiquetat\csv"
     csv_files = glob.glob(os.path.join(csv_folder, "*.csv"))
 
     # Llegim i concatenem amb optimitzacions
@@ -128,7 +128,8 @@ def clean_import(corpus: str) -> pd.DataFrame:
     #dataset['patró'] = dataset['patró'].str.replace(' ', '', regex=False)
 
     # Normalitzar i ajustar ritmes (ja donat com a funció externa)
-    dataset = normalitza(dataset)  # Ja resol accents secundaris de tonicitat
+    if not ritme:
+        dataset = normalitza(dataset)  # Ja resol accents secundaris de tonicitat
     dataset = tipus_ritme(dataset)
 
 
