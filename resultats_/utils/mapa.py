@@ -164,7 +164,7 @@ def mapa(geojson, mode='dynamic'):
 
     plt.tight_layout()
 
-    plt.savefig('gràfics/mapa.png', dpi=600)
+    plt.savefig('../gràfics/DecaCo/mapa.png', dpi=600)
     plt.show()
     plt.close()
 

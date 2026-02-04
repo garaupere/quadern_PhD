@@ -20,3 +20,5 @@ def expand_pattern(df):
     return pd.concat([df.reset_index(drop=True), pattern_df], axis=1)
 
 
+
+
