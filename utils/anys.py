@@ -16,7 +16,7 @@ plt.rcParams['font.family'] = 'sans-serif'
 plt.rcParams['font.sans-serif'] = prop.get_name()
 plt.rcParams.update({'font.size': 10})
 plt.rcParams["svg.fonttype"] = "none"
-
+onepath = r"C:\Users\pereg\OneDrive - Universitat de les Illes Balears\Documents\UIB\Estudis oficials\Doctorat en Filologia i Filosofia\Tesi\TESI ESPAI DE TREBALL NET\REDACCIÓ\LaTeX\03_Resultats\figures"
 def get_timeline(df):
     global ax, i
     df['naixement'] = pd.to_numeric(df['naixement'], errors='coerce')
@@ -221,7 +221,8 @@ def get_timeline(df):
     ax.set_xlim(df_autors['naixement'].min() - 12, 2029)
     ax.grid(axis='y', linestyle='--', color='black')
     plt.tight_layout()
-    plt.savefig('gràfics/línia_temps.png', dpi=600)
+    #plt.savefig('gràfics/línia_temps.png', dpi=600)
+    plt.savefig(f'{onepath}/corpus/línia_temps.png', dpi=600)
     plt.show()
 
 
@@ -273,7 +274,8 @@ def get_any_publicacio(df):
     ax2.set_xticklabels(autors_any_publicacio.index, rotation=45)
     
     plt.tight_layout()
-    plt.savefig('gràfics/decades_publicacio.png', dpi=600)
+    #plt.savefig('gràfics/decades_publicacio.png', dpi=600)
+    plt.savefig(f'{onepath}/corpus/decades_publicacio.png', dpi=600)
     plt.show()
 
     return decades_df

@@ -8,14 +8,35 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager
 from opencage.geocoder import OpenCageGeocode
 
+from resultats_.utils.scale_plots import set_size
+width = 418.25368
+
+fpath = Path(mpl.get_data_path(), r"C:\Users\pereg\AppData\Local\Microsoft\Windows\Fonts\cmunrm.ttf")
+font_manager.fontManager.addfont(fpath)
 fpath = Path(mpl.get_data_path(), r"C:\Users\pereg\AppData\Local\Microsoft\Windows\Fonts\cmunrm.ttf")
 font_manager.fontManager.addfont(fpath)
 prop = font_manager.FontProperties(fname=fpath)
 plt.rcParams['font.family'] = 'sans-serif'
 plt.rcParams['font.sans-serif'] = prop.get_name()
-plt.rcParams.update({'font.size': 10})
+plt.rcParams.update({'font.size': 11})
 plt.rcParams["svg.fonttype"] = "none"
 
+mpl.rcParams["xtick.color"] = "black"      # color de ticks (opcional però recomanat)
+mpl.rcParams["ytick.color"] = "black"
+mpl.rcParams["xtick.labelcolor"] = "black" # color de les etiquetes dels ticks (opcional)
+mpl.rcParams["ytick.labelcolor"] = "black"
+
+mpl.rcParams["axes.spines.left"] = True
+#mpl.rcParams["axes.spines.right"] = True
+mpl.rcParams["axes.spines.bottom"] = True
+#mpl.rcParams["axes.spines.top"] = True
+mpl.rcParams["axes.edgecolor"] = "black"
+mpl.rcParams["axes.linewidth"] = 0.45
+mpl.rcParams['patch.linewidth'] = 0.4
+# opcional:
+# mpl.rcParams['axes.linewidth'] = 0.6
+
+onepath = r"C:\Users\pereg\OneDrive - Universitat de les Illes Balears\Documents\UIB\Estudis oficials\Doctorat en Filologia i Filosofia\Tesi\TESI ESPAI DE TREBALL NET\REDACCIÓ\LaTeX\03_Resultats\figures"
 def get_city(ciutat):
     API_KEY = '01581e003d46405288a924359af3c5a8'
 
@@ -128,26 +149,40 @@ def genera_geodades(data_set, path='mapa.json'):
     return cities_df, gdf
 
 def mapa(geojson, mode='dynamic'):
-    # Converteix el sistema de coordenades a WGS84 (EPSG:4326) per a Plotly
+    # Converteix el sistema de coordenades a WGS84 (EPSG:4326)
     gdf = geojson.to_crs(epsg=4326)
-    fig, axs = plt.subplots(2, 1, figsize=(15, 12))  # Menys alçada
 
-    # Mapa per autors
+    # =================== FIGURA A: MAPA PER AUTORS ===================
+    fig1, ax1 = plt.subplots(figsize=set_size(width))  # menys alçada que abans
+
     gdf.plot(
-        ax=axs[0],
+        ax=ax1,
         marker='o',
         color='blue',
         markersize=gdf['poetes'] * 0.025,
         alpha=0.5,
         label="Autors"
     )
-    ctx.add_basemap(axs[0], crs=gdf.crs.to_string(), source=ctx.providers.CartoDB.PositronNoLabels, zoom=8)
-    axs[0].set_title("A", fontweight='bold', fontsize=18)
-    axs[0].axis('off')
+    ctx.add_basemap(
+        ax1,
+        crs=gdf.crs.to_string(),
+        source=ctx.providers.CartoDB.PositronNoLabels,
+        zoom=8
+    )
 
-    # Mapa per versos
+    ax1.axis('off')
+
+    plt.tight_layout()
+    plt.savefig('../gràfics/DecaCo/mapa_autors.png', dpi=600, bbox_inches='tight')
+    plt.savefig(f'{onepath}/corpus/mapa_autors.png', dpi=600, bbox_inches='tight')
+    plt.show()
+    plt.close(fig1)
+
+    # =================== FIGURA B: MAPA PER VERSOS ===================
+    fig2, ax2 = plt.subplots(figsize=set_size(width))  # menys alçada que abans
+
     gdf.plot(
-        ax=axs[1],
+        ax=ax2,
         marker='o',
         color='red',
         markersize=gdf['versos'] * 0.05,
@@ -155,19 +190,19 @@ def mapa(geojson, mode='dynamic'):
         edgecolor='none',
         label="Versos"
     )
-    ctx.add_basemap(axs[1], crs=gdf.crs.to_string(), source=ctx.providers.CartoDB.PositronNoLabels, zoom=8)
-    axs[1].set_title("B", fontweight='bold', fontsize=18)
-    axs[1].axis('off')
-
-    plt.subplots_adjust(hspace=0.05)  # Prova 0.01, 0.02... segons el que vulguis
-
+    ctx.add_basemap(
+        ax2,
+        crs=gdf.crs.to_string(),
+        source=ctx.providers.CartoDB.PositronNoLabels,
+        zoom=8
+    )
+    ax2.axis('off')
 
     plt.tight_layout()
-
-    plt.savefig('../gràfics/DecaCo/mapa.png', dpi=600)
+    plt.savefig('../gràfics/DecaCo/mapa_versos.png', dpi=600, bbox_inches='tight')
+    plt.savefig(f'{onepath}/corpus/mapa_versos.png', dpi=600, bbox_inches='tight')
     plt.show()
-    plt.close()
-
+    plt.close(fig2)
 def genera_mapa(data_set):
     # comprova si el mapa existeix
     if Path('mapa.json').is_file():

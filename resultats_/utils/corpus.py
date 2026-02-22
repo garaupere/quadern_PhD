@@ -126,7 +126,8 @@ def tipus_ritme_ritme(dataset):
     return dataset
 
 
-def clean_import(corpus: str, ritme: bool = False) -> pd.DataFrame:
+def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.DataFrame:
+    import pandas as pd
     # Definir la carpeta i carregar fitxers de forma eficient
     csv_folder = fr"{getUSB()}\corpora\{corpus}\etiquetat\csv"
     csv_files = glob.glob(os.path.join(csv_folder, "*.csv"))
@@ -150,16 +151,47 @@ def clean_import(corpus: str, ritme: bool = False) -> pd.DataFrame:
     dataset['defunció'] = pd.to_numeric(dataset['defunció'], errors='coerce')
 
     # --- any (millora de process_any_series) ---
-    def process_any_vectorized(s: pd.Series) -> pd.Series:
-        mask_list_values = s.astype(str).str.startswith('[') & s.astype(str).str.endswith(']')
-        s[mask_list_values] = (
-            s[mask_list_values]
-            .apply(ast.literal_eval)
-            .map(lambda v: np.mean(v) if isinstance(v, list) and v else np.nan)
-        )
-        return s
+    import ast
+    import numpy as np
+    import pandas as pd
 
-    dataset['any'] = process_any_vectorized(dataset['any'].astype(str))
+    def process_any_vectorized(s: pd.Series) -> pd.Series:
+        """
+        Normalitza una sèrie d'anys que pot contenir:
+        - números (int/float)
+        - strings numèrics ("1993")
+        - strings amb llista ("[1991, 1993]")  -> fa la mitjana
+        - llistes reals ([1991, 1993])         -> fa la mitjana
+        Retorna una Series float amb NaN si no es pot convertir.
+        """
+        s2 = s.copy()
+
+        # 1) Si ja hi ha llistes reals a la sèrie
+        mask_pylist = s2.map(lambda x: isinstance(x, list))
+        if mask_pylist.any():
+            s2.loc[mask_pylist] = (
+                s2.loc[mask_pylist]
+                .map(lambda v: np.mean(v) if v else np.nan)
+            )
+
+        # 2) Strings que semblen llistes: "[...]"
+        s_str = s2.astype(str)
+        mask_list_str = s_str.str.match(r"^\s*\[.*\]\s*$", na=False)
+
+        if mask_list_str.any():
+            parsed = s2.loc[mask_list_str].map(
+                lambda x: ast.literal_eval(x) if isinstance(x, str) else x
+            )
+            s2.loc[mask_list_str] = parsed.map(
+                lambda v: np.mean(v) if isinstance(v, list) and len(v) > 0 else np.nan
+            )
+
+        # 3) Converteix la resta a numèric
+        return pd.to_numeric(s2, errors="coerce")
+
+    dataset["any_num"] = process_any_vectorized(dataset["any"])
+    dataset = dataset.dropna(subset=["any_num"])
+    dataset["decada"] = (dataset["any_num"].astype(int) // 10) * 10
 
     # Normalitzar i ajustar ritmes (ja donat com a funció externa)
     if ritme:
@@ -168,5 +200,10 @@ def clean_import(corpus: str, ritme: bool = False) -> pd.DataFrame:
     else:
         dataset = normalitza(dataset)  # Ja resol accents secundaris de tonicitat
         dataset = tipus_ritme(dataset)
+
+    if tall:
+        return dataset
+    else:
+        dataset['patró'] = dataset['patró'].str.replace(" ", "")
 
     return dataset
