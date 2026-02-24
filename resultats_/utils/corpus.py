@@ -24,6 +24,9 @@ def normalitza_ritme(data):
     cols = [str(x) for x in range(1, 11)]
     data[cols] = data[cols].map(
         lambda x: 1.0 if int(x) > 2 else 0.0 if int(x) <= 1 else 0.5)  # 4 si és major que 3, sinó es manté el valor
+    # comprova si el darrer valor és 0.5 i el canvia a 1.0
+    data.loc[:, '10'] = data['10'].apply(lambda x: 1.0 if x == 0.5 else x)
+
     data['patró_rítmic'] = data[cols].astype(str).agg(''.join, axis=1)
     data['patró_rítmic'] = data['patró_rítmic'].str.replace('0.0', 'W').str.replace('0.5', 's').str.replace('1.0', 'S').replace('0', 'W', ).replace('1', 'S')
     return data

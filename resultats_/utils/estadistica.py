@@ -61,15 +61,15 @@ def get_stats(dataset, metode: str) -> pd.DataFrame:
                 patrons_ritmics,
                 str(len(dataset)).removesuffix(".0"),
                 str(len(dataset["autor"].unique())).removesuffix(".0"),
-                str(patrons_ritmics["quantitat"].mean()).removesuffix(".0"),
-                str(patrons_ritmics["quantitat"].median()).removesuffix(".0"),
-                str(mode(patrons_ritmics["quantitat"]).mode).removesuffix(".0"),
-                str(patrons_ritmics["quantitat"].std()).removesuffix(".0"),
-                str(patrons_ritmics["quantitat"].min()).removesuffix(".0"),
-                str(patrons_ritmics["quantitat"].max()).removesuffix(".0"),
-                str(patrons_ritmics["quantitat"].max() - patrons_ritmics["quantitat"].min()).removesuffix(".0"),
-                str(float(format(skew(patrons_ritmics["quantitat"]), '.3f'))).removesuffix(".0"),
-                str(float(format(kurtosis(patrons_ritmics["quantitat"]), '.3f'))).removesuffix(".0")
+                str(freq_ritmics["quantitat"].mean()).removesuffix(".0"),
+                str(freq_ritmics["quantitat"].median()).removesuffix(".0"),
+                str(mode(freq_ritmics["quantitat"]).mode).removesuffix(".0"),
+                str(freq_ritmics["quantitat"].std()).removesuffix(".0"),
+                str(freq_ritmics["quantitat"].min()).removesuffix(".0"),
+                str(freq_ritmics["quantitat"].max()).removesuffix(".0"),
+                str(freq_ritmics["quantitat"].max() - freq_ritmics["quantitat"].min()).removesuffix(".0"),
+                str(float(format(skew(freq_ritmics["quantitat"]), '.3f'))).removesuffix(".0"),
+                str(float(format(kurtosis(freq_ritmics["quantitat"]), '.3f'))).removesuffix(".0")
             ]
         })
 
