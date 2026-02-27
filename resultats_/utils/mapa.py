@@ -159,7 +159,7 @@ def mapa(geojson, mode='dynamic'):
         ax=ax1,
         marker='o',
         color='blue',
-        markersize=gdf['poetes'] * 0.025,
+        markersize=gdf['poetes'] * 0.015,
         alpha=0.5,
         label="Autors"
     )
@@ -185,7 +185,7 @@ def mapa(geojson, mode='dynamic'):
         ax=ax2,
         marker='o',
         color='red',
-        markersize=gdf['versos'] * 0.05,
+        markersize=gdf['versos'] * 0.03,
         alpha=0.5,
         edgecolor='none',
         label="Versos"
