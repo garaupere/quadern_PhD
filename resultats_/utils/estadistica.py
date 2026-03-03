@@ -28,17 +28,17 @@ def get_stats(dataset, metode: str) -> pd.DataFrame:
             ],
             'Patrons mètrics': [
                 patrons_metrics,
-                str(len(dataset)).removesuffix(".0"),
-                str(len(dataset["autor"].unique())).removesuffix(".0"),
-                str(freq_metrics["quantitat"].mean()).removesuffix(".0"),
-                str(freq_metrics["quantitat"].median()).removesuffix(".0"),
-                str(mode(freq_metrics["quantitat"]).mode).removesuffix(".0"),
-                str(freq_metrics["quantitat"].std()).removesuffix(".0"),
-                str(freq_metrics["quantitat"].min()).removesuffix(".0"),
-                str(freq_metrics["quantitat"].max()).removesuffix(".0"),
-                str(freq_metrics["quantitat"].max() - freq_metrics["quantitat"].min()).removesuffix(".0"),
-                str(float(format(skew(freq_metrics["quantitat"]), '.3f'))).removesuffix(".0"),
-                str(float(format(kurtosis(freq_metrics["quantitat"]), '.3f'))).removesuffix(".0")
+                str(float(format(len(dataset), '.2f'))).removesuffix(".0"),
+                str(float(format(len(dataset["autor"].unique()), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_metrics["quantitat"].mean(), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_metrics["quantitat"].median(), '.2f'))).removesuffix(".0"),
+                str(float(format(mode(freq_metrics["quantitat"]).mode, '.2f'))).removesuffix(".0"),
+                str(float(format(freq_metrics["quantitat"].std(), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_metrics["quantitat"].min(), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_metrics["quantitat"].max(), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_metrics["quantitat"].max() - freq_metrics["quantitat"].min(), '.2f'))).removesuffix(".0"),
+                str(float(format(skew(freq_metrics["quantitat"]), '.2f'))).removesuffix(".0"),
+                str(float(format(kurtosis(freq_metrics["quantitat"]), '.2f'))).removesuffix(".0")
             ]
         })
     else:
@@ -59,17 +59,19 @@ def get_stats(dataset, metode: str) -> pd.DataFrame:
             ],
             'Patrons rítmics': [
                 patrons_ritmics,
-                str(len(dataset)).removesuffix(".0"),
-                str(len(dataset["autor"].unique())).removesuffix(".0"),
-                str(freq_ritmics["quantitat"].mean()).removesuffix(".0"),
-                str(freq_ritmics["quantitat"].median()).removesuffix(".0"),
-                str(mode(freq_ritmics["quantitat"]).mode).removesuffix(".0"),
-                str(freq_ritmics["quantitat"].std()).removesuffix(".0"),
-                str(freq_ritmics["quantitat"].min()).removesuffix(".0"),
-                str(freq_ritmics["quantitat"].max()).removesuffix(".0"),
-                str(freq_ritmics["quantitat"].max() - freq_ritmics["quantitat"].min()).removesuffix(".0"),
-                str(float(format(skew(freq_ritmics["quantitat"]), '.3f'))).removesuffix(".0"),
-                str(float(format(kurtosis(freq_ritmics["quantitat"]), '.3f'))).removesuffix(".0")
+                str(float(format(len(dataset), '.2f'))).removesuffix(".0"),
+                str(float(format(len(dataset["autor"].unique()), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_ritmics["quantitat"].mean(), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_ritmics["quantitat"].median(), '.2f'))).removesuffix(".0"),
+                str(float(format(mode(freq_ritmics["quantitat"]).mode, '.2f'))).removesuffix(".0"),
+                str(float(format(freq_ritmics["quantitat"].std(), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_ritmics["quantitat"].min(), '.2f'))).removesuffix(".0"),
+                str(float(format(freq_ritmics["quantitat"].max(), '.2f'))).removesuffix(".0"),
+                str(float(
+                    format(freq_ritmics["quantitat"].max() - freq_ritmics["quantitat"].min(), '.2f'))).removesuffix(
+                    ".0"),
+                str(float(format(skew(freq_ritmics["quantitat"]), '.2f'))).removesuffix(".0"),
+                str(float(format(kurtosis(freq_ritmics["quantitat"]), '.2f'))).removesuffix(".0")
             ]
         })
 

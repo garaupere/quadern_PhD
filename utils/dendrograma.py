@@ -10,14 +10,52 @@ from matplotlib.colors import to_hex
 from scipy.cluster.hierarchy import dendrogram, fcluster, linkage
 from scipy.spatial.distance import pdist
 
+from pathlib import Path
+import matplotlib as mpl
+from matplotlib import pyplot as plt, font_manager
+
 fpath = Path(mpl.get_data_path(), r"C:\Users\pereg\AppData\Local\Microsoft\Windows\Fonts\cmunrm.ttf")
 font_manager.fontManager.addfont(fpath)
-prop = font_manager.FontProperties(fname=fpath)
-plt.rcParams['font.family'] = 'sans-serif'
-plt.rcParams['font.sans-serif'] = prop.get_name()
-plt.rcParams.update({'font.size': 10})
-plt.rcParams["svg.fonttype"] = "none"
+#prop = font_manager.FontProperties(fname=fpath)
+#plt.rcParams['font.family'] = 'sans-serif'
+#plt.rcParams['font.sans-serif'] = prop.get_name()
+#plt.rcParams.update({'font.size': 12})
+tex_fonts = {
+    # Use LaTeX to write all text
+    "text.usetex": True,
+    "font.family": "serif",
+    # Use 10pt font in plots, to match 10pt font in document
+    "axes.labelsize": 12,
+    "font.size": 12,
+    # Make the legend/label fonts a little smaller
+    "legend.fontsize": 12,
+    "xtick.labelsize": 12,
+    "ytick.labelsize": 12
+}
 
+plt.rcParams.update(tex_fonts)
+#plt.rcParams["svg.fonttype"] = "none"
+
+
+mpl.rcParams["xtick.color"] = "black"      # color de ticks (opcional però recomanat)
+mpl.rcParams["ytick.color"] = "black"
+mpl.rcParams["xtick.labelcolor"] = "black" # color de les etiquetes dels ticks (opcional)
+mpl.rcParams["ytick.labelcolor"] = "black"
+
+mpl.rcParams["axes.spines.left"] = True
+#mpl.rcParams["axes.spines.right"] = True
+mpl.rcParams["axes.spines.bottom"] = True
+#mpl.rcParams["axes.spines.top"] = True
+mpl.rcParams["axes.edgecolor"] = "black"
+mpl.rcParams["axes.linewidth"] = 0.45
+mpl.rcParams['patch.linewidth'] = 0.4
+# opcional:
+# mpl.rcParams['axes.linewidth'] = 0.6
+from utils.style import style_verse, style_autor
+
+onepath = r"C:\Users\pereg\OneDrive - Universitat de les Illes Balears\Documents\UIB\Estudis oficials\Doctorat en Filologia i Filosofia\Tesi\TESI ESPAI DE TREBALL NET\REDACCIÓ\LaTeX\03_Resultats"
+from resultats_.utils.scale_plots import set_size
+width = 418.25368
 
 def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     """Fusiona dendrograma_matplotlib i dendrograma_stress en una sola funció optimitzada.
@@ -48,6 +86,9 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     """
 
     # --- 1) Distància i linkage (ward) ---
+    from resultats_.utils.scale_plots import set_size
+    width = 418.25368
+    onepath = r"C:\Users\pereg\OneDrive - Universitat de les Illes Balears\Documents\UIB\Estudis oficials\Doctorat en Filologia i Filosofia\Tesi\TESI ESPAI DE TREBALL NET\REDACCIÓ\LaTeX\03_Resultats"
     dist = pdist(df.values, metric='euclidean')
     Z = linkage(dist, method='ward')
 
@@ -118,6 +159,7 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     plt.grid(False)
 
     fig_dend.savefig(f'gràfics/dendrograma_{titol}_{llindar}.png', dpi=600)
+    fig_dend.savefig(f'{onepath}/figures/externs/dendrograma_{titol}_{llindar}.png', dpi=600)
     plt.show()
     plt.close(fig_dend)
 
@@ -239,6 +281,7 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     # Fem espai a la dreta per a les llegendes
     fig.tight_layout(rect=(0, 0, 0.86, 1))
     fig.savefig(f'gràfics/clústers_{titol}_{llindar}.png', dpi=600, bbox_inches='tight')
+    fig.savefig(f'{onepath}/figures/externs/clústers_{titol}_{llindar}.png', dpi=600, bbox_inches='tight')
     plt.show()
 
     # 10) Peu de figura (exactament com a l'original)
@@ -276,6 +319,7 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
             ax.set_title(f'{alphabet[idx]}')
             fig.tight_layout()
             fig.savefig(f'gràfics/heatmap_{titol}_{llindar}_cluster_{cluster}.png', dpi=300, bbox_inches='tight')
+            fig.savefig(f'{onepath}/figures/externs/heatmap_{titol}_{llindar}_cluster_{cluster}.png', dpi=300, bbox_inches='tight')
             plt.close(fig)
             continue
 
@@ -312,6 +356,7 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
         ax.set_ylabel('autor')
         fig.tight_layout()
         fig.savefig(f'gràfics/heatmap_{titol}_{llindar}_cluster_{cluster}.png', dpi=600, bbox_inches='tight')
+        fig.savefig(f'{onepath}/figures/externs/heatmap_{titol}_{llindar}_cluster_{cluster}.png', dpi=600, bbox_inches='tight')
         plt.show()
         plt.close(fig)
 
