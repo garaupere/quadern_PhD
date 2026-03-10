@@ -89,7 +89,7 @@ def sumaritzar_contactes(input_dir, output_csv):
 
 
 if __name__ == "__main__":
-    corpus = "__test"
+    corpus = "DecaCo"
     input_directory = f"{getUSB()}/corpora/{corpus}/etiquetat/json"
     output_file = f"{getUSB()}/sumaris/{corpus}_cv_info.csv"
     df = sumaritzar_contactes(input_directory, output_file)
