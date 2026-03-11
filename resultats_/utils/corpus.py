@@ -132,7 +132,8 @@ def tipus_ritme_ritme(dataset):
 def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.DataFrame:
     import pandas as pd
     # Definir la carpeta i carregar fitxers de forma eficient
-    csv_folder = fr"{getUSB()}\corpora\{corpus}\etiquetat\csv"
+    usb = getUSB() if getUSB() else "E:"
+    csv_folder = fr"{usb}\corpora\{corpus}\etiquetat\csv"
     csv_files = glob.glob(os.path.join(csv_folder, "*.csv"))
     # Llegim i concatenem amb optimitzacions
     dataset = pd.concat(
