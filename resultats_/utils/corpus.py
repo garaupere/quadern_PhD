@@ -8,8 +8,6 @@ import pandas as pd
 from gestor import getUSB
 
 
-#from gestor import getUSB
-
 
 def normalitza(data):
     """Normalitza els valors de tonicitat, equiparant els accents secundaris als primaris."""
@@ -133,7 +131,7 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
     import pandas as pd
     # Definir la carpeta i carregar fitxers de forma eficient
     usb = getUSB() if getUSB() else "E:"
-    csv_folder = fr"{usb}\corpora\{corpus}\etiquetat\csv"
+    csv_folder = fr"{usb}\tesi\corpora\{corpus}\etiquetat\csv"
     csv_files = glob.glob(os.path.join(csv_folder, "*.csv"))
     # Llegim i concatenem amb optimitzacions
     dataset = pd.concat(
