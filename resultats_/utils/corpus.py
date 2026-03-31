@@ -7,6 +7,28 @@ import numpy as np
 import pandas as pd
 from gestor import getUSB
 
+def get_signatura_vec(s: pd.Series) -> pd.Series:
+    """
+    Vectoritzat: equival a get_signatura per a una sèrie.
+    """
+    s = s.fillna('')
+
+    # Elimina '|'
+    s_clean = s.astype(str).str.replace('|', '', regex=False)
+
+    # Descompon en caràcters
+    splitted = s_clean.apply(list)
+    max_len = splitted.map(len).max()
+    splitted = splitted.apply(lambda lst: lst + ['0'] * (max_len - len(lst)))
+    arr = np.array(splitted.to_list())  # shape: (n_rows, max_len)
+
+    # Per cada fila, indices on hi ha '1'
+    def row_to_sign(row):
+        # row és un np.array de caràcters
+        return '-'.join(str(i + 1) for i, ch in enumerate(row) if ch == '1')
+
+    return pd.Series([row_to_sign(r) for r in arr], index=s.index)
+
 
 
 def normalitza(data):
@@ -207,5 +229,11 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
         return dataset
     else:
         dataset['patró'] = dataset['patró'].str.replace(" ", "")
+
+    dataset.insert(
+        dataset.columns.get_loc('patró') + 1,
+        'signatura',
+        get_signatura_vec(dataset['patró'])
+    )
 
     return dataset
