@@ -173,7 +173,6 @@ def mapa(geojson, mode='dynamic'):
     ax1.axis('off')
 
     plt.tight_layout()
-    plt.savefig('../gràfics/DecaCo/mapa_autors.png', dpi=600, bbox_inches='tight')
     plt.savefig(f'{onepath}/corpus/mapa_autors.png', dpi=600, bbox_inches='tight')
     plt.show()
     plt.close(fig1)
@@ -199,7 +198,6 @@ def mapa(geojson, mode='dynamic'):
     ax2.axis('off')
 
     plt.tight_layout()
-    plt.savefig('../gràfics/DecaCo/mapa_versos.png', dpi=600, bbox_inches='tight')
     plt.savefig(f'{onepath}/corpus/mapa_versos.png', dpi=600, bbox_inches='tight')
     plt.show()
     plt.close(fig2)
