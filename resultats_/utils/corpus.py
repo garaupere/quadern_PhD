@@ -7,43 +7,48 @@ import numpy as np
 import pandas as pd
 from gestor import getUSB
 
-def get_signatura_vec(s: pd.Series) -> pd.Series:
-    """
-    Vectoritzat: equival a get_signatura per a una sèrie.
-    """
-    s = s.fillna('')
-
-    # Elimina '|'
-    s_clean = s.astype(str).str.replace('|', '', regex=False)
-
-    # Descompon en caràcters
-    splitted = s_clean.apply(list)
-    max_len = splitted.map(len).max()
-    splitted = splitted.apply(lambda lst: lst + ['0'] * (max_len - len(lst)))
-    arr = np.array(splitted.to_list())  # shape: (n_rows, max_len)
-
-    # Per cada fila, indices on hi ha '1'
-    def row_to_sign(row):
-        # row és un np.array de caràcters
-        return '-'.join(str(i + 1) for i, ch in enumerate(row) if ch == '1')
-
-    return pd.Series([row_to_sign(r) for r in arr], index=s.index)
 
 
 
 def normalitza(data):
     """Normalitza els valors de tonicitat, equiparant els accents secundaris als primaris."""
     cols = [str(x) for x in range(1, 11)]
-    data[cols] = data[cols].map(
-        lambda x: 0 if int(x) < 2 else 1)  # 0 si és menor que 2, 1 si és major o igual a 2
+    
+    def convert_to_binary(x):
+        """Converteix el valor a enter i el normalitza a binari (0 o 1)."""
+        try:
+            # Neteja quotes, espais i converteix a int
+            cleaned = str(x).strip().strip("'\"")
+            val = int(cleaned)
+            return 0 if val < 2 else 1
+        except (ValueError, TypeError):
+            return np.nan
+    
+    data[cols] = data[cols].map(convert_to_binary)
     return data
 
 
 def normalitza_ritme(data):
     """Normalitza els valors de ritme, equiparant els accents secundaris als primaris."""
     cols = [str(x) for x in range(1, 11)]
-    data[cols] = data[cols].map(
-        lambda x: 1.0 if int(x) > 2 else 0.0 if int(x) <= 1 else 0.5)  # 4 si és major que 3, sinó es manté el valor
+    
+    def convert_to_ritme(x):
+        """Converteix el valor a enter i el normalitza a ritme (0.0, 0.5 o 1.0)."""
+        try:
+            # Neteja quotes, espais i converteix a int
+            cleaned = str(x).strip().strip("'\"")
+            val = int(cleaned)
+            if val > 2:
+                return 1.0
+            elif val <= 1:
+                return 0.0
+            else:
+                return 0.5
+        except (ValueError, TypeError):
+            return np.nan
+    
+    data[cols] = data[cols].map(convert_to_ritme)
+    
     # comprova si el darrer valor és 0.5 i el canvia a 1.0
     data.loc[:, '10'] = data['10'].apply(lambda x: 1.0 if x == 0.5 else x)
 
@@ -156,13 +161,26 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
     csv_folder = fr"{usb}\tesi\corpora\{corpus}\etiquetat\csv"
     csv_files = glob.glob(os.path.join(csv_folder, "*.csv"))
     # Llegim i concatenem amb optimitzacions
+    string_cols = {"còlon 1", "còlon 2", "patró", "patró_rítmic"}
+
+    def read_csv_with_string_cols(path: str) -> pd.DataFrame:
+        header = pd.read_csv(path, sep=';', encoding='utf-8', nrows=0)
+        dtype_map = {col: "string" for col in header.columns if col in string_cols}
+        return pd.read_csv(path, sep=';', encoding='utf-8', dtype=dtype_map)
+
     dataset = pd.concat(
-        [pd.read_csv(f, sep=';', encoding='utf-8') for f in csv_files],
+        [read_csv_with_string_cols(f) for f in csv_files],
         ignore_index=True
     )
 
     # Renombrar columnes
     dataset.rename(columns={'patró comparatiu': 'patró'}, inplace=True)
+    
+    # Garantir que les columnes de patró es llegeixen com a strings
+    if 'patró' in dataset.columns:
+        dataset['patró'] = dataset['patró'].astype(str)
+    if 'patró_rítmic' in dataset.columns:
+        dataset['patró_rítmic'] = dataset['patró_rítmic'].astype(str)
 
     # --- gènere ---
     # Vectorialment es mapeja el gènere
@@ -223,17 +241,11 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
         dataset = tipus_ritme_ritme(dataset)
     else:
         dataset = normalitza(dataset)  # Ja resol accents secundaris de tonicitat
-        dataset = tipus_ritme(dataset)
 
-    if tall:
-        return dataset
-    else:
-        dataset['patró'] = dataset['patró'].str.replace(" ", "")
-
-    dataset.insert(
-        dataset.columns.get_loc('patró') + 1,
-        'signatura',
-        get_signatura_vec(dataset['patró'])
-    )
+    # Remove quotes from string columns, handling NA values safely
+    dataset['patró'] = dataset['patró'].str.replace("'", "", regex=False)
+    dataset['patró_rítmic'] = dataset['patró_rítmic'].str.replace("'", "", regex=False)
+    dataset['còlon 1'] = dataset['còlon 1'].str.replace("'", "", regex=False)
+    dataset['còlon 2'] = dataset['còlon 2'].str.replace("'", "", regex=False)
 
     return dataset
