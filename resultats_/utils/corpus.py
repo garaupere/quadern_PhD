@@ -181,7 +181,10 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
         dataset['patró'] = dataset['patró'].astype(str)
     if 'patró_rítmic' in dataset.columns:
         dataset['patró_rítmic'] = dataset['patró_rítmic'].astype(str)
-
+    if 'còlon 1' in dataset.columns:
+        dataset['còlon 1'] = dataset['còlon 1'].astype(str)
+    if 'còlon 2' in dataset.columns:
+        dataset['còlon 2'] = dataset['còlon 2'].astype(str)
     # --- gènere ---
     # Vectorialment es mapeja el gènere
     dataset['gènere'] = dataset['gènere'].astype(str).str.replace(',0', '', regex=False)
