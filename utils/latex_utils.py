@@ -122,7 +122,9 @@ def process_latex_table_string(latex_str):
                 
                 # Buscar blocs matemàtics
                 for match in re.finditer(r'\$[^\$]*\$', line):
-                    if match.start() > current_pos:
+                    if re.fullmatch(r'\$\d+\^\d+\$', line):
+                        continue  # No el marquem
+                    elif match.start() > current_pos:
                         # Processar la part anterior
                         prev_part = line[current_pos:match.start()]
                         numero_pattern = r'(?<!\\numprint\{)(?<!\\)(\b\d+(?:[.,]\d+)?(?:[eE][+-]?\d+)?\b)(?!\})'
