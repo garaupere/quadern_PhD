@@ -9,7 +9,6 @@ from gestor import getUSB
 
 
 
-
 def normalitza(data):
     """Normalitza els valors de tonicitat, equiparant els accents secundaris als primaris."""
     cols = [str(x) for x in range(1, 11)]
@@ -243,8 +242,10 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
         dataset = normalitza_ritme(dataset)
         dataset = tipus_ritme_ritme(dataset)
     else:
-        dataset = normalitza(dataset)  # Ja resol accents secundaris de tonicitat
-
+        # converteix els valors de les columnes 1, 2, 3, etc. a int
+        sillabes = [str(x) for x in range(1, 11)]
+        dataset[sillabes] = dataset[sillabes].apply(lambda x: x.astype(str).str.replace("'", "", regex=False)).apply(lambda x: pd.to_numeric(x, errors='coerce').fillna(0).astype(int))
+        #dataset = normalitza(dataset)  # Ja resol accents secundaris de tonicitat
     # Remove quotes from string columns, handling NA values safely
     dataset['patró'] = dataset['patró'].str.replace("'", "", regex=False)
     dataset['patró_rítmic'] = dataset['patró_rítmic'].str.replace("'", "", regex=False)
