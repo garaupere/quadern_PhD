@@ -140,47 +140,51 @@ def process_latex_table_string(latex_str):
     return '\n'.join(processed_lines)
 
 
-def wrap_dataframe_to_latex(df=None, **kwargs):
+def wrap_dataframe_to_latex(
+    df=None,
+    columns_no_numprint=None,
+    index=False,
+    format_index_with_numprint=True, # Nou paràmetre per si vols l'índex amb o sense numprint
+    **kwargs
+):
     """
-    Converteix un DataFrame a LaTeX amb números envolts en \numprint{}
-    
-    Paràmetres:
-    -----------
-    df : pandas.DataFrame
-        El DataFrame a convertir. Es pot passar com a paràmetre posicional o nomenat
-    **kwargs : dict
-        Arguments addicionals per a to_latex()
-        Paràmetres especials no suportats per to_latex() seran ignorats:
-        - hrules: ingnorat (pandas no ho suporta)
-    
-    Retorna:
-    --------
-    str : Cadena LaTeX amb números formatats
+    Converteix un DataFrame a LaTeX amb \numprint{} només a les columnes numèriques,
+    excepte aquelles a columns_no_numprint.
     """
-    # Si df es passa com a paràmetre nomenat, extreure'l
+    import pandas as pd
+
     if df is None and 'df' in kwargs:
         df = kwargs.pop('df')
-    
     if df is None:
         raise ValueError("Es necessita un DataFrame (paràmetre 'df')")
-    
-    # Eliminar paràmetres no suportats per pandas.to_latex()
+    if columns_no_numprint is None:
+        columns_no_numprint = []
+
     unsupported_params = ['hrules', 'vrules', 'environment']
     for param in unsupported_params:
-        if param in kwargs:
-            kwargs.pop(param)
-    
-    # Assegurar que escape=False per permetre les comandes \numprint{}
+        kwargs.pop(param, None)
     kwargs['escape'] = False
-    
-    # Formatar els números del DataFrame
-    df_formatted = format_dataframe_for_latex(df)
-    
-    # Convertir a LaTeX
-    latex_str = df_formatted.to_latex(**kwargs)
-    
-    # Processar la cadena LaTeX resultant
-    latex_str = process_latex_table_string(latex_str)
-    
-    return latex_str
 
+    # Formatació: només columnes numèriques i no excloses
+    df_formatted = df.copy()
+    for col in df_formatted.columns:
+        is_numeric = pd.api.types.is_numeric_dtype(df_formatted[col])
+        if is_numeric and col not in columns_no_numprint:
+            df_formatted[col] = df_formatted[col].apply(lambda v: f"\\numprint{{{v}}}" if pd.notnull(v) else "")
+        # si no, deixa com està
+
+    # Formatació de l'índex, si vols amb numprint
+    if index and format_index_with_numprint:
+        # converteix index a str i aplica numprint si tot són enters
+        idx_numeric = pd.api.types.is_numeric_dtype(df_formatted.index)
+        if idx_numeric:
+            df_formatted.index = [
+                f"\\numprint{{{v}}}" if pd.notnull(v) else "" for v in df_formatted.index
+            ]
+        # si vols index sense numprint, comenta les línies anteriors
+
+    latex_str = df_formatted.to_latex(index=index, **kwargs)
+    latex_str = latex_str.replace('Continued on next page', r'\textit{Continua a la pàgina següent}')
+    latex_str = latex_str.replace('continued from previous page', '(continuació)')
+    # No apliquis cap processat extra que afegeixi numprint "en massa" a tot!
+    return latex_str

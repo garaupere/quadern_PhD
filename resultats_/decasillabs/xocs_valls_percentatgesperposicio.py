@@ -27,7 +27,7 @@ extra_clash_pos = []
 lapse_pos = []
 extra_lapse_pos = []
 
-for p in dataset['patró_rítmic'].dropna():
+for p in dataset['patró rítmic'].dropna():
     clash_pos.extend(get_violation_positions(p, '[12345][12345]'))
     extra_clash_pos.extend(get_violation_positions(p, '[12345][12345][12345]'))
     lapse_pos.extend(get_violation_positions(p, '000'))

@@ -51,8 +51,8 @@ def normalitza_ritme(data):
     # comprova si el darrer valor és 0.5 i el canvia a 1.0
     data.loc[:, '10'] = data['10'].apply(lambda x: 1.0 if x == 0.5 else x)
 
-    data['patró_rítmic'] = data[cols].astype(str).agg(''.join, axis=1)
-    data['patró_rítmic'] = data['patró_rítmic'].str.replace('0.0', 'W').str.replace('0.5', 's').str.replace('1.0', 'S').replace('0', 'W', ).replace('1', 'S')
+    data['patró rítmic'] = data[cols].astype(str).agg(''.join, axis=1)
+    data['patró rítmic'] = data['patró rítmic'].str.replace('0.0', 'W').str.replace('0.5', 's').str.replace('1.0', 'S').replace('0', 'W', ).replace('1', 'S')
     return data
 
 
@@ -144,7 +144,7 @@ def tipus_ritme_ritme(dataset):
 
         # Aplicar a la columna 'patró' (com abans)
 
-    resultats = dataset['patró_rítmic'].apply(analitzar_estructura_ritmica).apply(pd.Series)
+    resultats = dataset['patró rítmic'].apply(analitzar_estructura_ritmica).apply(pd.Series)
     dataset['num_toniques'] = resultats['num_toniques']
     dataset['intervals'] = resultats['intervals']
     dataset['intervals_coix'] = resultats['intervals_coix']
@@ -160,7 +160,7 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
     csv_folder = fr"{usb}\tesi\corpora\{corpus}\etiquetat\csv"
     csv_files = glob.glob(os.path.join(csv_folder, "*.csv"))
     # Llegim i concatenem amb optimitzacions
-    string_cols = {"còlon 1", "còlon 2", "patró", "patró_rítmic"}
+    string_cols = {"còlon 1", "còlon 2", "patró", "patró rítmic"}
 
     def read_csv_with_string_cols(path: str) -> pd.DataFrame:
         header = pd.read_csv(path, sep=';', encoding='utf-8', nrows=0)
@@ -178,8 +178,8 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
     # Garantir que les columnes de patró es llegeixen com a strings
     if 'patró' in dataset.columns:
         dataset['patró'] = dataset['patró'].astype(str)
-    if 'patró_rítmic' in dataset.columns:
-        dataset['patró_rítmic'] = dataset['patró_rítmic'].astype(str)
+    if 'patró rítmic' in dataset.columns:
+        dataset['patró rítmic'] = dataset['patró rítmic'].astype(str)
     if 'còlon 1' in dataset.columns:
         dataset['còlon 1'] = dataset['còlon 1'].astype(str)
     if 'còlon 2' in dataset.columns:
@@ -248,7 +248,12 @@ def clean_import(corpus: str, ritme: bool = False, tall: bool = False) -> pd.Dat
         #dataset = normalitza(dataset)  # Ja resol accents secundaris de tonicitat
     # Remove quotes from string columns, handling NA values safely
     dataset['patró'] = dataset['patró'].str.replace("'", "", regex=False)
-    dataset['patró_rítmic'] = dataset['patró_rítmic'].str.replace("'", "", regex=False)
+    dataset['patró mètric'] = dataset['patró mètric'].str.replace("'", "", regex=False)
+    dataset['patró mètric'] = dataset['patró mètric'].str.replace('0', 'W', regex=False)
+    dataset['patró mètric'] = dataset['patró mètric'].str.replace('1', 'S', regex=False)
+    dataset['patró'] = dataset['patró'].str.replace('0', 'W', regex=False)
+    dataset['patró'] = dataset['patró'].str.replace('1', 'S', regex=False)
+    dataset['patró rítmic'] = dataset['patró rítmic'].str.replace("'", "", regex=False)
     dataset['còlon 1'] = dataset['còlon 1'].str.replace("'", "", regex=False)
     dataset['còlon 2'] = dataset['còlon 2'].str.replace("'", "", regex=False)
 
