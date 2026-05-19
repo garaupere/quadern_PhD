@@ -25,7 +25,7 @@ def get_stats(dataset, columna) -> pd.DataFrame:
         'Patrons mètrics': [
             patrons_metrics,
             str(float(format(len(dataset), '.2f'))).removesuffix(".0"),
-            str(float(format(len(dataset["autor"].unique()), '.2f'))).removesuffix(".0"),
+            str(float(format(len(dataset["nom_autor"].unique()), '.2f'))).removesuffix(".0"),
             str(float(format(freq_metrics["quantitat"].mean(), '.2f'))).removesuffix(".0"),
             str(float(format(freq_metrics["quantitat"].median(), '.2f'))).removesuffix(".0"),
             str(float(format(mode(freq_metrics["quantitat"]).mode, '.2f'))).removesuffix(".0"),
