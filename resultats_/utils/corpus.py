@@ -57,7 +57,7 @@ def normalitza_ritme(data):
     return data
 
 
-def import_corpora(corpus: str):
+def import_corpora(corpus: str, normalitzat=False):
     usb = getUSB() if getUSB() else "E:"
     csv_folder = fr"{usb}\tesi\corpora\{corpus}\etiquetat\csv"
     csv_files = glob.glob(os.path.join(csv_folder, "*.csv"))
@@ -68,6 +68,9 @@ def import_corpora(corpus: str):
     string_cols = ['patro_lineal', 'patro_ritmic', 'patro_metric', 'colon_1', 'colon_2'] + [str(s) for s in range(1, 11)]
     for col in string_cols:
         datasets[col] = datasets[col].astype(str).str.replace("'", "", regex=False)
+
+    if normalitzat:
+        datasets = normalitza(datasets)
 
     return datasets
 
