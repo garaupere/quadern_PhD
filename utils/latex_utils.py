@@ -186,5 +186,7 @@ def wrap_dataframe_to_latex(
     latex_str = df_formatted.to_latex(index=index, **kwargs)
     latex_str = latex_str.replace('Continued on next page', r'\textit{Continua a la pàgina següent}')
     latex_str = latex_str.replace('continued from previous page', '(continuació)')
+
+    latex_str = latex_str.replace(r'\begin{table}', r'\begin{table}\centering')
     # No apliquis cap processat extra que afegeixi numprint "en massa" a tot!
     return latex_str
