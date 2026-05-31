@@ -82,21 +82,20 @@ def import_corpora(corpus: str, normalitzat=False):
     datasets['colon_1'] = datasets['colon_1'].str.replace('0', 'W', regex=False)
     datasets['colon_2'] = datasets['colon_2'].str.replace('0', 'W', regex=False)
 
-    datasets['model'] = datasets['model'].fillna('N/I')
-    patrons_map = {
-        '3-7-10': '[(WWS)W(WWS)][(WWS)]',
-        '1-3-7-10': '[(SW)(SW)(WWS)][(WWS)]',
-        '2-7-10': '[(WSW)W(WWS)][(WWS)]'
-    }
-    #datasets['patro_metric_jerarquic'] = datasets['contorn_ritmic'].map(patrons_map).fillna(
-    #    datasets['patro_metric_jerarquic'])
+    datasets['model'] = datasets['model'].fillna('S/M')
 
-    #mask = datasets['colon_1'] == 'None'
 
-    #extracted = datasets.loc[mask, 'patro_metric_jerarquic'].str.extract(r'[\[\(]([^\]\)]+)[\]\(]\[[\(]([^\]\)]+)[\]\)]')
+    mask = datasets['colon_1'] == 'None'
 
-    #datasets.loc[mask, 'colon_1'] = extracted[0]
-    #datasets.loc[mask, 'colon_2'] = extracted[1]
+    try:
+        extracted = datasets.loc[mask, 'patro_metric_jerarquic'].str.extract(r'[\[\(]([^\]\)]+)[\]\(]\[[\(]([^\]\)]+)[\]\)]')
+
+        datasets.loc[mask, 'colon_1'] = extracted[0]
+        datasets.loc[mask, 'colon_2'] = extracted[1]
+    except IndexError:
+        pass
+
+
 
     datasets['tipus_cv'] = datasets['tipus_cv'].apply(lambda x: None if x == '[]' else x)
     datasets['tonicitat_cv'] = datasets['tonicitat_cv'].apply(lambda x: None if x == '[]' else x)
