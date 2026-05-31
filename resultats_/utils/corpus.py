@@ -88,15 +88,15 @@ def import_corpora(corpus: str, normalitzat=False):
         '1-3-7-10': '[(SW)(SW)(WWS)][(WWS)]',
         '2-7-10': '[(WSW)W(WWS)][(WWS)]'
     }
-    datasets['patro_metric_jerarquic'] = datasets['contorn_ritmic'].map(patrons_map).fillna(
-        datasets['patro_metric_jerarquic'])
+    #datasets['patro_metric_jerarquic'] = datasets['contorn_ritmic'].map(patrons_map).fillna(
+    #    datasets['patro_metric_jerarquic'])
 
-    mask = datasets['colon_1'] == 'None'
+    #mask = datasets['colon_1'] == 'None'
 
-    extracted = datasets.loc[mask, 'patro_metric_jerarquic'].str.extract(r'[\[\(]([^\]\)]+)[\]\(]\[[\(]([^\]\)]+)[\]\)]')
+    #extracted = datasets.loc[mask, 'patro_metric_jerarquic'].str.extract(r'[\[\(]([^\]\)]+)[\]\(]\[[\(]([^\]\)]+)[\]\)]')
 
-    datasets.loc[mask, 'colon_1'] = extracted[0]
-    datasets.loc[mask, 'colon_2'] = extracted[1]
+    #datasets.loc[mask, 'colon_1'] = extracted[0]
+    #datasets.loc[mask, 'colon_2'] = extracted[1]
 
     datasets['tipus_cv'] = datasets['tipus_cv'].apply(lambda x: None if x == '[]' else x)
     datasets['tonicitat_cv'] = datasets['tonicitat_cv'].apply(lambda x: None if x == '[]' else x)

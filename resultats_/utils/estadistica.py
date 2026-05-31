@@ -1,3 +1,4 @@
+import numpy as np
 import pandas as pd
 from scipy.stats import mode, skew, kurtosis, entropy
 
@@ -42,4 +43,6 @@ def get_stats(dataset, columna) -> pd.DataFrame:
 def shannon_entropy(series):
     counts = series.value_counts().values.astype(float)
     probs = counts / counts.sum()
-    return entropy(probs, base=2)   # retorna entropia en bits
+    n = len(probs)
+    h = entropy(probs, base=2)
+    return h / np.log2(n) if n > 1 else 0.0
