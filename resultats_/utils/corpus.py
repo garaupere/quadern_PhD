@@ -95,8 +95,7 @@ def import_corpora(corpus: str, normalitzat=False):
     except IndexError:
         pass
 
-
-
+    datasets = datasets[~((datasets['model'] == '5+5') & (datasets['5'] == 0))]
     datasets['tipus_cv'] = datasets['tipus_cv'].apply(lambda x: None if x == '[]' else x)
     datasets['tonicitat_cv'] = datasets['tonicitat_cv'].apply(lambda x: None if x == '[]' else x)
     datasets['frontera_cv'] = datasets['frontera_cv'].apply(lambda x: None if x == '[]' else x)
@@ -104,6 +103,14 @@ def import_corpora(corpus: str, normalitzat=False):
     datasets['index_cv'] = datasets['index_cv'].apply(lambda x: None if x == '[]' else x)
     datasets['xocs_pos'] = datasets['xocs_pos'].apply(lambda x: None if x == '[]' else x)
     datasets['valls_pos'] = datasets['valls_pos'].apply(lambda x: None if x == '[]' else x)
+
+    # Classificació: si model = 5+5 i correspondencia_model = tall -> cesurat 5+5
+    datasets.loc[(datasets['model'] == '5+5') & (datasets['correspondencia_model'] == 'tall'), 'correspondencia_model'] = 'cesura'
+    datasets.loc[(datasets['model'] == '5+5') & (datasets['correspondencia_model'] == 'cesura'), 'model'] = '5+5 cesurat'
+    datasets.loc[datasets['model'] == '5+5', 'model'] = 'unitari'
+    datasets.loc[datasets['model'] == 'S/M', 'model'] = 'unitari'
+    datasets.loc[datasets['model'] == '5+5 cesurat', 'model'] = '5+5'
+
 
 
     return datasets
