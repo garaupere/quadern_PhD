@@ -15,6 +15,8 @@ class Cons:
         self.longLastFt = self._longLastFt()
         self.lapse = self._lapse()
         self.clash = self._clash()
+        self.fit = self._Fit()
+        self.interest = self._Interest()
 
         self.ftMin = self._ftMin()
         self.iamb = self._iamb()
@@ -192,6 +194,24 @@ class Cons:
     def _edgeMost(self):
         return len(re.findall(r'W]', self.patro))
 
+    def _Interest(self):
+        """El vers no ha de presentar les combinacions més usuals."""
+        return 1 - self.fit
+
+    def _Fit(self):
+        """"El vers ha de maximitzar el cabal lèxic"""
+        # estructures rítmiques més comunes dels mots (Rafael, 1996)
+        # Penalitzacions per mala encaixada
+        ws = len(re.findall(r'\(WS\)', self.patro))
+        sw = len(re.findall(r'\(S\)\(W', self.patro))
+        wsw = len(re.findall(r'WS\)W', self.patro))
+        wws = len(re.findall(r'\(WWS\)', self.patro))
+        sww = len(re.findall(r'S\)WW', self.patro))
+
+        total_penalitzacio = (sww * 4) + (wsw * 3)+ (sw * 2) + (ws * 1) + (wws * 0)
+
+        return total_penalitzacio / 5
+
     def __getattr__(self, item):
         """
         Dispatch dinàmic per a atributs no trobats:
@@ -258,6 +278,8 @@ def eval(patro: str, model: str) -> dict:
         'longLastFt': cons.longLastFt,
         'lapse': cons.lapse,
         'clash': cons.clash,
+        'fit': cons.fit,
+        'interest': cons.interest,
         'ftMin': cons.ftMin,
         'iamb': cons.iamb,
         'colMin': cons.colMin,
@@ -265,3 +287,4 @@ def eval(patro: str, model: str) -> dict:
     }
 
 
+#print(eval('[(WS)(WS)][(WS)(WS)(WS)]', '4+6'))
