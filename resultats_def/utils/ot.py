@@ -11,6 +11,8 @@ class Cons:
         self.colBin = self._colBin()
         self.nonInit = self._nonInit()
         self.binEnd = self._binEnd()
+        self.binEndK1 = self._binEndK1()
+        self.binEndK2 = self._binEndK2()
         self.proMod = self._proMod()
         self.longLastFt = self._longLastFt()
         self.lapse = self._lapse()
@@ -77,6 +79,12 @@ class Cons:
 
     def _binEnd(self):
         return 1 if len(re.findall(r'\(WS\)]', self.patro)) < 1 else 0
+
+    def _binEndK1(self):
+        return 1 if len(re.findall(r'\(WS\)]\[', self.patro)) < 1 else 0
+
+    def _binEndK2(self):
+        return 1 if len(re.findall(r'\(WS\)]$', self.patro)) < 1 else 0
 
     def _proMod(self):
         pass
@@ -273,7 +281,9 @@ def eval(patro: str, model: str) -> dict:
         'ftBin': cons.ftBin,
         'colBin': cons.colBin,
         'nonInit': cons.nonInit,
-        'binEnd': cons.binEnd,
+        #'binEnd': cons.binEnd,
+        'binEndK1': cons.binEndK1,
+        'binEndK2': cons.binEndK2,
         'proMod': cons.proMod,
         'longLastFt': cons.longLastFt,
         'lapse': cons.lapse,

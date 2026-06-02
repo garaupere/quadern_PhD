@@ -16,6 +16,9 @@ def analitzar_vers(sequencia, model):
     if not sequencia or not model:
         return ""
 
+    if model == 'unitari':
+        model = '5+5'
+
     # Parsejar el model
     parts = model.split('+')
     sillabes_colons = [int(p) for p in parts]
