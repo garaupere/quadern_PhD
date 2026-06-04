@@ -71,7 +71,7 @@ def import_corpora(corpus: str, normalitzat=False):
 
     if normalitzat:
         datasets = normalitza(datasets)
-
+    datasets['longitud_mitjana_mots'] = datasets['longitud_mitjana_mots'].apply(lambda x: float(x))
     datasets['encavalcament'] = datasets['encavalcament'].fillna(False)
     datasets['patro_metric_jerarquic'] = datasets['patro_metric_jerarquic'].str.replace('0', 'W', regex=False)
     datasets['patro_metric_jerarquic'] = datasets['patro_metric_jerarquic'].str.replace('1', 'S', regex=False)
