@@ -111,8 +111,6 @@ def import_corpora(corpus: str, normalitzat=False):
     datasets.loc[datasets['model'] == 'S/M', 'model'] = 'unitari'
     datasets.loc[datasets['model'] == '5+5 cesurat', 'model'] = '5+5'
 
-
-
     return datasets
 
 
