@@ -17,6 +17,7 @@ class Cons:
         self.longLastFt = self._longLastFt()
         self.lapse = self._lapse()
         self.clash = self._clash()
+        self.symmetry = self._symmetry()
         self.fit = self._Fit()
         self.interest = self._Interest()
 
@@ -202,6 +203,9 @@ class Cons:
     def _edgeMost(self):
         return len(re.findall(r'W]', self.patro))
 
+    def _symmetry(self):
+        return 0 if self.patro_net[0:5] == self.patro_net[5:10] else 1
+
     def _Interest(self):
         """El vers no ha de presentar les combinacions més usuals."""
         return 1 - self.fit
@@ -219,6 +223,8 @@ class Cons:
         total_penalitzacio = (sww * 4) + (wsw * 3)+ (sw * 2) + (ws * 1) + (wws * 0)
 
         return total_penalitzacio / 5
+
+
 
     def __getattr__(self, item):
         """
@@ -288,13 +294,14 @@ def eval(patro: str, model: str) -> dict:
         'longLastFt': cons.longLastFt,
         'lapse': cons.lapse,
         'clash': cons.clash,
-        'fit': cons.fit,
-        'interest': cons.interest,
+        #'fit': cons.fit,
+        #'interest': cons.interest,
         'ftMin': cons.ftMin,
         'iamb': cons.iamb,
         'colMin': cons.colMin,
-        'edgeMost': cons.edgeMost
+        'edgeMost': cons.edgeMost,
+        'symmetry': cons.symmetry
     }
 
 
-#print(eval('[(WS)(WS)][(WS)(WS)(WS)]', '4+6'))
+print(eval('[(WWS)(WS)][(WWS)(WS)]', '5+6'))
