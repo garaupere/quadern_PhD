@@ -54,7 +54,7 @@ mpl.rcParams['patch.linewidth'] = 0.4
 from utils.style import style_verse, style_autor
 
 onepath = r"C:\Users\pereg\OneDrive - Universitat de les Illes Balears\Documents\UIB\Estudis oficials\Doctorat en Filologia i Filosofia\Tesi\TESI ESPAI DE TREBALL NET\REDACCIÓ\LaTeX\03_Resultats"
-from resultats_.utils.scale_plots import set_size
+from utils.scale_plots import set_size
 width = 418.25368
 
 def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
@@ -86,7 +86,7 @@ def dendrograma_stress(df, dataset, llindar, fig_ncols, mides, titol):
     """
 
     # --- 1) Distància i linkage (ward) ---
-    from resultats_.utils.scale_plots import set_size
+    from utils.scale_plots import set_size
     width = 418.25368
     onepath = r"C:\Users\pereg\OneDrive - Universitat de les Illes Balears\Documents\UIB\Estudis oficials\Doctorat en Filologia i Filosofia\Tesi\TESI ESPAI DE TREBALL NET\REDACCIÓ\LaTeX\03_Resultats"
     dist = pdist(df.values, metric='euclidean')
